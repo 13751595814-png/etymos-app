@@ -1,0 +1,90 @@
+name: Build iOS Unsigned IPA (Sideloadly / AltStore)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'mobile/**'
+      - 'shared/**'
+      - 'data/**'
+
+jobs:
+  build-ipa:
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      CI: '1'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Ruby & CocoaPods
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+
+      - name: Install mobile dependencies
+        working-directory: mobile
+        run: npm ci
+
+      - name: Validate 3500-word curriculum and sync offline bundle
+        run: |
+          node backend/scripts/validate-dataset.mjs
+          node backend/scripts/sync-mobile-data.mjs
+
+      - name: Typecheck mobile frontend
+        working-directory: mobile
+        run: npm run typecheck
+
+      - name: Expo Prebuild (Single Target iOS for Sideloadly / AltStore)
+        working-directory: mobile
+        run: npx expo prebuild --platform ios --clean
+
+      - name: Install CocoaPods
+        working-directory: mobile/ios
+        run: pod install
+
+      - name: Build Unsigned iOS Archive (Release)
+        working-directory: mobile/ios
+        run: |
+          WORKSPACE=$(find . -maxdepth 1 -name "*.xcworkspace" | head -n 1)
+          SCHEME=$(basename "$WORKSPACE" .xcworkspace)
+          xcodebuild \
+            -workspace "$WORKSPACE" \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
+            build
+
+      - name: Package & Verify Single-Target Unsigned .ipa for Sideloadly / AltStore
+        working-directory: mobile/ios
+        run: |
+          APP_PATH=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          test -n "$APP_PATH"
+          APPEX_COUNT=$(find "$APP_PATH" -name "*.appex" | wc -l | tr -d ' ')
+          if [ "$APPEX_COUNT" != "0" ]; then
+            echo "ERROR: Expected Single Target (0 .appex extensions), found $APPEX_COUNT"
+            exit 1
+          fi
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -r -9 Etymos-iPhone16-Unsigned.ipa Payload
+          ls -lh Etymos-iPhone16-Unsigned.ipa
+
+      - name: Upload Unsigned .ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Etymos-iPhone16-Unsigned-IPA
+          path: mobile/ios/Etymos-iPhone16-Unsigned.ipa
+          retention-days: 30

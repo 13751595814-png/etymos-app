@@ -1,0 +1,15 @@
+{
+  "name": "etymos-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Etymos — Obsidian Dark iPhone 16 Sideload English Etymology & Mastery App",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "test:backend": "npm --prefix backend test",
+    "dev:mobile": "npm --prefix mobile start",
+    "web:mobile": "npm --prefix mobile run web",
+    "typecheck:mobile": "npm --prefix mobile run typecheck",
+    "verify:data": "node backend/scripts/validate-dataset.mjs"
+  }
+}

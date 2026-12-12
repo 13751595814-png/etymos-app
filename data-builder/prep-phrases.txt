@@ -1,0 +1,136 @@
+# The header selects a relevant teaching unit for each block.
+@hand
+in charge of|负责管理|人作主语；受管理的事物可用 in the charge of。|Mina is {in charge of} the school library today.|米娜今天负责管理学校图书馆。
+at the mercy of|任由……摆布|the 不可省略，of 后接控制局势的力量。|Without a sail, the boat was {at the mercy of} the wind.|没有帆，小船只能任风摆布。
+on behalf of|代表；为了|of 后接被代表的一方，behalf 前不用冠词。|I accepted the prize {on behalf of} our team.|我代表全队领取了奖品。
+in control of|掌控|事物被某人掌控可用 under someone's control。|The pilot remained {in control of} the aircraft.|飞行员始终掌控着飞机。
+in possession of|持有|主语是持有者，物品放在 of 后。|The museum is {in possession of} the original map.|博物馆持有原版地图。
+at hand|在手边；临近|可用 close at hand 加强距离很近。|Keep a pencil {at hand} for taking notes.|把铅笔放在手边以便记笔记。
+by hand|用手|不加冠词；区别于 at hand 的位置义。|The pattern was painted {by hand}.|图案是手工绘制的。
+in hand|正在处理；在掌握中|the work in hand 指手头正在做的工作。|The guides had the situation well {in hand}.|向导们把局面掌控得很好。
+under control|得到控制|通常与 be 或 bring 连用。|The fire is now {under control}.|火势现在已得到控制。
+out of control|失去控制|常与 get、go 或 be 搭配。|The cart rolled downhill {out of control}.|推车失控滚下坡。
+@time
+at present|目前|区别于 for the present 的暂时义。|We do not need any extra chairs {at present}.|我们目前不需要额外的椅子。
+for the time being|暂时|the 和 being 都保留。|You can leave the bags here {for the time being}.|你可以暂时把袋子留在这里。
+from time to time|偶尔|不能用来说明每次必然发生的事。|We still write to each other {from time to time}.|我们仍偶尔互相写信。
+at times|有时|区别于 at a time 的一次。|The path is difficult to follow {at times}.|这条小路有时很难辨认。
+for a while|一会儿|while 此处为名词，前面有 a。|Let's wait here {for a while}.|我们在这里等一会儿吧。
+in advance|提前|可用 well in advance 表示提前很久。|We booked the tickets {in advance}.|我们提前订好了票。
+ahead of time|提前|可与指定截止点搭配，也可单独使用。|Please send me the questions {ahead of time}.|请提前把问题发给我。
+at the last minute|在最后一刻|固定用 at，minute 用单数。|She changed her mind {at the last minute}.|她在最后一刻改变了主意。
+up to now|到目前为止|谈此前的经历时常配现在完成时。|No one has complained {up to now}.|到目前为止还没人投诉。
+for good|永久地|整体作为时间状语。|They closed the old shop {for good}.|他们永久关闭了那家老店。
+in the meantime|与此同时|可指前面动作完成前的那一段时间。|The bus is late. {In the meantime}, let's get coffee.|公交车晚点了。我们先去喝点咖啡吧。
+at once|立即；同时|表示立刻常用在指令后。|Please turn off the oven {at once}.|请立刻关掉烤箱。
+@prepositions
+in spite of|尽管|后接名词、代词或动名词。|We played outside {in spite of} the rain.|尽管下雨，我们还是在外面玩了。
+because of|因为|后接名词性成分；引导从句用 because。|The train was delayed {because of} heavy snow.|火车因大雪晚点了。
+due to|由于|通常接名词性成分。|The delay was {due to} a signal failure.|延误是信号故障造成的。
+owing to|由于|可置于句首，后接原因名词。|The path is closed {owing to} falling rocks.|小路因落石而关闭。
+thanks to|多亏；由于|可用反语，但通常引出正面原因。|We arrived safely {thanks to} our guide.|多亏向导，我们安全抵达了。
+on account of|由于|后接名词性成分，书面语较常见。|The match was canceled {on account of} bad weather.|比赛因天气恶劣被取消。
+apart from|除了|可表示除此之外，也可表示排除。|Everyone arrived on time {apart from} Ben.|除了本，大家都准时到了。
+in addition to|除……之外还有|to 为介词，可接动名词。|{In addition to} teaching, he writes books.|除了教书，他还写书。
+instead of|代替；而不|后接动词时用动名词。|Let's walk {instead of} taking the bus.|我们走过去吧，不坐公交。
+regardless of|不管|可接名词、疑问从句或 whether 从句。|The walk will go ahead {regardless of} the weather.|天气如何，徒步活动都会照常举行。
+as a result of|作为……的结果|of 后接原因；as a result 可单独连接两个句子。|Several paths flooded {as a result of} the rain.|大雨导致几条小路被淹。
+in case of|万一发生|后接名词；in case 后常接完整从句。|Use the stairs {in case of} fire.|发生火灾时请走楼梯。
+in the event of|万一；如果发生|正式场合常用，of 后接事件名词。|Call this number {in the event of} an emergency.|遇到紧急情况请拨打这个号码。
+with the help of|在……帮助下|the 和 of 一起保留。|We solved it {with the help of} our teacher.|在老师帮助下，我们解决了它。
+without doubt|毫无疑问|也可用 without a doubt。|This is {without doubt} her best performance.|毫无疑问，这是她表现最好的一次。
+at least|至少|说最低数量或退一步能保证的事。|We need {at least} five volunteers.|我们至少需要五名志愿者。
+at most|至多|表示上限，常跟数字配合。|The walk takes {at most} twenty minutes.|这段路最多走二十分钟。
+by means of|借助|means 拼写带 s，在这里表示方法。|They measured the distance {by means of} a laser.|他们用激光测量距离。
+by way of|经过；作为一种方式|后面可接经过地点或说明表达方式。|We drove to the lake {by way of} Oak Hill.|我们经橡树山开车去湖边。
+in accordance with|依照|正式用法，with 后接规则或要求。|We acted {in accordance with} the rules.|我们依照规则行事。
+according to|根据|可接消息来源或规定；自己的观点用 in my opinion。|{According to} the map, we should turn left.|根据地图，我们应该左转。
+with regard to|关于|正式用法，也可用 regarding。|I have a question {with regard to} the fee.|我有一个关于费用的问题。
+in terms of|就……而言|terms 用复数，of 后给出评估维度。|The rooms differ {in terms of} size.|这些房间大小不同。
+in relation to|关于；相对于|可说明事物之间的位置或对应关系。|The guide showed where the cave lies {in relation to} the river.|导游指出洞穴在河流的什么位置。
+with respect to|关于|较正式，常用于说明讨论范围。|The roads differ {with respect to} traffic volume.|这些道路的交通流量不同。
+on the basis of|以……为依据|basis 前保留 the。|The judge decided {on the basis of} the evidence.|法官依据证据作出裁定。
+in favor of|支持；赞同|of 后接受到支持的事物。|Most students voted {in favor of} the change.|大多数学生投票赞成这项改变。
+at the expense of|以牺牲……为代价|of 后接被牺牲的方面。|Speed should not come {at the expense of} accuracy.|提速不应以牺牲准确性为代价。
+on the grounds of|以……为理由|grounds 用复数表示理由。|The appeal was rejected {on the grounds of} insufficient evidence.|上诉因证据不足而被驳回。
+for the sake of|为了……着想|of 后接受益的人或考虑的事项。|Keep the steps clear {for the sake of} safety.|为安全起见，请保持台阶畅通。
+with the exception of|除……之外|of 后接排除对象。|All rooms are open {with the exception of} the attic.|除阁楼外，所有房间都开放。
+at the risk of|冒着……的风险|后接名词或动名词。|She spoke out {at the risk of} losing her job.|她冒着丢掉工作的风险公开发声。
+in exchange for|以……交换|for 后接作交换回报的东西。|He offered a ride {in exchange for} help with the boxes.|他愿意开车送对方，作为帮忙搬箱子的回报。
+in return for|作为对……的回报|for 后接得到的帮助、礼物等。|I made her lunch {in return for} a favor.|她帮了我，我给她做午饭作为回报。
+@conjunctions
+in other words|换句话说|words 用复数，常用于解释上一句。|The ticket is nonrefundable. {In other words}, you cannot get your money back.|票不能退款。换句话说，你拿不回票款。
+in short|简而言之|作总结时通常和后文用逗号隔开。|{In short}, the team needs more time.|简而言之，团队需要更多时间。
+in general|总体而言|用于提出通常情况或概括。|{In general}, the roads are quiet in the morning.|总体来说，早晨路上很清静。
+on the whole|总体上|常在细节有差异时对整体作判断。|{On the whole}, the trip went well.|总体上，这次旅行很顺利。
+in particular|尤其|放在要突出的内容前后均可。|She enjoys science, biology {in particular}.|她喜欢科学，尤其喜欢生物。
+as a matter of fact|事实上|可引出实际情况，也可加强更准确的说法。|{As a matter of fact}, I have already read the book.|实际上我已经读过这本书了。
+in fact|其实；事实上|常引出补充或修正。|{In fact}, the journey takes only an hour.|事实上，这段路只要一小时。
+in conclusion|总之；最后|常放在文章或演讲最后一段开头。|{In conclusion}, small steps can have lasting effects.|总之，小举措可以带来长远影响。
+for example|例如|可引出完整句子或短语。|Some birds migrate. {For example}, swallows fly south in winter.|有些鸟会迁徙。例如，燕子冬天南飞。
+for instance|举例来说|instance 用单数，可作插入成分。|Try another material, wool {for instance}.|试试别的材料，例如羊毛。
+on the contrary|正相反|用于直接驳回前面的说法。|It was not boring. {On the contrary}, I loved it.|一点也不无聊，恰恰相反，我很喜欢。
+on the other hand|另一方面|常用于对照；不一定要先写 on the one hand。|The apartment is small. {On the other hand}, it is cheap.|公寓很小。另一方面，它很便宜。
+in contrast to|与……形成对照|to 后接被比较的另一方。|This room is bright {in contrast to} the basement.|和地下室相比，这个房间很明亮。
+by contrast|相比之下|可作为句首连接语，无需直接接比较对象。|The first route is steep. {By contrast}, the second is almost flat.|第一条路很陡。相比之下，第二条几乎是平的。
+@social
+at home|在家；感到自在|make yourself at home 是请自便的说法。|My brother was {at home} when I called.|我打电话时我哥哥在家。
+in public|当众|不用 the；主要与公开场合或行为相关。|He does not like to speak {in public}.|他不喜欢在公众面前讲话。
+in private|私下|与 in public 形成对照。|Could we discuss this {in private}?|我们能私下讨论这件事吗？
+on purpose|故意|与 by accident 相对，表示有意为之。|She left the door open {on purpose}.|她故意没关门。
+by accident|意外地|表示偶然或不小心，不用冠词。|I spilled the water {by accident}.|我不小心把水洒了。
+by chance|碰巧|常用于无事先安排的相遇或发现。|We met {by chance} at the station.|我们在车站偶遇。
+by mistake|误打误撞地|强调所做的是错的或弄错了对象。|I took your bag {by mistake}.|我错拿了你的包。
+in person|亲自|常和 see、meet、apply 等连用。|You must sign the form {in person}.|你必须亲自签这张表。
+on one's own|独自；靠自己|one's 按主语换成相应物主代词。|She built the model {on her own}.|她独自做了这个模型。
+by oneself|独自|反身代词按主语改变。|Can you carry the box {by yourself}?|你能一个人搬这个箱子吗？
+in common|共有|常用 have something in common with。|The two clubs have a lot {in common}.|这两个俱乐部有很多共同点。
+in touch with|与……联系|可接 keep、stay 或 be。|We are still {in touch with} our host family.|我们仍与寄宿家庭保持联系。
+in need of|需要|of 后接所需要的东西。|This old bridge is {in need of} repair.|这座旧桥需要维修。
+in pain|疼痛中|直接用 pain，不加冠词。|She was clearly {in pain} after the fall.|她摔倒后显然很疼。
+for fear of|唯恐|of 后可接名词或动名词。|We spoke quietly {for fear of} waking the baby.|我们轻声说话，怕吵醒宝宝。
+@travel
+on foot|步行|固定用 on，foot 用单数。|We can reach the station {on foot}.|我们可以步行到车站。
+by bus|乘公交车|by 表交通方式时不用冠词。|Most students travel {by bus}.|大多数学生乘公交车出行。
+by train|乘火车|方式用 by train；人在车上用 on the train。|It is cheaper to go {by train}.|坐火车去更便宜。
+by air|乘飞机|air 前无冠词，常用来对比陆路方式。|The package was sent {by air}.|包裹是空运来的。
+on board|在交通工具上|board 在这个短语中不加冠词。|Once {on board}, you can leave your bags here.|上车后，你可以把包放在这里。
+on the way|在途中|地点可用 to 引出；way 前有 the 或物主代词。|We stopped for lunch {on the way}.|我们中途停下来吃了午饭。
+at the entrance to|在……入口|固定搭配 entrance to。|Meet me {at the entrance to} the park.|在公园入口等我。
+across from|在……正对面|常见于美式英语，from 后接参照点。|The bakery is {across from} the station.|面包店就在车站对面。
+within reach|够得着；可获得|说明从什么位置够得着时可加 of。|Keep a flashlight {within reach}.|把手电筒放到够得着的地方。
+out of reach|够不着|常与 keep 连用，再用 of 说明对谁。|Keep these tools {out of reach} of small children.|把这些工具放在小孩够不着的地方。
+in the distance|在远处|表示看见远景，不用 at。|We could see a lighthouse {in the distance}.|我们能看见远处有一座灯塔。
+at a distance|保持一定距离|距离可用 of 加数字说明。|The hikers watched the deer {at a distance}.|徒步者隔着一段距离看鹿。
+in the middle of|在……中间|既可指空间也可指时间。|A large tree stands {in the middle of} the field.|田地中央立着一棵大树。
+at the end of|在……的尽头或末尾|后接地点、时间段或作品。|There is a door {at the end of} the hallway.|走廊尽头有一扇门。
+by the end of|到……结束时为止|强调截止时间，常与完成时搭配。|We will finish {by the end of} the week.|我们将在这周结束前完成。
+within walking distance|在步行可达的范围内|后接 of 加起点或参照点。|The library is {within walking distance} of our school.|从学校步行就能到图书馆。
+@work
+under construction|在施工中|construction 前不加冠词。|The new sports hall is {under construction}.|新的体育馆正在施工。
+under pressure|在压力下|可指心理压力或外部压力。|It is hard to think clearly {under pressure}.|压力之下很难清晰思考。
+in use|在使用中|如要说明已停用可用 out of use。|This room is already {in use}.|这间房已经有人在用。
+out of order|发生故障；顺序错乱|常见于电梯等设备的告示。|The elevator is {out of order}.|电梯坏了。
+at work|在上班；在起作用|主语若是力量、过程，常指正在起作用。|My parents will both be {at work} then.|那时我父母都在上班。
+in progress|正在进行|常用在工程、会议或任务告示上。|A test is {in progress}, so please wait outside.|测试正在进行，请在外面等。
+in practice|实际操作中|与 in theory 形成对照，也可指执业。|The rule is simple but hard to follow {in practice}.|这条规则简单，实际却难以遵循。
+in theory|理论上|用于表示原则上或按理论推断。|{In theory}, the machine can run all day.|理论上这机器可以运行一整天。
+out of date|过时|作表语分写，常用连字符作前置修饰。|The timetable on the wall is {out of date}.|墙上的时刻表过时了。
+up to date|最新；跟上现状|作前置定语时通常写成 up-to-date。|Please keep your contact details {up to date}.|请让你的联系方式保持更新。
+on duty|在值班|duty 前通常不用冠词。|Two nurses are {on duty} tonight.|今晚有两名护士值班。
+off duty|不在值班|用于说明目前不执行工作职责。|The guard was {off duty} by six.|警卫六点时已经下班。
+in good condition|状况良好|此处 condition 不加冠词。|The used bicycle is {in good condition}.|这辆二手自行车状况很好。
+at full speed|全速地|speed 前不用冠词。|The engine was running {at full speed}.|发动机正全速运转。
+in stock|有现货|作库存状态用；反义常用 out of stock。|We still have these shoes {in stock}.|这款鞋我们还有现货。
+out of stock|缺货|可指暂时买不到，未必永久停产。|That size is currently {out of stock}.|那个尺码目前缺货。
+@school
+in detail|详细地|固定用单数 detail；go into detail 表详细谈。|Please describe what happened {in detail}.|请详细描述发生了什么。
+in writing|以书面形式|writing 在此是不可数名词。|Could you confirm the date {in writing}?|能以书面形式确认日期吗？
+in ink|用墨水|墨水作为介质，前面不用冠词。|Fill in the form {in ink}.|请用墨水填写表格。
+in pencil|用铅笔|同类表达也有 in pen；不用 a。|Draw the first outline {in pencil}.|先用铅笔画轮廓。
+under discussion|在讨论中|常用于方案尚未定下时。|A change to the schedule is {under discussion}.|日程调整正在讨论中。
+at first sight|乍一看|可用于外观或初步判断。|The puzzle looked easy {at first sight}.|这道题乍一看很简单。
+at a glance|一眼就能|强调快速扫一眼。|You can see the totals {at a glance}.|你一眼就能看到总数。
+out of curiosity|出于好奇|用 out of 表示做事的动机。|I opened the book {out of curiosity}.|我出于好奇打开了这本书。
+in memory of|为纪念|of 后接被纪念的人或事。|They planted a tree {in memory of} their teacher.|他们种下一棵树纪念老师。
+in honor of|为表敬意；为纪念|of 后接受到敬意的人或事。|The school named the hall {in honor of} its founder.|学校为纪念创办人给礼堂命名。

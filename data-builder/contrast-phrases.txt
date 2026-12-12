@@ -1,0 +1,91 @@
+time|in time|及时；来得及|强调赶在太迟之前；on time 对照约定的时间。|We arrived {in time} to catch the last bus.|我们及时赶上了最后一班车。
+time|on time|准时|对照约定或计划的时刻；in time 强调来得及。|The train left {on time} at eight.|火车八点准时开出。
+hab|used to do|过去经常做|used to 后接动词原形；这里 used 指从前的习惯。|I {used to} walk to school every day.|我过去每天走路上学。
+hab|be used to doing|习惯做|这里 to 是介词，后接名词或动名词。|We {are used to} getting up early.|我们习惯早起。
+hab|get used to doing|逐渐习惯做|get 强调变化过程；be used to 说明已习惯。|It took me a month to {get used to} sharing a room.|我花了一个月才习惯和别人共用房间。
+hab|be used to do|被用来做|这是 use 的被动式，后接表示目的的不定式。|The old mill {was used to} grind grain.|旧磨坊曾用来磨谷物。
+prepositions|at the beginning|在起初|说某段时间或作品起点时加 of。|The characters are introduced {at the beginning} of the book.|人物在书的开头登场。
+prepositions|in the beginning|刚开始时|通常单独作时间状语，常与后来的情况形成对比。|{In the beginning}, only two students joined the club.|一开始只有两名学生加入俱乐部。
+time|in the end|最终|表示经历过程之后的结果；不直接接 of。|We chose the smaller room {in the end}.|我们最后选择了较小的房间。
+time|at last|终于|常带等候已久或如释重负的语气。|The missing dog came home {at last}.|丢失的狗终于回家了。
+mem|remember to do|记得要做|不定式指尚待完成的任务。|Please {remember to} lock the doors.|请记得锁门。
+mem|remember doing|记得做过|动名词指记忆中已经发生的事。|I {remember} locking the doors before we left.|我记得走之前锁了门。
+mem|forget to do|忘了做|不定式指该做却未做的动作。|Do not {forget to} attach the picture.|别忘了附上照片。
+mem|forget doing|忘记做过|动名词指已经发生却记不得的动作。|I will never {forget} seeing the ocean for the first time.|我永远不会忘记第一次看见大海。
+change|stop doing|停止正在做的事|动名词说明被中止的活动。|Please {stop} talking while she reads.|她朗读时请停止说话。
+change|stop to do|停下来做另一件事|不定式说明停下原动作的目的。|We {stopped to} look at the sunset.|我们停下来欣赏日落。
+motion|go on doing|继续做同一件事|动名词接续前面的动作。|You can {go on} reading for ten more minutes.|你可以继续读十分钟。
+motion|go on to do|接着做下一件事|不定式引入接下来的另一件事。|He described the problem and {went on to} suggest a solution.|他说明了问题，接着提出解决方案。
+act|try to do|努力做|不定式说明努力达到的目标。|Please {try to} finish the draft by Friday.|请尽力在周五之前完成草稿。
+act|try doing|试用某种办法|动名词常表示用来检验是否奏效的方法。|{Try} moving the lamp closer to the desk.|试试把灯移到离桌子更近的地方。
+thinking|mean to do|打算做|不定式说明意图。|I did not {mean to} interrupt you.|我无意打断你。
+thinking|mean doing|意味着必须做|动名词说明伴随的结果或代价。|Taking this job would {mean} moving abroad.|接受这份工作意味着要搬到国外。
+moods|regret doing|后悔做过|动名词说明已经发生的事，也可说 regret having done。|I {regret} leaving my coat at home.|我后悔把外套留在家里。
+moods|regret to do|遗憾地要做|常在正式通知中用 regret to inform、say 或 tell。|We {regret to} inform you that the event is canceled.|我们遗憾地通知你，活动已取消。
+fac|have an effect on|对……产生影响|effect 为名词；动词 affect 后直接接宾语。|The noise could {have an effect on} test scores.|噪声可能会影响考试成绩。
+fac|affect the outcome|影响结果|affect 作及物动词，直接接所影响的事物。|One small mistake may {affect the outcome}.|一个小失误也可能影响结果。
+motion|rise to|升至|rise 不及物；to 给出升到的水平。|The water may {rise to} the top step.|水可能涨到最上一级台阶。
+motion|raise money for|为……筹款|raise 是及物动词；money 是宾语。|We hope to {raise money for} the library.|我们希望为图书馆筹款。
+hand|lie down|躺下|lie 表躺时不及物，过去式是 lay。|You can {lie down} if you feel dizzy.|头晕的话可以躺下。
+hand|lay ... flat|把……平放|lay 表放置时需要宾语，过去式是 laid。|Please {lay} the map flat on the floor.|请把地图平铺在地板上。
+spect|expect ... to do|预料某人做|expect 可以是中性预测，不一定希望发生。|We {expect} the visitors to arrive before noon.|我们预计访客会在中午前到达。
+moods|hope to do|希望做|可用 hope that 主语会做某事，通常不说 hope someone to do。|We {hope to} finish the repairs this week.|我们希望这周修完。
+word|say something to|对……说某事|say 先接所说的话，再用 to 引出听者。|I need to {say something to} the guide.|我有话要对向导说。
+word|tell someone about|告诉某人关于……的事|tell 后可以直接接听者。|Could you {tell us about} the new course?|能给我们说说新课程吗？
+word|speak to|与……谈话|speak 常突出发言，可用于较正式场合。|May I {speak to} the manager?|我能和经理说话吗？
+word|talk about|谈论|about 后接谈话主题，talk to 后接人。|Let's {talk about} the schedule first.|我们先谈谈日程吧。
+body|hear from|收到……的来信或消息|from 指消息来源；hear of 表示听说过。|Did you {hear from} your host family?|你收到寄宿家庭的消息了吗？
+body|hear of|听说过|of 后接听说的人或事；hear about 常表示听到详情或消息。|Have you ever {heard of} this island?|你听说过这座岛吗？
+body|look like|看起来像|like 后接名词或代词。|The clouds {look like} mountains.|那些云看起来像山。
+body|look as if|看起来仿佛|as if 后接从句，描述观察得到的印象。|It {looks as if} it will snow tonight.|看起来今晚好像要下雪。
+body|see ... doing|看见正在做|doing 强调碰巧看到动作进行中的片段。|I {saw} a deer crossing the road.|我看到一只鹿正在过马路。
+body|see ... do|看到做了某事|作宾补的动词原形可着眼于看到的整个过程。|I {saw} a deer run across the road and disappear.|我看见一只鹿跑过马路后消失了。
+mov|move in|搬进去|说明搬进具体地点时可用 move into。|We can {move in} on Saturday.|我们周六可以搬进去。
+mov|move out|搬出去|说明原来住处时常用 move out of。|The former tenants will {move out} tomorrow.|原租客明天会搬走。
+fer|prefer ... to|相较更喜欢|to 后接与前一项并列的名词或动名词。|The children {prefer} indoor games to football in the rain.|下雨时，孩子们宁愿玩室内游戏，也不愿踢球。
+fer|would rather ... than|宁愿……也不|同一主语的两个动作用原形，第二个动词可省略。|I {would rather} wait here than walk in the rain.|我宁愿在这儿等，也不在雨里走。
+motion|arrive at|抵达小地点|与车站等地点用 at，城市和国家往往用 in。|We should {arrive at} the station by nine.|我们应该在九点前到车站。
+motion|arrive in|抵达较大区域|常接国家、城市或地区。|The train will {arrive in} Beijing this evening.|火车今晚将到达北京。
+travel|get to|到达|get 后接确切地点通常用 to；home 等副词前省略 to。|How do I {get to} the museum?|去博物馆怎么走？
+travel|reach a destination|到达目的地|reach 表到达时直接接地点，无须加 to。|With a map, you can {reach your destination} easily.|有地图，你就能轻松到达目的地。
+shopping|pay for|为……付钱|for 后接所购事物；还可用 pay someone 给某人钱。|Who will {pay for} the repairs?|谁来付修理费？
+shopping|spend ... on|把钱花在……上|主语是花钱的人；on 接事物，做某事可用 spend time doing。|I usually {spend} very little on clothes.|我平时在衣服上花钱很少。
+shopping|cost someone money|使某人花钱|物或事情作主语；cost 的过去式仍是 cost。|The repairs {cost} us more than expected.|维修花了比预想更多的钱。
+time|it takes ... to do|做……需要时间|用 it 作形式主语时，不定式具体说明要做的事。|It {takes} about an hour to walk there.|走过去大约需要一小时。
+school|borrow ... from|从……借入|借入方作主语，from 后接出借者。|May I {borrow} a pen from you?|我可以向你借支笔吗？
+school|lend ... to|把……借出|借出方作主语，to 引出借入者。|I can {lend} the book to you tomorrow.|我明天可以把书借给你。
+dic|look up a word|查阅单词|被查的词可作宾语；代词用 look it up。|You can {look up a word} in the online dictionary.|你可以在网上词典里查词。
+body|look for a word|寻找一个词|for 引出努力寻找的词，例如在文章中定位某个词。|We had to {look for a word} that meant very large.|我们得找一个表示非常大的词。
+body|look ahead|展望未来；向前看|可用于想象未来，也可指视线看向前方。|We should {look ahead} and plan for the next term.|我们应着眼未来，为下学期作计划。
+vid|look back on|回顾|on 后接被回顾的经历或时期。|She will {look back on} those years with pride.|回想那些年，她会感到自豪。
+water|cross the river|过河|cross 作及物动词；go across 则把 across 作介词。|We can {cross the river} near the old mill.|我们可以从旧磨坊附近过河。
+water|go across|从一边到另一边|across 后接开阔空间或表面。|We had to {go across} the bridge on foot.|我们得步行过桥。
+prepositions|go through a tunnel|穿过隧道|through 用于经过内部空间。|The train must {go through a tunnel} before reaching the valley.|火车要穿过一条隧道才能到山谷。
+prepositions|go past|经过某处|past 表示经过旁边后继续向前。|{Go past} the bakery and take the first left.|经过面包店后在第一个路口左转。
+weather|be made of|由……制成|原材料一般仍可辨认。|The table is {made of} oak.|这张桌子是橡木做的。
+materials|be made from|以……为原料制成|常表示原料经过加工，成品中不易辨认。|This paper is {made from} recycled cotton.|这种纸用回收棉制成。
+materials|be made into|被制成……|into 后接转换得到的成品。|The grapes will {be made into} juice.|这些葡萄将被制成果汁。
+materials|be made up of|由……组成|of 后接构成整体的各部分。|The committee is {made up of} seven volunteers.|委员会由七名志愿者组成。
+mov|take exercise|锻炼身体|exercise 作身体锻炼往往不可数。|It is healthy to {take exercise} regularly.|经常锻炼有益健康。
+school|do exercises|做练习|课本练习用可数名词 exercises。|We {do exercises} after each grammar lesson.|我们每节语法课后都做练习。
+pronouns|a number of|许多|后接复数名词作主语时，谓语用复数。|{A number of} students have joined our club.|许多学生加入了我们俱乐部。
+pronouns|the number of|……的数量|中心名词是单数 number。|{The number of} participants is increasing.|参与者人数在增加。
+pronouns|a few|有几个|与复数可数名词搭配，强调有一些。|I have {a few} questions to ask.|我有几个问题要问。
+pronouns|few|几乎没有几个|接复数可数名词，强调数目很少。|{Few} students knew the answer.|几乎没几个学生知道答案。
+pronouns|a little|有一点|与不可数名词搭配，强调有一些。|Can we have {a little} more time?|我们能再有一点时间吗？
+pronouns|little|几乎没有|接不可数名词，强调数量接近于零。|There is {little} water left in the bottle.|瓶子里几乎没剩什么水。
+pronouns|other people|其他人|other 位于名词之前。|We should respect {other people}'s choices.|我们应该尊重别人的选择。
+pronouns|some ... others|一些……另一些……|others 本身指其余的一些人或物，后面不再接名词。|Some walked, while {others} took the bus.|有些人走路，另一些人坐公交。
+pronouns|another ...|另一个；再一个|接单数可数名词，也可接数字加复数名词。|Could I have {another} piece of paper?|能再给我一张纸吗？
+pronouns|the other ...|两者中的另一方|the other 说明双方中剩下的特定一方。|One window opens, but {the other} one is stuck.|一扇窗能打开，另一扇卡住了。
+conjunctions|as long as|只要|可引导条件从句；也可按语境表示长度相同。|You can borrow it {as long as} you return it tomorrow.|只要你明天归还，就可以借。
+conjunctions|as soon as|一……就……|谈将来时，从句常用一般现在时。|Call me {as soon as} you get home.|一到家就给我打电话。
+conjunctions|so that|为了；以便|目的用法中从句常出现 can、could 等情态动词。|I wrote it down {so that} I would not forget.|我把它写下来免得忘记。
+conjunctions|such ... that|如此……以至于|such 修饰名词词组，再由 that 引出结果。|It was {such} a loud noise that we all stopped talking.|声音太响，我们都不说话了。
+conjunctions|so ... that|如此……以至于|so 常修饰形容词或副词，再接 that 从句。|The road was {so} narrow that the bus could not pass.|道路太窄，公交车过不去。
+conjunctions|even if|即使|强调假设情况也不会改变结论。|We will go {even if} it rains.|即使下雨我们也会去。
+conjunctions|even though|尽管|让步从句所述内容往往是已知事实。|We kept walking {even though} it was raining.|尽管在下雨，我们仍继续走。
+prepositions|between ... and|在两者之间|也可说明界限清楚的多个独立对象之间的关系。|The bank is {between} the post office and the library.|银行在邮局和图书馆之间。
+prepositions|among friends|在朋友中|among 表示置身某一群体。|I always feel comfortable {among friends}.|和朋友们在一起时我总觉得自在。
+prepositions|across the street|在街对面；横过街|作位置状语时可用 across the street from X。|The school is {across the street} from our house.|学校就在我家街对面。
+prepositions|beside the road|在路旁|beside 表位置；besides 表此外或除……之外。|A small sign stood {beside the road}.|路旁立着一块小标牌。

@@ -1,0 +1,51 @@
+# word | original memory scene | standalone example | translation
+attract|科学节上同学摆了满桌模型，却没人驻足。他把一块磁铁塞到桌布下面，回形针忽然排成一列，路过的孩子都停下脚步往这边看。磁铁拉住铁，人也被节目吸引。|Bright posters attract visitors to the school fair.|亮眼的海报吸引游客来到学校义卖会。
+distract|晚自习快做完最后一道题，窗外一只飞蛾撞得灯罩叮叮响。你忍不住抬头，忘了算到哪一步。那只飞蛾像一根小绳，把注意力从算式旁拖走了。|The noise may distract students during the test.|噪声可能在考试时让学生分心。
+extract|地质课上老师把一小块琥珀夹到灯前，学生看见里面卡着一粒沙。另一个同学用镊子从岩块缝里取出闪光的碎片，他用这个拉出来的动作记住提取。|We can extract oil from these seeds.|我们可以从这些种子中提取油。
+contract|社团想把旧仓库改成排练室，两队各拿一头草图来到桌边。签完协议，双方都把纸往自己面前拉近，手指停在同一行字上。那张把约定拴在一起的纸就是合同。|Please read the contract before you sign.|签字前请阅读合同。
+visible|雾把近处的山都遮住了，你以为今天什么也看不见。午后风忽然转向，白云露出一道缝，远处白色塔尖钻出来。连没带望远镜的同学也能用眼睛找到它。|The lighthouse is clearly visible from the beach.|从海滩上能清楚看见灯塔。
+revise|作文第一稿里写着主角在早晨看见星星，作者发给同桌前又回头读了一遍。她划掉早晨，把窗外换成黎明前的天空。回头看后动笔修改，就是这次修订。|I need to revise the first paragraph.|我需要修订第一段。
+transport|山村的桥坏了，货车停在河这边，孩子们还等着新课本。志愿者把纸箱抬到小船上，分三趟搬过河。手里搬的是书，过河的是一批需要运送的货物。|Small boats transport workers across the river.|小船把工人送过河。
+report|体育馆屋顶漏水，你用接水桶圈住地上的水坑，还拍下墙上湿漉漉的痕迹。值日老师一来，你把情况说清楚，把现场的消息一路带到负责维修的人身边。|Please report broken equipment to the coach.|请向教练报告器材损坏情况。
+introduce|新同学提着书包站在门外，教室里的人还不知道她叫什么。老师走到门边领她进来，再请她告诉大家名字。把人带进一个新圈子，自然就需要介绍。|May I introduce you to our new captain?|我可以给你介绍我们的新队长吗？
+reduce|校园食堂连续三天记录剩饭，秤上第一天的数字让人吃惊。厨师改用小一些的盘子，学生吃完还可再添。第三天的指针终于往回落，剩下的食物变少了。|We can reduce waste by sharing school supplies.|共用学习用品可以减少浪费。
+inspect|暴雨过后，工程师在桥脚打着手电，逐条检查裂缝，还用粉笔标出水曾经淹过的位置。路人只瞧一眼就走，他却每个地方都要仔细查清楚再放行。|Workers will inspect the roof after the storm.|暴风雨过后工人会检查屋顶。
+prospect|站到山口时，眼前的云还挡着河谷，向导却指着远处告诉大家，翻过这段坡就能望见湖。还没到手的好天气，只是向前看时出现的一种可喜可能。|The prospect of camping excited the class.|一想到可能去露营，全班都很兴奋。
+predict|气象小组放学后读完雨量图，把第二天的比赛地点用铅笔圈在黑板上。云还没来，大家先说出了可能下雨的时段，第二天再来核对当时说得准不准。|Can you predict tomorrow's river level?|你能预测明天的河流水位吗？
+express|她拼命把湿毛巾拧干，水一滴滴挤出来。轮到她在台上发言，却又找不到合适的字。后来她把难说的感受压进一首诗，让听众从纸上读了出来。|Pictures can express feelings without words.|图画能不用语言表达感情。
+impress|雨后泥很软，孩子一脚踩下去，抬脚后还能数出鞋底的花纹。第二天看到那串脚印，朋友马上认出那双靴子。留下不易消掉的印痕，就像让人印象深刻。|Her careful work will impress the judges.|她一丝不苟的工作会给评委留下深刻印象。
+inject|护士先检查标签，再把注射器举到灯下，看清刻度才按下活塞。一小股液体沿针管进入手臂。也可以把流动方向画成一支箭，记住这是把东西送进去。|A nurse can inject the medicine slowly.|护士可以慢慢注射药物。
+reject|评审把两份海报放在长桌上，只把条理清楚的一份留在桌心。另一份被推还给作者，边角翘起来。拒绝采用的东西，就像从工作台上被扔了回去。|The editor may reject the incomplete report.|编辑可能会退回这份不完整的报告。
+admit|球场验票员举起挡杆，先对照名单再放一个队员进去。采访时，那位迟到的队员也把自己错过热身的事实说出口。让人进门和承认事实都能用同一个字。|The coach will admit that the plan failed.|教练会承认计划失败了。
+submit|同学把报告订在一起，走到老师桌前才发现没有写名字。他补上名字再把报告递过去。材料从自己手里交到考试负责人那里，就算正式提交了。|Please submit the form before noon.|请在中午前提交表格。
+transfer|接力赛最后一棒还没到手，前一位队友就开始加速奔跑。交棒区里，木棒从一只手换到另一只手。银行账户之间转账，也可以想象这根棒被带过去。|We can transfer the money to your account.|我们可以把钱转入你的账户。
+prefer|书架上同时摆着恐龙图鉴和一本星图，弟弟每次都把星图移到最前面。后来旁人问他两本只能借一本时挑哪本，他还是向着那本星图伸出了手。|Many students prefer reading in a quiet room.|许多学生更喜欢在安静的房间里阅读。
+propose|社区讨论该怎样照顾冬天的流浪猫，一名学生先把用纸箱做保温窝的图纸放在桌面。旁人还有其他方案，但她已把自己的主意摆到大家面前供讨论。|Our group will propose a cheaper solution.|我们小组将提出成本更低的方案。
+expose|园艺课把两盆豆苗放在不同位置，一盆留在暗箱里，另一盆摆到能晒太阳的窗台。拉开挡光纸之后，光没有阻碍地落在叶片上，像把它们暴露给了阳光。|Do not expose these plants to strong sunlight.|别把这些植物暴露在强烈阳光下。
+construct|木工课要搭一座只用冰棒棍的小桥，光在纸上画轮廓还没有用。你量好两端距离，逐根粘牢横梁，等胶水干透，才敢把一枚硬币放到桥面上测试。|The students will construct a model bridge.|学生要建造一座桥梁模型。
+transform|以前公园门口堆满裂开的砖块，孩子们放学只从旁边经过。后来这里清出草坪，又有了亮黄色长椅，大家忽然有地方停下来读书。外观与用途一起变了。|The mural can transform an ordinary wall.|这幅壁画可以改变一堵普通墙的面貌。
+perform|礼堂熄灯的一刻，后台同学还在整齐排队。铃声一响，全组按排练好的动作走到台前，把纸上写的计划做成了观众眼前的舞蹈，直到最后一拍才停下。|The children will perform a short play.|孩子们将表演一出短剧。
+convert|旅行手册把每段距离都写成英里，你却习惯用公里判断一个小时走不走得完。你在页边把数字逐个换成公里，路没有变，变的是标注路程的单位。|Could you convert these measurements to meters?|你能把这些测量值换算成米吗？
+divert|前方道路因为施工围了起来，交警抬手指向另一条街。原本向东的车队一辆接一辆转到南面，你展开地图才看清，车仍能到达目的地，但换了方向。|Police will divert traffic away from the square.|警方将引导车辆绕开广场。
+proceed|实验课老师在操作台上放了三张编号卡，第一步做完量杯还压着第二张。等小组检查好了温度，才把量杯挪开去做下一步。这一步一步往前走就是继续。|Check your notes before you proceed.|继续之前请检查笔记。
+exceed|美术室的展板上贴了一条红线，纸只能贴在它下面。有人把海报举得太高，边角翻过那条线，别人马上看见超出的部分。数量超过上限也像越过这条线。|Do not exceed the speed limit here.|在这里不要超速。
+compel|操场上的义卖摊一直营业到天色变暗，忽然一道闪电照亮棚顶。即使还有顾客没挑完，大家也得收摊回教室。外部情况逼你改变做法，这股力量就是迫使。|Heavy rain may compel us to change our plans.|大雨可能迫使我们改变计划。
+repel|同学把旧雨衣泡进水里，另一件新雨衣却让水珠像玻璃球一样滚开。大家看着留在盆底的水，没有被布料吸进去。将东西从表面推走可以记成排斥。|The fabric is designed to repel rain.|这种布料设计成能防雨。
+intend|小组刚收到春游任务，队长就在纸上画了一根长箭头，直指湖边的观鸟台。旅行还没开始，但她心里的路线已经朝一个目标伸过去。这是有意去做。|We intend to leave before the traffic builds.|我们打算在交通拥堵前出发。
+extend|借书日快到了，有同学正在住院还没看完。管理员把归还日期往后写了一周，让原来骑在线上的书签有了新终点。把时间从原界线向外拉长就是延长。|Can we extend the deadline by one day?|我们能把截止时间延长一天吗？
+contain|科学老师拿来一只扣紧的透明盒，外面看着只有水，灯光一照才发现里面还有小石粒。盒子把水和石子都握在边界之内，用词时就可以说它含有这些东西。|These cookies contain milk and eggs.|这些饼干含牛奶和鸡蛋。
+retain|园丁换盆时把旧泥抖掉，却特地护住小树旁的两根嫩芽。下周来看，别的叶片换了，唯独那两根还在。他留下的是应该继续保有的部分。|Please retain your ticket until the journey ends.|旅程结束前请保留车票。
+describe|考察归来，朋友没去过湿地。你在便签上写下泥的颜色、芦苇倒下的方向和脚边的鸟鸣。她顺着这些细节，在脑中拼出了你那天看见的景色。|Can you describe the path to the river?|你能描述一下通往河边的小路吗？
+subscribe|同学总错过棋社的活动时间，后来请负责人把他的名字录进通讯名单。从此不用到处找海报，每周都有一份简讯到他的信箱，这个主动登记的动作就是订阅。|You can subscribe to the school newsletter online.|你可以在网上订阅学校简讯。
+current|孩子把纸船放到岸边，以为它停在原处。水面没起浪，纸船却越漂越远，顺着看不见的力跑到桥下。正在奔过你眼前的水，就是这股水流。|The current carried our boat downstream.|水流把我们的船带向下游。
+occur|夜里什么声音也没有，清晨亮灯时却发现地板上有一摊水。你回想是谁最后离开，才猜到漏水发生在夜里。事情自己来到眼前，并没有人在做这个动词。|Small changes can occur during the experiment.|实验期间可能发生小变化。
+apple|集市里的孩子伸手摸到一只带叶子的苹果，以为会很酸。回家切开后，果香盖过了窗外的柴烟味。桌角那一小撮亮亮的籽，是这次买到好果子的记号。|I packed an apple for the walk.|我带了一个苹果，准备路上吃。
+weather|早晨出门时天窗一片蓝，午休时雨点却敲响了屋顶。教练看了窗外决定把训练移到室内。大家谈的是这一天忽晴忽雨的天气，还没到讨论长期气候的时候。|The weather may improve after lunch.|午饭后天气可能会好转。
+hand|在帐篷里摸不到灯，朋友把一支小手电交给你。光照亮之后你才发现，掌心还沾了一圈扎营时抓过湿绳的泥。一想起手握住灯的画面，就能认出这个词。|Hold the leaf flat in your hand.|把叶子平放在手心。
+friend|第一天转学时你在食堂端着餐盘，不知道能坐哪里。一名同学挪开书包，还把自己带的橘子分给你一半。后来你记住他的名字，也记住一起吃饭的感觉。|My friend saved me a seat at lunch.|我朋友午饭时给我留了个座位。
+school|第一天进校园时，围墙内已经响起清脆的铃声。你照着小路上的箭头穿过操场，看到门旁贴着班级名单，好几张新面孔也正低头找自己的班。|Our school has a garden behind the library.|我们学校的图书馆后面有个花园。
+come|你站在车站台阶上等同伴，下雨后她从马路对面跑到你身边。伞沿挡住大半张脸，可她离你越来越近，你的位置成了她要来的地方。这就是向这里来。|Can you come to my house after school?|放学后你能来我家吗？
+wood|木工课把一块松木锯成两半，桌角很快积起浅黄色的碎屑。你用砂纸磨过横截面，手摸到一道道年轮。这块来自树干的材料会成为新书架的一部分。|The box is made of light wood.|这个箱子由轻质木材做成。
+go|晚饭前你在家门口看到远处球场的灯打开。你挥手向家里人告别，沿人行道朝球场走。脚步正在离开说话的位置，目的地在前面的那片灯光下。|We can go to the park after lunch.|午饭后我们可以去公园。
+time|公交站的钟还在走，车却一直没来。你盯着分针每次挪过一格，想到八点半之后预约会取消。钟面上的时间能被数出来，也会在人等候时显得特别长。|Do we have time to visit the museum?|我们有时间去博物馆吗？
+house|雨夜夜归时，院门后面亮着两扇窗。你在门边拍掉鞋上的泥，推门闻到厨房煮汤的香味。墙、屋顶和窗把一家人的活动围在一起，那座建筑就是房子。|Their house stands at the end of the street.|他们家房子位于街道尽头。

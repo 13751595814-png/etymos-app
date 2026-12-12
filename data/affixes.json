@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "affix-001",
+    "affix": "re-",
+    "kind": "prefix",
+    "coreMeaning": "再次；向回",
+    "posEffect": "常构动词，也见于派生名词",
+    "examples": [
+      {
+        "word": "rewrite",
+        "meaning": "重写"
+      },
+      {
+        "word": "rebuild",
+        "meaning": "重建"
+      }
+    ]
+  },
+  {
+    "id": "affix-002",
+    "affix": "un-",
+    "kind": "prefix",
+    "coreMeaning": "否定；撤销",
+    "posEffect": "常构形容词或表示反向操作的动词",
+    "examples": [
+      {
+        "word": "unfair",
+        "meaning": "不公平的"
+      },
+      {
+        "word": "untie",
+        "meaning": "解开"
+      }
+    ]
+  },
+  {
+    "id": "affix-003",
+    "affix": "ex-",
+    "kind": "prefix",
+    "coreMeaning": "向外；前任的",
+    "posEffect": "构动词，或在名词前表示过去的身份",
+    "examples": [
+      {
+        "word": "export",
+        "meaning": "出口"
+      },
+      {
+        "word": "ex-president",
+        "meaning": "前总统"
+      }
+    ]
+  },
+  {
+    "id": "affix-004",
+    "affix": "dis-",
+    "kind": "prefix",
+    "coreMeaning": "否定；分开；去除",
+    "posEffect": "常构动词和形容词",
+    "examples": [
+      {
+        "word": "disagree",
+        "meaning": "不同意"
+      },
+      {
+        "word": "disconnect",
+        "meaning": "断开连接"
+      }
+    ]
+  },
+  {
+    "id": "affix-005",
+    "affix": "in-/im-/il-/ir-",
+    "kind": "prefix",
+    "coreMeaning": "不；向内（同形异义）",
+    "posEffect": "否定型多构形容词；向内型见于动词",
+    "examples": [
+      {
+        "word": "impossible",
+        "meaning": "不可能的"
+      },
+      {
+        "word": "inject",
+        "meaning": "注入"
+      }
+    ]
+  },
+  {
+    "id": "affix-006",
+    "affix": "pre-",
+    "kind": "prefix",
+    "coreMeaning": "在前；预先",
+    "posEffect": "修饰动作或名词所指时间",
+    "examples": [
+      {
+        "word": "preview",
+        "meaning": "预览"
+      },
+      {
+        "word": "preheat",
+        "meaning": "预热"
+      }
+    ]
+  },
+  {
+    "id": "affix-007",
+    "affix": "pro-",
+    "kind": "prefix",
+    "coreMeaning": "朝前；赞成（不同用法）",
+    "posEffect": "见于动词；表支持时也修饰名词或形容词",
+    "examples": [
+      {
+        "word": "proceed",
+        "meaning": "继续前行"
+      },
+      {
+        "word": "pro-environment",
+        "meaning": "支持环保的"
+      }
+    ]
+  },
+  {
+    "id": "affix-008",
+    "affix": "sub-",
+    "kind": "prefix",
+    "coreMeaning": "在下；次级",
+    "posEffect": "多构名词和形容词",
+    "examples": [
+      {
+        "word": "subway",
+        "meaning": "地铁"
+      },
+      {
+        "word": "subheading",
+        "meaning": "小标题"
+      }
+    ]
+  },
+  {
+    "id": "affix-009",
+    "affix": "inter-",
+    "kind": "prefix",
+    "coreMeaning": "在彼此之间；相互",
+    "posEffect": "构动词、名词或形容词",
+    "examples": [
+      {
+        "word": "interact",
+        "meaning": "相互作用"
+      },
+      {
+        "word": "international",
+        "meaning": "国际的"
+      }
+    ]
+  },
+  {
+    "id": "affix-010",
+    "affix": "trans-",
+    "kind": "prefix",
+    "coreMeaning": "越过；转换",
+    "posEffect": "多见于动词和形容词",
+    "examples": [
+      {
+        "word": "transport",
+        "meaning": "运输"
+      },
+      {
+        "word": "transatlantic",
+        "meaning": "横跨大西洋的"
+      }
+    ]
+  },
+  {
+    "id": "affix-011",
+    "affix": "over-",
+    "kind": "prefix",
+    "coreMeaning": "在上；过量",
+    "posEffect": "多构动词和名词",
+    "examples": [
+      {
+        "word": "overheat",
+        "meaning": "使过热"
+      },
+      {
+        "word": "overcoat",
+        "meaning": "外套"
+      }
+    ]
+  },
+  {
+    "id": "affix-012",
+    "affix": "under-",
+    "kind": "prefix",
+    "coreMeaning": "在下；不足",
+    "posEffect": "构动词、名词或形容词",
+    "examples": [
+      {
+        "word": "underestimate",
+        "meaning": "低估"
+      },
+      {
+        "word": "underground",
+        "meaning": "地下的"
+      }
+    ]
+  },
+  {
+    "id": "affix-013",
+    "affix": "mis-",
+    "kind": "prefix",
+    "coreMeaning": "错误地；不当地",
+    "posEffect": "通常加在动词前",
+    "examples": [
+      {
+        "word": "misread",
+        "meaning": "误读"
+      },
+      {
+        "word": "misunderstand",
+        "meaning": "误解"
+      }
+    ]
+  },
+  {
+    "id": "affix-014",
+    "affix": "anti-",
+    "kind": "prefix",
+    "coreMeaning": "反对；防止",
+    "posEffect": "构名词或形容词",
+    "examples": [
+      {
+        "word": "antibiotic",
+        "meaning": "抗生素"
+      },
+      {
+        "word": "antiwar",
+        "meaning": "反战的"
+      }
+    ]
+  },
+  {
+    "id": "affix-015",
+    "affix": "auto-",
+    "kind": "prefix",
+    "coreMeaning": "自己；自动",
+    "posEffect": "构名词、形容词和动词",
+    "examples": [
+      {
+        "word": "autobiography",
+        "meaning": "自传"
+      },
+      {
+        "word": "automatic",
+        "meaning": "自动的"
+      }
+    ]
+  },
+  {
+    "id": "affix-016",
+    "affix": "co-/con-/com-/col-/cor-",
+    "kind": "prefix",
+    "coreMeaning": "共同；一起；加强",
+    "posEffect": "见于各词类；现代 co- 常表共同参与",
+    "examples": [
+      {
+        "word": "coauthor",
+        "meaning": "合著者"
+      },
+      {
+        "word": "cooperate",
+        "meaning": "合作"
+      }
+    ]
+  },
+  {
+    "id": "affix-017",
+    "affix": "de-",
+    "kind": "prefix",
+    "coreMeaning": "去除；逆转；向下",
+    "posEffect": "常构动词",
+    "examples": [
+      {
+        "word": "dehydrate",
+        "meaning": "使脱水"
+      },
+      {
+        "word": "devalue",
+        "meaning": "使贬值"
+      }
+    ]
+  },
+  {
+    "id": "affix-018",
+    "affix": "en-/em-",
+    "kind": "prefix",
+    "coreMeaning": "置入；使成为",
+    "posEffect": "常把名词或形容词构成动词",
+    "examples": [
+      {
+        "word": "enrich",
+        "meaning": "使丰富"
+      },
+      {
+        "word": "empower",
+        "meaning": "使有能力"
+      }
+    ]
+  },
+  {
+    "id": "affix-019",
+    "affix": "fore-",
+    "kind": "prefix",
+    "coreMeaning": "在前；预先",
+    "posEffect": "修饰名词和动词",
+    "examples": [
+      {
+        "word": "forehead",
+        "meaning": "额头"
+      },
+      {
+        "word": "foresee",
+        "meaning": "预见"
+      }
+    ]
+  },
+  {
+    "id": "affix-020",
+    "affix": "out-",
+    "kind": "prefix",
+    "coreMeaning": "向外；超过",
+    "posEffect": "见于名词或表示超过的动词",
+    "examples": [
+      {
+        "word": "outdoor",
+        "meaning": "户外的"
+      },
+      {
+        "word": "outgrow",
+        "meaning": "长得穿不下"
+      }
+    ]
+  },
+  {
+    "id": "affix-021",
+    "affix": "post-",
+    "kind": "prefix",
+    "coreMeaning": "之后",
+    "posEffect": "修饰名词和形容词中的时间",
+    "examples": [
+      {
+        "word": "postwar",
+        "meaning": "战后的"
+      },
+      {
+        "word": "postgraduate",
+        "meaning": "研究生"
+      }
+    ]
+  },
+  {
+    "id": "affix-022",
+    "affix": "semi-",
+    "kind": "prefix",
+    "coreMeaning": "半；部分",
+    "posEffect": "主要修饰形容词和名词",
+    "examples": [
+      {
+        "word": "semicircle",
+        "meaning": "半圆"
+      },
+      {
+        "word": "semifinal",
+        "meaning": "半决赛"
+      }
+    ]
+  },
+  {
+    "id": "affix-023",
+    "affix": "super-",
+    "kind": "prefix",
+    "coreMeaning": "在上；超出",
+    "posEffect": "多修饰名词和形容词",
+    "examples": [
+      {
+        "word": "supermarket",
+        "meaning": "超市"
+      },
+      {
+        "word": "superhuman",
+        "meaning": "超人的"
+      }
+    ]
+  },
+  {
+    "id": "affix-024",
+    "affix": "tele-",
+    "kind": "prefix",
+    "coreMeaning": "远处；远距离",
+    "posEffect": "构装置、活动等名词或动词",
+    "examples": [
+      {
+        "word": "telephone",
+        "meaning": "电话"
+      },
+      {
+        "word": "telescope",
+        "meaning": "望远镜"
+      }
+    ]
+  },
+  {
+    "id": "affix-025",
+    "affix": "bi-",
+    "kind": "prefix",
+    "coreMeaning": "二；双",
+    "posEffect": "构名词和形容词",
+    "examples": [
+      {
+        "word": "bicycle",
+        "meaning": "自行车"
+      },
+      {
+        "word": "bilingual",
+        "meaning": "双语的"
+      }
+    ]
+  },
+  {
+    "id": "affix-026",
+    "affix": "tri-",
+    "kind": "prefix",
+    "coreMeaning": "三",
+    "posEffect": "构名词和形容词",
+    "examples": [
+      {
+        "word": "triangle",
+        "meaning": "三角形"
+      },
+      {
+        "word": "tricycle",
+        "meaning": "三轮车"
+      }
+    ]
+  },
+  {
+    "id": "affix-027",
+    "affix": "multi-",
+    "kind": "prefix",
+    "coreMeaning": "多；多个",
+    "posEffect": "多构形容词和名词",
+    "examples": [
+      {
+        "word": "multicultural",
+        "meaning": "多元文化的"
+      },
+      {
+        "word": "multimedia",
+        "meaning": "多媒体"
+      }
+    ]
+  },
+  {
+    "id": "affix-028",
+    "affix": "micro-",
+    "kind": "prefix",
+    "coreMeaning": "微小；微尺度",
+    "posEffect": "构名词和形容词",
+    "examples": [
+      {
+        "word": "microscope",
+        "meaning": "显微镜"
+      },
+      {
+        "word": "microorganism",
+        "meaning": "微生物"
+      }
+    ]
+  },
+  {
+    "id": "affix-029",
+    "affix": "macro-",
+    "kind": "prefix",
+    "coreMeaning": "宏观；大尺度",
+    "posEffect": "构名词和形容词",
+    "examples": [
+      {
+        "word": "macroeconomics",
+        "meaning": "宏观经济学"
+      },
+      {
+        "word": "macroscopic",
+        "meaning": "肉眼可见的"
+      }
+    ]
+  },
+  {
+    "id": "affix-030",
+    "affix": "non-",
+    "kind": "prefix",
+    "coreMeaning": "非；没有",
+    "posEffect": "常置于名词、形容词前",
+    "examples": [
+      {
+        "word": "nonfiction",
+        "meaning": "非虚构作品"
+      },
+      {
+        "word": "nonsmoking",
+        "meaning": "禁止吸烟的"
+      }
+    ]
+  },
+  {
+    "id": "affix-031",
+    "affix": "counter-",
+    "kind": "prefix",
+    "coreMeaning": "相反；反制",
+    "posEffect": "构名词和动词",
+    "examples": [
+      {
+        "word": "counterattack",
+        "meaning": "反击"
+      },
+      {
+        "word": "counterbalance",
+        "meaning": "抵消"
+      }
+    ]
+  },
+  {
+    "id": "affix-032",
+    "affix": "extra-",
+    "kind": "prefix",
+    "coreMeaning": "超出；在外",
+    "posEffect": "构形容词或名词",
+    "examples": [
+      {
+        "word": "extracurricular",
+        "meaning": "课外的"
+      },
+      {
+        "word": "extraordinary",
+        "meaning": "非凡的"
+      }
+    ]
+  },
+  {
+    "id": "affix-033",
+    "affix": "hyper-",
+    "kind": "prefix",
+    "coreMeaning": "过度；超常",
+    "posEffect": "多见于形容词和专业名词",
+    "examples": [
+      {
+        "word": "hyperactive",
+        "meaning": "过度活跃的"
+      },
+      {
+        "word": "hypersensitive",
+        "meaning": "过度敏感的"
+      }
+    ]
+  },
+  {
+    "id": "affix-034",
+    "affix": "mal-",
+    "kind": "prefix",
+    "coreMeaning": "坏；不正常",
+    "posEffect": "构名词和动词",
+    "examples": [
+      {
+        "word": "malnutrition",
+        "meaning": "营养不良"
+      },
+      {
+        "word": "malfunction",
+        "meaning": "发生故障"
+      }
+    ]
+  },
+  {
+    "id": "affix-035",
+    "affix": "bene-",
+    "kind": "prefix",
+    "coreMeaning": "好；善意地",
+    "posEffect": "保留在拉丁来源的名词和形容词中",
+    "examples": [
+      {
+        "word": "benefit",
+        "meaning": "益处"
+      },
+      {
+        "word": "benevolent",
+        "meaning": "仁慈的"
+      }
+    ]
+  },
+  {
+    "id": "affix-036",
+    "affix": "mono-",
+    "kind": "prefix",
+    "coreMeaning": "单一；一个",
+    "posEffect": "多构名词和形容词",
+    "examples": [
+      {
+        "word": "monologue",
+        "meaning": "独白"
+      },
+      {
+        "word": "monolingual",
+        "meaning": "只用一种语言的"
+      }
+    ]
+  },
+  {
+    "id": "affix-037",
+    "affix": "poly-",
+    "kind": "prefix",
+    "coreMeaning": "多；许多",
+    "posEffect": "多见于学术名词",
+    "examples": [
+      {
+        "word": "polygon",
+        "meaning": "多边形"
+      },
+      {
+        "word": "polytechnic",
+        "meaning": "理工学院"
+      }
+    ]
+  },
+  {
+    "id": "affix-038",
+    "affix": "uni-",
+    "kind": "prefix",
+    "coreMeaning": "一；单一",
+    "posEffect": "构名词和形容词",
+    "examples": [
+      {
+        "word": "unicycle",
+        "meaning": "独轮车"
+      },
+      {
+        "word": "unilateral",
+        "meaning": "单方面的"
+      }
+    ]
+  },
+  {
+    "id": "affix-039",
+    "affix": "per-",
+    "kind": "prefix",
+    "coreMeaning": "贯穿；彻底",
+    "posEffect": "保留在拉丁来源的动词和形容词中",
+    "examples": [
+      {
+        "word": "perfect",
+        "meaning": "完美的"
+      },
+      {
+        "word": "permeate",
+        "meaning": "渗透"
+      }
+    ]
+  },
+  {
+    "id": "affix-040",
+    "affix": "ad-/ac-/af-/ag-/al-/an-/ap-/ar-/as-/at-",
+    "kind": "prefix",
+    "coreMeaning": "朝向；附加；加强",
+    "posEffect": "拉丁来源动词中常有辅音同化",
+    "examples": [
+      {
+        "word": "adapt",
+        "meaning": "使适应"
+      },
+      {
+        "word": "attach",
+        "meaning": "附上"
+      }
+    ]
+  },
+  {
+    "id": "affix-041",
+    "affix": "ab-/abs-",
+    "kind": "prefix",
+    "coreMeaning": "离开；偏离",
+    "posEffect": "保留在拉丁来源的动词和形容词中",
+    "examples": [
+      {
+        "word": "absent",
+        "meaning": "缺席的"
+      },
+      {
+        "word": "abduct",
+        "meaning": "绑架"
+      }
+    ]
+  },
+  {
+    "id": "affix-042",
+    "affix": "ob-/oc-/of-/op-",
+    "kind": "prefix",
+    "coreMeaning": "朝向；面对；阻挡",
+    "posEffect": "见于拉丁来源动词与名词",
+    "examples": [
+      {
+        "word": "object",
+        "meaning": "反对"
+      },
+      {
+        "word": "oppose",
+        "meaning": "反对"
+      }
+    ]
+  },
+  {
+    "id": "affix-043",
+    "affix": "se-",
+    "kind": "prefix",
+    "coreMeaning": "分开；离开",
+    "posEffect": "见于拉丁来源动词或形容词",
+    "examples": [
+      {
+        "word": "secede",
+        "meaning": "脱离"
+      },
+      {
+        "word": "seclude",
+        "meaning": "使隔离"
+      }
+    ]
+  },
+  {
+    "id": "affix-044",
+    "affix": "sym-/syn-",
+    "kind": "prefix",
+    "coreMeaning": "一起；同时",
+    "posEffect": "构名词和动词",
+    "examples": [
+      {
+        "word": "symphony",
+        "meaning": "交响乐"
+      },
+      {
+        "word": "synchronize",
+        "meaning": "使同步"
+      }
+    ]
+  },
+  {
+    "id": "affix-045",
+    "affix": "dia-",
+    "kind": "prefix",
+    "coreMeaning": "穿过；贯通；相互",
+    "posEffect": "见于希腊语来源的名词和动词",
+    "examples": [
+      {
+        "word": "diagonal",
+        "meaning": "对角线"
+      },
+      {
+        "word": "dialogue",
+        "meaning": "对话"
+      }
+    ]
+  },
+  {
+    "id": "affix-046",
+    "affix": "pan-",
+    "kind": "prefix",
+    "coreMeaning": "所有；全域",
+    "posEffect": "多构名词或形容词",
+    "examples": [
+      {
+        "word": "pandemic",
+        "meaning": "大流行病"
+      },
+      {
+        "word": "pan-African",
+        "meaning": "泛非洲的"
+      }
+    ]
+  },
+  {
+    "id": "affix-047",
+    "affix": "para-",
+    "kind": "prefix",
+    "coreMeaning": "旁侧；类似；辅助",
+    "posEffect": "多构名词或形容词",
+    "examples": [
+      {
+        "word": "parallel",
+        "meaning": "平行的"
+      },
+      {
+        "word": "paramedic",
+        "meaning": "急救医护人员"
+      }
+    ]
+  },
+  {
+    "id": "affix-048",
+    "affix": "ultra-",
+    "kind": "prefix",
+    "coreMeaning": "超越；极端",
+    "posEffect": "多构形容词或技术名词",
+    "examples": [
+      {
+        "word": "ultraviolet",
+        "meaning": "紫外线的"
+      },
+      {
+        "word": "ultrasound",
+        "meaning": "超声波"
+      }
+    ]
+  },
+  {
+    "id": "affix-049",
+    "affix": "vice-",
+    "kind": "prefix",
+    "coreMeaning": "副；代理",
+    "posEffect": "加在职务名词前",
+    "examples": [
+      {
+        "word": "vice-president",
+        "meaning": "副总统"
+      },
+      {
+        "word": "vice-chair",
+        "meaning": "副主席"
+      }
+    ]
+  },
+  {
+    "id": "affix-050",
+    "affix": "be-",
+    "kind": "prefix",
+    "coreMeaning": "使；使被覆盖；围绕",
+    "posEffect": "常构历史派生动词",
+    "examples": [
+      {
+        "word": "befriend",
+        "meaning": "与……交友"
+      },
+      {
+        "word": "bewilder",
+        "meaning": "使困惑"
+      }
+    ]
+  },
+  {
+    "id": "affix-051",
+    "affix": "a-",
+    "kind": "prefix",
+    "coreMeaning": "处于某状态；在某处（另有否定同形）",
+    "posEffect": "本土形式多构副词或表语形容词",
+    "examples": [
+      {
+        "word": "asleep",
+        "meaning": "睡着的"
+      },
+      {
+        "word": "ashore",
+        "meaning": "在岸上"
+      }
+    ]
+  },
+  {
+    "id": "affix-052",
+    "affix": "mid-",
+    "kind": "prefix",
+    "coreMeaning": "中部；中段",
+    "posEffect": "多见于表示时间或方位的名词",
+    "examples": [
+      {
+        "word": "midday",
+        "meaning": "正午"
+      },
+      {
+        "word": "midwinter",
+        "meaning": "隆冬"
+      }
+    ]
+  },
+  {
+    "id": "affix-053",
+    "affix": "up-",
+    "kind": "prefix",
+    "coreMeaning": "向上；提高",
+    "posEffect": "构动词、名词或副词",
+    "examples": [
+      {
+        "word": "upgrade",
+        "meaning": "升级"
+      },
+      {
+        "word": "upstairs",
+        "meaning": "在楼上"
+      }
+    ]
+  },
+  {
+    "id": "affix-054",
+    "affix": "down-",
+    "kind": "prefix",
+    "coreMeaning": "向下；降低",
+    "posEffect": "构动词、名词或副词",
+    "examples": [
+      {
+        "word": "download",
+        "meaning": "下载"
+      },
+      {
+        "word": "downstairs",
+        "meaning": "在楼下"
+      }
+    ]
+  },
+  {
+    "id": "affix-055",
+    "affix": "with-",
+    "kind": "prefix",
+    "coreMeaning": "向后；反对（历史用法）",
+    "posEffect": "保留在少量本土动词中",
+    "examples": [
+      {
+        "word": "withdraw",
+        "meaning": "撤回"
+      },
+      {
+        "word": "withstand",
+        "meaning": "抵挡"
+      }
+    ]
+  },
+  {
+    "id": "affix-056",
+    "affix": "-tion/-sion",
+    "kind": "suffix",
+    "coreMeaning": "动作；过程或结果",
+    "posEffect": "常由动词构名词，拼写随词根变化",
+    "examples": [
+      {
+        "word": "education",
+        "meaning": "教育"
+      },
+      {
+        "word": "revision",
+        "meaning": "复习"
+      }
+    ]
+  },
+  {
+    "id": "affix-057",
+    "affix": "-ment",
+    "kind": "suffix",
+    "coreMeaning": "行为；状态或结果",
+    "posEffect": "常由动词构名词",
+    "examples": [
+      {
+        "word": "development",
+        "meaning": "发展"
+      },
+      {
+        "word": "agreement",
+        "meaning": "协议"
+      }
+    ]
+  },
+  {
+    "id": "affix-058",
+    "affix": "-ness",
+    "kind": "suffix",
+    "coreMeaning": "性质；状态",
+    "posEffect": "多由形容词构名词",
+    "examples": [
+      {
+        "word": "kindness",
+        "meaning": "善意"
+      },
+      {
+        "word": "darkness",
+        "meaning": "黑暗"
+      }
+    ]
+  },
+  {
+    "id": "affix-059",
+    "affix": "-ity/-ty",
+    "kind": "suffix",
+    "coreMeaning": "性质；状态",
+    "posEffect": "多由形容词构抽象名词",
+    "examples": [
+      {
+        "word": "activity",
+        "meaning": "活动"
+      },
+      {
+        "word": "certainty",
+        "meaning": "确定性"
+      }
+    ]
+  },
+  {
+    "id": "affix-060",
+    "affix": "-ance/-ence",
+    "kind": "suffix",
+    "coreMeaning": "行为；状态；性质",
+    "posEffect": "多构抽象名词",
+    "examples": [
+      {
+        "word": "attendance",
+        "meaning": "出席"
+      },
+      {
+        "word": "existence",
+        "meaning": "存在"
+      }
+    ]
+  },
+  {
+    "id": "affix-061",
+    "affix": "-er/-or",
+    "kind": "suffix",
+    "coreMeaning": "做事的人；执行装置",
+    "posEffect": "常由动词构名词，区别于比较级 -er",
+    "examples": [
+      {
+        "word": "teacher",
+        "meaning": "教师"
+      },
+      {
+        "word": "conductor",
+        "meaning": "指挥"
+      }
+    ]
+  },
+  {
+    "id": "affix-062",
+    "affix": "-ist",
+    "kind": "suffix",
+    "coreMeaning": "从业者；实践者",
+    "posEffect": "构指人名词，也见于形容词",
+    "examples": [
+      {
+        "word": "scientist",
+        "meaning": "科学家"
+      },
+      {
+        "word": "artist",
+        "meaning": "艺术家"
+      }
+    ]
+  },
+  {
+    "id": "affix-063",
+    "affix": "-ism",
+    "kind": "suffix",
+    "coreMeaning": "主义；体系或现象",
+    "posEffect": "构抽象名词",
+    "examples": [
+      {
+        "word": "realism",
+        "meaning": "现实主义"
+      },
+      {
+        "word": "tourism",
+        "meaning": "旅游业"
+      }
+    ]
+  },
+  {
+    "id": "affix-064",
+    "affix": "-ship",
+    "kind": "suffix",
+    "coreMeaning": "地位；关系；能力",
+    "posEffect": "多接名词构抽象名词",
+    "examples": [
+      {
+        "word": "friendship",
+        "meaning": "友谊"
+      },
+      {
+        "word": "leadership",
+        "meaning": "领导力"
+      }
+    ]
+  },
+  {
+    "id": "affix-065",
+    "affix": "-hood",
+    "kind": "suffix",
+    "coreMeaning": "时期；身份；群体",
+    "posEffect": "多接名词构名词",
+    "examples": [
+      {
+        "word": "childhood",
+        "meaning": "童年"
+      },
+      {
+        "word": "neighborhood",
+        "meaning": "街区"
+      }
+    ]
+  },
+  {
+    "id": "affix-066",
+    "affix": "-dom",
+    "kind": "suffix",
+    "coreMeaning": "领域；状态",
+    "posEffect": "构名词",
+    "examples": [
+      {
+        "word": "kingdom",
+        "meaning": "王国"
+      },
+      {
+        "word": "freedom",
+        "meaning": "自由"
+      }
+    ]
+  },
+  {
+    "id": "affix-067",
+    "affix": "-age",
+    "kind": "suffix",
+    "coreMeaning": "总量；结果或过程",
+    "posEffect": "常构名词",
+    "examples": [
+      {
+        "word": "shortage",
+        "meaning": "短缺"
+      },
+      {
+        "word": "breakage",
+        "meaning": "破损"
+      }
+    ]
+  },
+  {
+    "id": "affix-068",
+    "affix": "-al",
+    "kind": "suffix",
+    "coreMeaning": "与……有关；行为",
+    "posEffect": "构形容词，也可由动词构名词",
+    "examples": [
+      {
+        "word": "national",
+        "meaning": "国家的"
+      },
+      {
+        "word": "arrival",
+        "meaning": "到达"
+      }
+    ]
+  },
+  {
+    "id": "affix-069",
+    "affix": "-ure",
+    "kind": "suffix",
+    "coreMeaning": "行为或结果",
+    "posEffect": "构名词，有时词干拼法改变",
+    "examples": [
+      {
+        "word": "failure",
+        "meaning": "失败"
+      },
+      {
+        "word": "closure",
+        "meaning": "关闭"
+      }
+    ]
+  },
+  {
+    "id": "affix-070",
+    "affix": "-th",
+    "kind": "suffix",
+    "coreMeaning": "状态；量度",
+    "posEffect": "少量形容词或动词构名词",
+    "examples": [
+      {
+        "word": "warmth",
+        "meaning": "温暖"
+      },
+      {
+        "word": "depth",
+        "meaning": "深度"
+      }
+    ]
+  },
+  {
+    "id": "affix-071",
+    "affix": "-cy",
+    "kind": "suffix",
+    "coreMeaning": "性质；地位；状态",
+    "posEffect": "常由形容词构名词",
+    "examples": [
+      {
+        "word": "accuracy",
+        "meaning": "准确性"
+      },
+      {
+        "word": "privacy",
+        "meaning": "隐私"
+      }
+    ]
+  },
+  {
+    "id": "affix-072",
+    "affix": "-able/-ible",
+    "kind": "suffix",
+    "coreMeaning": "能被……；适合……",
+    "posEffect": "多构形容词",
+    "examples": [
+      {
+        "word": "readable",
+        "meaning": "易读的"
+      },
+      {
+        "word": "visible",
+        "meaning": "可见的"
+      }
+    ]
+  },
+  {
+    "id": "affix-073",
+    "affix": "-ful",
+    "kind": "suffix",
+    "coreMeaning": "充满；具有；一满量",
+    "posEffect": "多构形容词，也构量词名词",
+    "examples": [
+      {
+        "word": "helpful",
+        "meaning": "有帮助的"
+      },
+      {
+        "word": "spoonful",
+        "meaning": "一勺"
+      }
+    ]
+  },
+  {
+    "id": "affix-074",
+    "affix": "-less",
+    "kind": "suffix",
+    "coreMeaning": "没有；缺少",
+    "posEffect": "多由名词构形容词",
+    "examples": [
+      {
+        "word": "careless",
+        "meaning": "粗心的"
+      },
+      {
+        "word": "hopeless",
+        "meaning": "绝望的"
+      }
+    ]
+  },
+  {
+    "id": "affix-075",
+    "affix": "-ous",
+    "kind": "suffix",
+    "coreMeaning": "具有所说特性",
+    "posEffect": "常构形容词",
+    "examples": [
+      {
+        "word": "dangerous",
+        "meaning": "危险的"
+      },
+      {
+        "word": "famous",
+        "meaning": "著名的"
+      }
+    ]
+  },
+  {
+    "id": "affix-076",
+    "affix": "-ive",
+    "kind": "suffix",
+    "coreMeaning": "具有某种作用或倾向",
+    "posEffect": "多构形容词",
+    "examples": [
+      {
+        "word": "active",
+        "meaning": "活跃的"
+      },
+      {
+        "word": "creative",
+        "meaning": "有创造力的"
+      }
+    ]
+  },
+  {
+    "id": "affix-077",
+    "affix": "-ic/-ical",
+    "kind": "suffix",
+    "coreMeaning": "与……有关；具有……性质",
+    "posEffect": "构形容词，两形式不总可互换",
+    "examples": [
+      {
+        "word": "historic",
+        "meaning": "有历史意义的"
+      },
+      {
+        "word": "historical",
+        "meaning": "有关历史的"
+      }
+    ]
+  },
+  {
+    "id": "affix-078",
+    "affix": "-ary/-ory",
+    "kind": "suffix",
+    "coreMeaning": "与……有关；有特定用途",
+    "posEffect": "可构形容词或名词",
+    "examples": [
+      {
+        "word": "imaginary",
+        "meaning": "想象的"
+      },
+      {
+        "word": "observatory",
+        "meaning": "观测台"
+      }
+    ]
+  },
+  {
+    "id": "affix-079",
+    "affix": "-ant/-ent",
+    "kind": "suffix",
+    "coreMeaning": "执行者；处于某状态",
+    "posEffect": "构名词或形容词",
+    "examples": [
+      {
+        "word": "assistant",
+        "meaning": "助手"
+      },
+      {
+        "word": "dependent",
+        "meaning": "依赖的"
+      }
+    ]
+  },
+  {
+    "id": "affix-080",
+    "affix": "-y",
+    "kind": "suffix",
+    "coreMeaning": "有……的；像……的",
+    "posEffect": "常由名词构形容词",
+    "examples": [
+      {
+        "word": "rainy",
+        "meaning": "多雨的"
+      },
+      {
+        "word": "sleepy",
+        "meaning": "困倦的"
+      }
+    ]
+  },
+  {
+    "id": "affix-081",
+    "affix": "-ly",
+    "kind": "suffix",
+    "coreMeaning": "以某种方式；具有某特征",
+    "posEffect": "多构副词，也有形容词用法",
+    "examples": [
+      {
+        "word": "quickly",
+        "meaning": "迅速地"
+      },
+      {
+        "word": "friendly",
+        "meaning": "友好的"
+      }
+    ]
+  },
+  {
+    "id": "affix-082",
+    "affix": "-ward",
+    "kind": "suffix",
+    "coreMeaning": "朝向；趋向",
+    "posEffect": "多构副词或形容词",
+    "examples": [
+      {
+        "word": "forward",
+        "meaning": "向前"
+      },
+      {
+        "word": "homeward",
+        "meaning": "归家的"
+      }
+    ]
+  },
+  {
+    "id": "affix-083",
+    "affix": "-wise",
+    "kind": "suffix",
+    "coreMeaning": "朝某方向；就……而言",
+    "posEffect": "多构副词",
+    "examples": [
+      {
+        "word": "clockwise",
+        "meaning": "顺时针地"
+      },
+      {
+        "word": "lengthwise",
+        "meaning": "纵向地"
+      }
+    ]
+  },
+  {
+    "id": "affix-084",
+    "affix": "-ize/-ise",
+    "kind": "suffix",
+    "coreMeaning": "使成为；使具备",
+    "posEffect": "多构动词，美式常见 -ize",
+    "examples": [
+      {
+        "word": "modernize",
+        "meaning": "使现代化"
+      },
+      {
+        "word": "organise",
+        "meaning": "组织"
+      }
+    ]
+  },
+  {
+    "id": "affix-085",
+    "affix": "-ify",
+    "kind": "suffix",
+    "coreMeaning": "使成为；赋予性质",
+    "posEffect": "常构动词",
+    "examples": [
+      {
+        "word": "simplify",
+        "meaning": "简化"
+      },
+      {
+        "word": "purify",
+        "meaning": "净化"
+      }
+    ]
+  },
+  {
+    "id": "affix-086",
+    "affix": "-ate",
+    "kind": "suffix",
+    "coreMeaning": "使成为；执行某事",
+    "posEffect": "常构动词，也见于其他词类",
+    "examples": [
+      {
+        "word": "activate",
+        "meaning": "激活"
+      },
+      {
+        "word": "motivate",
+        "meaning": "激励"
+      }
+    ]
+  },
+  {
+    "id": "affix-087",
+    "affix": "-en",
+    "kind": "suffix",
+    "coreMeaning": "使变成；变成",
+    "posEffect": "常由形容词构动词",
+    "examples": [
+      {
+        "word": "widen",
+        "meaning": "加宽"
+      },
+      {
+        "word": "strengthen",
+        "meaning": "增强"
+      }
+    ]
+  },
+  {
+    "id": "affix-088",
+    "affix": "-ish",
+    "kind": "suffix",
+    "coreMeaning": "有点；像；属于",
+    "posEffect": "常构形容词",
+    "examples": [
+      {
+        "word": "childish",
+        "meaning": "孩子气的"
+      },
+      {
+        "word": "greenish",
+        "meaning": "略带绿色的"
+      }
+    ]
+  },
+  {
+    "id": "affix-089",
+    "affix": "-some",
+    "kind": "suffix",
+    "coreMeaning": "引起；具有……特点",
+    "posEffect": "构形容词",
+    "examples": [
+      {
+        "word": "troublesome",
+        "meaning": "令人烦恼的"
+      },
+      {
+        "word": "tiresome",
+        "meaning": "令人厌烦的"
+      }
+    ]
+  },
+  {
+    "id": "affix-090",
+    "affix": "-like",
+    "kind": "suffix",
+    "coreMeaning": "像某物；具有某物特征",
+    "posEffect": "多由名词构形容词",
+    "examples": [
+      {
+        "word": "childlike",
+        "meaning": "孩子般天真的"
+      },
+      {
+        "word": "lifelike",
+        "meaning": "逼真的"
+      }
+    ]
+  },
+  {
+    "id": "affix-091",
+    "affix": "-proof",
+    "kind": "suffix",
+    "coreMeaning": "防某种影响",
+    "posEffect": "构形容词，有时也构动词",
+    "examples": [
+      {
+        "word": "waterproof",
+        "meaning": "防水的"
+      },
+      {
+        "word": "fireproof",
+        "meaning": "防火的"
+      }
+    ]
+  },
+  {
+    "id": "affix-092",
+    "affix": "-free",
+    "kind": "suffix",
+    "coreMeaning": "无某成分；免去某费用",
+    "posEffect": "构形容词，常带连字符",
+    "examples": [
+      {
+        "word": "sugar-free",
+        "meaning": "无糖的"
+      },
+      {
+        "word": "duty-free",
+        "meaning": "免税的"
+      }
+    ]
+  },
+  {
+    "id": "affix-093",
+    "affix": "-ee",
+    "kind": "suffix",
+    "coreMeaning": "接受动作的人；处于该状态者",
+    "posEffect": "常构指人名词",
+    "examples": [
+      {
+        "word": "employee",
+        "meaning": "雇员"
+      },
+      {
+        "word": "trainee",
+        "meaning": "受训人员"
+      }
+    ]
+  },
+  {
+    "id": "affix-094",
+    "affix": "-ess",
+    "kind": "suffix",
+    "coreMeaning": "女性身份（部分称呼仍常见）",
+    "posEffect": "构指女性名词",
+    "examples": [
+      {
+        "word": "actress",
+        "meaning": "女演员"
+      },
+      {
+        "word": "princess",
+        "meaning": "公主"
+      }
+    ]
+  },
+  {
+    "id": "affix-095",
+    "affix": "-let",
+    "kind": "suffix",
+    "coreMeaning": "小型；简装版本",
+    "posEffect": "多构名词",
+    "examples": [
+      {
+        "word": "booklet",
+        "meaning": "小册子"
+      },
+      {
+        "word": "leaflet",
+        "meaning": "传单"
+      }
+    ]
+  },
+  {
+    "id": "affix-096",
+    "affix": "-ling",
+    "kind": "suffix",
+    "coreMeaning": "幼小；属于所指类别",
+    "posEffect": "多构名词",
+    "examples": [
+      {
+        "word": "duckling",
+        "meaning": "小鸭"
+      },
+      {
+        "word": "seedling",
+        "meaning": "幼苗"
+      }
+    ]
+  },
+  {
+    "id": "affix-097",
+    "affix": "-logy",
+    "kind": "suffix",
+    "coreMeaning": "学科；专题研究",
+    "posEffect": "古典构词后项，多构名词",
+    "examples": [
+      {
+        "word": "biology",
+        "meaning": "生物学"
+      },
+      {
+        "word": "geology",
+        "meaning": "地质学"
+      }
+    ]
+  },
+  {
+    "id": "affix-098",
+    "affix": "-graph",
+    "kind": "suffix",
+    "coreMeaning": "记录或书写用物；写下的东西",
+    "posEffect": "古典构词后项，多构名词",
+    "examples": [
+      {
+        "word": "photograph",
+        "meaning": "照片"
+      },
+      {
+        "word": "seismograph",
+        "meaning": "地震仪"
+      }
+    ]
+  },
+  {
+    "id": "affix-099",
+    "affix": "-scope",
+    "kind": "suffix",
+    "coreMeaning": "观察用仪器",
+    "posEffect": "古典构词后项，构名词",
+    "examples": [
+      {
+        "word": "microscope",
+        "meaning": "显微镜"
+      },
+      {
+        "word": "telescope",
+        "meaning": "望远镜"
+      }
+    ]
+  },
+  {
+    "id": "affix-100",
+    "affix": "-meter",
+    "kind": "suffix",
+    "coreMeaning": "测量用仪器",
+    "posEffect": "古典构词后项，构名词",
+    "examples": [
+      {
+        "word": "thermometer",
+        "meaning": "温度计"
+      },
+      {
+        "word": "speedometer",
+        "meaning": "速度表"
+      }
+    ]
+  }
+]

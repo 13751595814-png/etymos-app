@@ -1,0 +1,116 @@
+# Attested paths and selected semantic bridges for entries with sparse source markup.
+recent|拉丁语 recens → 法语 récent → 英语 recent|近来发生或形成 → 时间上离现在不远。
+scared|中古英语 scaren → 英语 scare + -ed|使惊恐 → 处在受惊状态。
+center|希腊语 kéntron → 拉丁语 centrum → 古法语 centre → 英语 centre／center|圆规的尖点 → 圆心 → 中央或活动中心。
+colour|拉丁语 color → 古法语 colour → 中古英语 colour → 英语 colour|表面的色泽 → 颜色；也可指给事物上色。
+goods|古英语 gōd（好东西）→ 中古英语 goodes → 英语 goods|有价值的物品 → 商品或可搬运物品。
+neighbor|古英语 nēahgebūr → 中古英语 neighebour → 英语 neighbour／neighbor|住得近的人 → 邻居。
+temperature|拉丁语 temperātūra → 法语 température → 英语 temperature|调配后的状态 → 对冷热程度的测量。
+shopping|古英语 sceoppa → 中古英语 shoppe → 英语 shop + -ing|店铺 → 在商店买东西 → 购物。
+robot|捷克语 robota → 捷克语 robot → 英语 robot|苦役、强制劳作 → 拟人劳动机器 → 可自动操控的机器。
+running|古英语 rinnan／iernan → 英语 run + -ing|奔跑 → 跑步这一活动；也可形容正在运转。
+worried|古英语 wyrgan → 英语 worry + -ed|掐住、纠缠 → 折磨人的顾虑 → 感到担心。
+turkey|英语 Turkey／Turkey cock → 英语 turkey|早先和经土耳其贸易而来的异域鸟名相混用 → 北美本土的火鸡。
+sandwich|英格兰地名 Sandwich → 三明治伯爵头衔 Sandwich → 英语 sandwich|贵族头衔用来命名夹在面包中的食物 → 三明治。
+opera|拉丁语 opus 的复数 opera → 意大利语 opera → 英语 opera|作品、创作 → 有歌唱与舞台表演的歌剧。
+basement|英语 base + -ment → 英语 basement|建筑物的底部 → 位于地面下的楼层。
+scarf|中古法语 escarpe（佩带物）→ 英语 scarf|围挂或披戴的长布 → 围巾。
+flour|古法语 flor／flour → 中古英语 flour → 英语 flour|花、最好的部分 → 筛出的精细谷粉 → 面粉。
+fried|古法语 frire → 英语 fry + -ed|在热油中烹制 → 用油炸过或煎过。
+flu|意大利语 influenza → 英语 influenza 的缩略 flu|疾病曾归因于外界影响 → 流行性感冒 → 口语缩写。
+workplace|英语 work + place → 英语 workplace|进行工作的位置 → 工作场所。
+crossing|中古英语 crossen → 英语 cross + -ing|穿过一边到另一边 → 穿越动作或可以穿越的地方。
+anybody|古英语 ænig 与 bodig 的后代 any + body → 英语 anybody|任何一个人 → 不限定身份的代词。
+requirement|古法语 requerre → 英语 require + -ment|提出必需条件 → 所要求的事物或条件。
+including|拉丁语 inclūdere → 英语 include + -ing|围在里面 → 将某一项列入整体。
+journalist|法语 journaliste → 英语 journalist|与日刊和新闻写作有关的人 → 新闻工作者。
+movie|英语 moving picture → 美式英语 movie|可移动的画面 → 电影。
+computer|拉丁语 computāre → 英语 compute + -er|计算的人或装置 → 可按程序处理数据的计算机。
+focus|拉丁语 focus → 新拉丁语 focus → 英语 focus|炉火所在处 → 光线会聚处 → 注意力集中的对象。
+indicate|拉丁语 indicāre → 英语 indicate|指出或使人知道 → 指示、表明。
+training|古法语 trainer → 英语 train + -ing|牵引、引导 → 通过反复练习使人掌握技能 → 训练。
+cafe|阿拉伯语 qahwa → 土耳其语 kahve → 法语 café（经意大利语传播）→ 英语 cafe|饮品咖啡 → 供应咖啡或简餐的店。
+radio|拉丁语 radius → 英语 radiotelegraphy／radiotelephony → 英语 radio|由一点发出的射线 → 无线电传送 → 收音机或广播。
+unit|拉丁语 ūnus → 英语 unity → 英语 unit|单一、统一 → 可计数或可独立工作的一个单位。
+cancer|拉丁语 cancer → 英语 cancer|蟹；古人以蟹形比拟病变 → 癌症。
+means|古法语 moyen → 英语 mean 的复数用法 means|中介手段 → 达成某结果的方法或资源。
+painting|古法语 peint → 英语 paint + -ing|涂色、着色 → 绘画动作或画成的作品。
+scientist|拉丁语 scientia → 英语 science + -ist → 英语 scientist|从事系统知识研究的人 → 科学家。
+insurance|古法语 enseurer → 英语 insure + -ance|使有保障 → 按约分摊风险的安排。
+boundary|法语来源的英语 bound + -ary → 英语 boundary|限界 → 两块区域的分界线。
+greeting|古英语 grētan → 英语 greet + -ing|向来人致意 → 问候的话或动作。
+growing|古英语 grōwan → 英语 grow + -ing|长大或增加 → 处在增长或发育中。
+theatre|希腊语 théatron → 拉丁语 theātrum → 古法语 theatre → 英语 theatre|观看表演的地方 → 剧院或表演艺术。
+following|古英语 folgian → 英语 follow + -ing|跟在后面 → 随后出现的或列在下文的事物。
+primary|拉丁语 prīmārius → 英语 primary|位于首位 → 最基本、最重要或最早阶段。
+works|古英语 weorc → 英语 work + -s|工作成果 → 作品；也可指工厂设施。
+being|古英语 bēon → 英语 be + -ing|处在存在状态 → 存在本身或一个生物、人物。
+anymore|英语 any + more → 英语 anymore|还存在更多时间或次数 → 否定句里的不再。
+medium|拉丁语 medium → 英语 medium|夹在两端之间 → 中等程度或传递事物的媒介。
+component|拉丁语 compōnere → 拉丁语 compōnēns → 英语 component|把各部分摆在一起 → 组成整体的一个部分。
+tired|古英语 tēorian → 英语 tire + -ed|耗尽力气 → 感到疲惫。
+lab|拉丁语 labōrāre → 英语 laboratory → 英语 lab|做实验和研究的房间 → 实验室的口语缩称。
+crossroads|英语 cross + roads → 英语 crossroads|道路交叉处 → 比喻需要作选择的关口。
+warning|古英语 warnian → 英语 warn + -ing|事先让人留心危险 → 警告。
+bother|中古英语 botheren 形式的关系未定；现代英语 bother 的早期来路有争议|使人烦扰 → 打扰；也可指为某事费心。
+settlement|古英语 settan → 英语 settle + -ment|安置下来 → 定居点；也可指争议处理的结果。
+communicate|拉丁语 commūnicāre → 英语 communicate|使共同分享 → 传达消息、交流。
+immigration|拉丁语 immigrāre → 英语 immigrate + -ion|迁入一地 → 向某国移民的现象。
+worn|古英语 werian → 英语 wear 的过去分词 worn|穿戴或反复使用 → 被磨损的状态。
+mall|意大利语 palla maglio → 英语 pall-mall／mall → 美式英语 mall|槌球场地 → 步行大道 → 集中的购物场所。
+humor|拉丁语 hūmor → 古法语 humeur → 英语 humour／humor|体液 → 性情 → 使人发笑的能力或趣味。
+good-bye|英语 God be with ye → godbwye → goodbye／good-bye|愿上帝与你同在的离别祝福 → 日常告别语。
+carving|古英语 ceorfan → 英语 carve + -ing|切刻材料 → 雕刻过程或做出的成品。
+ha|英语拟声感叹词 ha；与其他语言相近的形式可独立产生|笑或突然反应的发声 → 惊讶、嘲笑或得意的感叹。
+concrete|拉丁语 concrēscere → 拉丁语 concrētus → 英语 concrete|凝聚成实体 → 具体的；凝固成的建筑材料混凝土。
+granddaughter|英语 grand-（亲属前缀）+ daughter（古英语 dohtor）→ granddaughter|女儿一词前标出隔代关系 → 孙女或外孙女。
+dumpling|英语 dump + -ling 是一种解释；早期词源仍有争议|小面团或带馅面团 → 煮、蒸等方法制成的饺子或面团。
+ad|英语 advertisement → 英语 ad|广告的口语简称。
+doll|英语 Doll（Dorothy 的昵称）→ 英语 doll|昵称 → 玩具娃娃的名称。
+zip|英语模仿快速移动的声音 zip → 英语 zip|嗖的一声或迅速移动 → 拉链动作；也指拉链。
+gym|希腊语 gymnásion → 拉丁语 gymnasium → 英语 gymnasium → gym|身体锻炼场所 → 体育馆或健身房的缩称。
+kangaroo|Guugu Yimithirr 语 gangurru → 英语 kangaroo|澳洲原住民用以称呼一种袋鼠的名称 → 英语袋鼠。
+reliable|拉丁语 religāre → 古法语 relier → 英语 rely + -able|可把信任放在某人某物上 → 可靠的。
+disappointed|古法语 desapointer → 英语 disappoint + -ed|解除委任 → 预期落空 → 感到失望。
+deadline|英语 dead + line → 英语 deadline|不可越过的界线 → 最迟可接受的时间点。
+refrigerator|拉丁语 refrīgerāre → 英语 refrigerate + -or|使冷却 → 保持低温的设备。
+jewelry|古法语 joel → 英语 jewel + -ry → 美式英语 jewelry|珠宝饰物 → 珠宝首饰的集合称呼。
+afterward|古英语 æfterweard → 英语 afterward|在某事之后 → 后来。
+tolerate|拉丁语 tolerāre → 英语 tolerate|忍受负担 → 容忍或承受。
+grandchild|英语 grand-（亲属前缀）+ child（古英语 cild）→ grandchild|子女词前加隔代成分 → 孙辈。
+surrounding|古法语 suronder → 英语 surround + -ing|流漫、淹没 → 在四周包围 → 周围的。
+negotiate|拉丁语 negōtiārī → 英语 negotiate|办理事务、交易 → 协商达成安排。
+embarrassed|法语 embarrasser → 英语 embarrass + -ed|使受阻 → 使难堪 → 感到尴尬。
+crowded|中古英语 crouden → 英语 crowd + -ed|向一处挤压或聚集 → 人多拥挤。
+disappointment|英语 disappoint + -ment → 英语 disappointment|预期落空的经历 → 失望或令人失望的事。
+gifted|古诺斯语 gift 与古英语相近形式 → 英语 gift + -ed|被赋予某种能力 → 有天赋。
+nursing|古法语 norrice → 英语 nurse + -ing|喂养或照顾他人 → 护理。
+recording|拉丁语 recordārī → 古法语 recorder → 英语 record + -ing|记住、记载 → 把声音或画面保留下来。
+remains|拉丁语 remanēre → 古法语 remaindre → 英语 remain + -s|留下来 → 剩余物、残迹或遗骸。
+badminton|英格兰地名 Badminton → 英语 badminton|以地名称呼一种隔网击球运动 → 羽毛球。
+harbour|古英语 herebeorg → 中古英语 herberwe → 英语 harbour／harbor|队伍可暂住避难的地方 → 船可躲避风浪和停泊的港湾。
+lorry|英式英语 lorry；可能与北方方言 lurry（拖动）有关|早期载货车或平车 → 货运卡车。
+woollen|古英语 wullen → 英语 woollen／woolen|由羊毛制成 → 羊毛的。
+yoghurt|土耳其语 yoğurt → 英语 yoghurt／yogurt|通过发酵制成的乳品 → 酸奶。
+embarrassing|法语 embarrasser → 英语 embarrass + -ing|使处境窘迫 → 令人尴尬。
+detective|拉丁语 dētegere → 英语 detect + -ive → 英语 detective|揭开遮盖、查出 → 负责调查案件的人。
+frightened|古英语 fyrhtu → 英语 fright → frighten + -ed|恐惧 → 受到惊吓的状态。
+promising|拉丁语 prōmittere → 英语 promise + -ing|预先保证 → 显示将来可能取得好结果。
+jazz|美式英语爵士乐称呼 jazz；更早来路未有定论|早期常和活力联系在一起 → 以摇摆节奏和即兴演奏为代表的音乐类型。
+qualified|拉丁语 quālis → 英语 qualify + -ed|规定资格 → 具备所需资格。
+optional|拉丁语 optiō → 英语 option + -al|选择的机会 → 可以由人自行选择。
+cab|法语 cabriolet → 英语 cabriolet → 英语 cab|轻便的出租马车 → 出租汽车或司机室。
+surroundings|英语 surround + -ing + -s → 英语 surroundings|在四周的东西 → 周围环境。
+zoo|希腊语 zôion → 英语 zoological garden → 英语 zoo|专门展示活体动物的园地 → 动物园的缩称。
+freezing|古英语 frēosan → 英语 freeze + -ing|变成冰 → 处在结冰温度附近或让人觉得极冷。
+delighted|古法语 delitier → 英语 delight + -ed|带来快意 → 感到很高兴。
+disappoint|古法语 desapointer → 中古英语 disapointen → 英语 disappoint|解除委任或安排 → 使期待落空。
+disturbing|拉丁语 disturbāre → 英语 disturb + -ing|打乱平静状态 → 令人不安。
+waitress|英语 waiter + -ess → 英语 waitress|以等待、侍候为职业 → 女餐厅服务员。
+wounded|古英语 wund → 英语 wound + -ed|受伤、造成伤处 → 身体受伤的状态。
+enjoyable|古法语 enjoir → 英语 enjoy + -able|从事情中感觉欢喜 → 令人愉快。
+cooked|拉丁语 coquus → 古英语 cōc → 英语 cook + -ed|以热量加工食物 → 煮熟了的。
+botanical|希腊语 botánē → 英语 botanic + -al|可供采食的草木 → 与植物或植物学有关的。
+accustomed|古法语 acostumer → 英语 accustom + -ed|让某种做法成为习惯 → 已经习惯。
+annoyed|古法语 anoier → 英语 annoy + -ed|使苦恼或烦扰 → 觉得恼火。
+disgusting|法语 dégoûter → 英语 disgust + -ing|使失去食欲或嫌恶 → 令人恶心或厌恶的。

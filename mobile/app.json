@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Etymos",
+    "slug": "etymos-ios",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "scheme": "etymos",
+    "splash": {
+      "backgroundColor": "#09090B"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.etymos.vocab.sideload",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "用于拍摄英语错题并进行本地压缩与 AI 错因解析",
+        "NSPhotoLibraryUsageDescription": "用于从相册导入错题截图或导出侧载数据快照",
+        "UIStatusBarStyle": "UIStatusBarStyleLightContent",
+        "UIViewControllerBasedStatusBarAppearance": false,
+        "UIFileSharingEnabled": true,
+        "LSSupportsOpeningDocumentsInPlace": true,
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "允许 Etymos 访问相机以拍摄英语错题"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "允许 Etymos 访问相册以导入错题图片"
+        }
+      ]
+    ]
+  }
+}

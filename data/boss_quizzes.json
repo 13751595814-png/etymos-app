@@ -1,0 +1,8146 @@
+[
+  {
+    "id": "unit-001-boss-1",
+    "unitId": "unit-001",
+    "targetWord": "attract",
+    "meaningZh": "吸引、诱惑；有吸引力",
+    "coreRoot": "tract",
+    "rootMeaning": "拉拖",
+    "options": [
+      "in-",
+      "at-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "at-",
+    "explanationZh": "at- 与 tract 接合，拼成表示“吸引”的 attract。"
+  },
+  {
+    "id": "unit-001-boss-2",
+    "unitId": "unit-001",
+    "targetWord": "distract",
+    "meaningZh": "转移、分心、使发狂",
+    "coreRoot": "tract",
+    "rootMeaning": "拉拖",
+    "options": [
+      "pro-",
+      "un-",
+      "dis-",
+      "re-"
+    ],
+    "correctOption": "dis-",
+    "explanationZh": "dis- 与 tract 接合，拼成表示“使分心”的 distract。"
+  },
+  {
+    "id": "unit-001-boss-3",
+    "unitId": "unit-001",
+    "targetWord": "extract",
+    "meaningZh": "榨出物、精汁、摘录、选段；取出、采掘、榨取、摘录、吸取",
+    "coreRoot": "tract",
+    "rootMeaning": "拉拖",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "ex-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 tract 接合，拼成表示“提取”的 extract。"
+  },
+  {
+    "id": "unit-001-boss-4",
+    "unitId": "unit-001",
+    "targetWord": "contract",
+    "meaningZh": "合约、婚约、契约；使皱缩、使缩短、感染、订约、缔结；皱缩、订约、收缩",
+    "coreRoot": "tract",
+    "rootMeaning": "拉拖",
+    "options": [
+      "con-",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 tract 接合，拼成表示“合同”的 contract。"
+  },
+  {
+    "id": "unit-002-boss-1",
+    "unitId": "unit-002",
+    "targetWord": "revise",
+    "meaningZh": "校订、修正、改样；校订、修正、校正",
+    "coreRoot": "vise",
+    "rootMeaning": "看见",
+    "options": [
+      "de-",
+      "in-",
+      "re-",
+      "pre-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 vise 接合，拼成表示“校订”的 revise。"
+  },
+  {
+    "id": "unit-002-boss-2",
+    "unitId": "unit-002",
+    "targetWord": "supervise",
+    "meaningZh": "监督、管理、指导",
+    "coreRoot": "vise",
+    "rootMeaning": "看见",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "super-"
+    ],
+    "correctOption": "super-",
+    "explanationZh": "super- 与 vise 接合，拼成表示“监督”的 supervise。"
+  },
+  {
+    "id": "unit-002-boss-3",
+    "unitId": "unit-002",
+    "targetWord": "provide",
+    "meaningZh": "提供、供应、规定、预备；作准备、抚养、规定",
+    "coreRoot": "vide",
+    "rootMeaning": "看见",
+    "options": [
+      "pro-",
+      "in-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 vide 接合，拼成表示“提供”的 provide。"
+  },
+  {
+    "id": "unit-003-boss-1",
+    "unitId": "unit-003",
+    "targetWord": "import",
+    "meaningZh": "进口货、进口、输入、含义、重要性；输入、引入、进口、含……的意思、重要；有关系",
+    "coreRoot": "port",
+    "rootMeaning": "搬运",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "im-"
+    ],
+    "correctOption": "im-",
+    "explanationZh": "im- 与 port 接合，拼成表示“进口”的 import。"
+  },
+  {
+    "id": "unit-003-boss-2",
+    "unitId": "unit-003",
+    "targetWord": "export",
+    "meaningZh": "输出品、输出；输出、出口；输出物资",
+    "coreRoot": "port",
+    "rootMeaning": "搬运",
+    "options": [
+      "ex-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 port 接合，拼成表示“出口”的 export。"
+  },
+  {
+    "id": "unit-003-boss-3",
+    "unitId": "unit-003",
+    "targetWord": "transport",
+    "meaningZh": "运输、运输工具、激动、狂喜、流放犯；传送、运输、流放",
+    "coreRoot": "port",
+    "rootMeaning": "搬运",
+    "options": [
+      "in-",
+      "trans-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "trans-",
+    "explanationZh": "trans- 与 port 接合，拼成表示“运输”的 transport。"
+  },
+  {
+    "id": "unit-003-boss-4",
+    "unitId": "unit-003",
+    "targetWord": "transportation",
+    "meaningZh": "运输、输送、交通车辆",
+    "coreRoot": "portation",
+    "rootMeaning": "搬运",
+    "options": [
+      "con-",
+      "ex-",
+      "trans-",
+      "un-"
+    ],
+    "correctOption": "trans-",
+    "explanationZh": "trans- 与 portation 接合，拼成表示“运输”的 transportation。"
+  },
+  {
+    "id": "unit-004-boss-1",
+    "unitId": "unit-004",
+    "targetWord": "introduce",
+    "meaningZh": "介绍、引入、采用、输入",
+    "coreRoot": "duce",
+    "rootMeaning": "引导",
+    "options": [
+      "intro-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "intro-",
+    "explanationZh": "intro- 与 duce 接合，拼成表示“介绍”的 introduce。"
+  },
+  {
+    "id": "unit-004-boss-2",
+    "unitId": "unit-004",
+    "targetWord": "produce",
+    "meaningZh": "生产品、物产、后代；产生、生产、提出、出示；生产、制造",
+    "coreRoot": "duce",
+    "rootMeaning": "引导",
+    "options": [
+      "re-",
+      "pro-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 duce 接合，拼成表示“生产”的 produce。"
+  },
+  {
+    "id": "unit-004-boss-3",
+    "unitId": "unit-004",
+    "targetWord": "reduce",
+    "meaningZh": "减少、分解、降低、使衰退、把……分解、把……归纳；减少、减肥、缩小",
+    "coreRoot": "duce",
+    "rootMeaning": "引导",
+    "options": [
+      "pro-",
+      "un-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 duce 接合，拼成表示“减少”的 reduce。"
+  },
+  {
+    "id": "unit-004-boss-4",
+    "unitId": "unit-004",
+    "targetWord": "conduct",
+    "meaningZh": "行为、举动、指导；为人、指挥、管理、实施；领导、传导、指挥",
+    "coreRoot": "duct",
+    "rootMeaning": "引导",
+    "options": [
+      "pro-",
+      "ex-",
+      "un-",
+      "con-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 duct 接合，拼成表示“进行”的 conduct。"
+  },
+  {
+    "id": "unit-005-boss-1",
+    "unitId": "unit-005",
+    "targetWord": "inspect",
+    "meaningZh": "检查、检阅、检验；检查",
+    "coreRoot": "spect",
+    "rootMeaning": "观看",
+    "options": [
+      "ex-",
+      "in-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 spect 接合，拼成表示“检查”的 inspect。"
+  },
+  {
+    "id": "unit-005-boss-2",
+    "unitId": "unit-005",
+    "targetWord": "prospect",
+    "meaningZh": "景色、展望；勘探、勘察；勘探、有前途",
+    "coreRoot": "spect",
+    "rootMeaning": "观看",
+    "options": [
+      "con-",
+      "ex-",
+      "pro-",
+      "un-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 spect 接合，拼成表示“前景”的 prospect。"
+  },
+  {
+    "id": "unit-005-boss-3",
+    "unitId": "unit-005",
+    "targetWord": "respect",
+    "meaningZh": "尊敬、尊重、问候；尊敬、注意、遵守",
+    "coreRoot": "spect",
+    "rootMeaning": "观看",
+    "options": [
+      "in-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 spect 接合，拼成表示“尊重”的 respect。"
+  },
+  {
+    "id": "unit-005-boss-4",
+    "unitId": "unit-005",
+    "targetWord": "inspection",
+    "meaningZh": "检验、检查、视察",
+    "coreRoot": "spection",
+    "rootMeaning": "观看",
+    "options": [
+      "in-",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 spection 接合，拼成表示“检验”的 inspection。"
+  },
+  {
+    "id": "unit-006-boss-1",
+    "unitId": "unit-006",
+    "targetWord": "predict",
+    "meaningZh": "预知、预言、预报",
+    "coreRoot": "dict",
+    "rootMeaning": "说出",
+    "options": [
+      "de-",
+      "in-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 dict 接合，拼成表示“预测”的 predict。"
+  },
+  {
+    "id": "unit-006-boss-2",
+    "unitId": "unit-006",
+    "targetWord": "contradict",
+    "meaningZh": "反驳、与……抵触、与……矛盾；反驳",
+    "coreRoot": "dict",
+    "rootMeaning": "说出",
+    "options": [
+      "in-",
+      "pro-",
+      "re-",
+      "contra-"
+    ],
+    "correctOption": "contra-",
+    "explanationZh": "contra- 与 dict 接合，拼成表示“反驳”的 contradict。"
+  },
+  {
+    "id": "unit-006-boss-3",
+    "unitId": "unit-006",
+    "targetWord": "prediction",
+    "meaningZh": "预言、预报",
+    "coreRoot": "diction",
+    "rootMeaning": "说出",
+    "options": [
+      "pre-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 diction 接合，拼成表示“预言”的 prediction。"
+  },
+  {
+    "id": "unit-007-boss-1",
+    "unitId": "unit-007",
+    "targetWord": "express",
+    "meaningZh": "快车、快递、专使；明确的、丝毫不差的、专门的、快的；表达、表示、表露",
+    "coreRoot": "press",
+    "rootMeaning": "按压",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "ex-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 press 接合，拼成表示“表达”的 express。"
+  },
+  {
+    "id": "unit-007-boss-2",
+    "unitId": "unit-007",
+    "targetWord": "impress",
+    "meaningZh": "印象、特征、印记；使有印象、印、铭刻、传送、影响、强征；给人印象",
+    "coreRoot": "press",
+    "rootMeaning": "按压",
+    "options": [
+      "im-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "im-",
+    "explanationZh": "im- 与 press 接合，拼成表示“使印象深”的 impress。"
+  },
+  {
+    "id": "unit-007-boss-3",
+    "unitId": "unit-007",
+    "targetWord": "depress",
+    "meaningZh": "使沮丧、压低、降低、使萧条",
+    "coreRoot": "press",
+    "rootMeaning": "按压",
+    "options": [
+      "pre-",
+      "de-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 press 接合，拼成表示“使沮丧”的 depress。"
+  },
+  {
+    "id": "unit-007-boss-4",
+    "unitId": "unit-007",
+    "targetWord": "compress",
+    "meaningZh": "压缩、压紧；受压缩小",
+    "coreRoot": "press",
+    "rootMeaning": "按压",
+    "options": [
+      "pre-",
+      "de-",
+      "com-",
+      "ex-"
+    ],
+    "correctOption": "com-",
+    "explanationZh": "com- 与 press 接合，拼成表示“压缩”的 compress。"
+  },
+  {
+    "id": "unit-008-boss-1",
+    "unitId": "unit-008",
+    "targetWord": "inject",
+    "meaningZh": "注射、注入、使入轨",
+    "coreRoot": "ject",
+    "rootMeaning": "投掷",
+    "options": [
+      "in-",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 ject 接合，拼成表示“注入”的 inject。"
+  },
+  {
+    "id": "unit-008-boss-2",
+    "unitId": "unit-008",
+    "targetWord": "reject",
+    "meaningZh": "被拒之人、被弃之物、不合格品、次品；拒绝、抵制、否决、驳回、丢弃、呕出",
+    "coreRoot": "ject",
+    "rootMeaning": "投掷",
+    "options": [
+      "pro-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 ject 接合，拼成表示“拒绝”的 reject。"
+  },
+  {
+    "id": "unit-008-boss-3",
+    "unitId": "unit-008",
+    "targetWord": "project",
+    "meaningZh": "计划、设计、事业；计划、设计、投掷、发射、使凸出、放映；凸出",
+    "coreRoot": "ject",
+    "rootMeaning": "投掷",
+    "options": [
+      "de-",
+      "in-",
+      "pro-",
+      "pre-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 ject 接合，拼成表示“项目”的 project。"
+  },
+  {
+    "id": "unit-008-boss-4",
+    "unitId": "unit-008",
+    "targetWord": "object",
+    "meaningZh": "物体、目标、目的、对象、宾语、客体；反对、抱反感；提出……来反对",
+    "coreRoot": "ject",
+    "rootMeaning": "投掷",
+    "options": [
+      "in-",
+      "pro-",
+      "re-",
+      "ob-"
+    ],
+    "correctOption": "ob-",
+    "explanationZh": "ob- 与 ject 接合，拼成表示“物体”的 object。"
+  },
+  {
+    "id": "unit-009-boss-1",
+    "unitId": "unit-009",
+    "targetWord": "admit",
+    "meaningZh": "承认、接受、允许进入、容许；开向、容许、承认",
+    "coreRoot": "mit",
+    "rootMeaning": "送出",
+    "options": [
+      "con-",
+      "ad-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "ad-",
+    "explanationZh": "ad- 与 mit 接合，拼成表示“承认”的 admit。"
+  },
+  {
+    "id": "unit-009-boss-2",
+    "unitId": "unit-009",
+    "targetWord": "permit",
+    "meaningZh": "许可证、许可、执照、通行证；允许、容许、可能、使放手做；容许、给以机会、提供可能",
+    "coreRoot": "mit",
+    "rootMeaning": "送出",
+    "options": [
+      "ex-",
+      "pre-",
+      "per-",
+      "con-"
+    ],
+    "correctOption": "per-",
+    "explanationZh": "per- 与 mit 接合，拼成表示“许可”的 permit。"
+  },
+  {
+    "id": "unit-009-boss-3",
+    "unitId": "unit-009",
+    "targetWord": "submit",
+    "meaningZh": "使服从、使受到、委托、提交、认为；屈服、服从",
+    "coreRoot": "mit",
+    "rootMeaning": "送出",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "sub-"
+    ],
+    "correctOption": "sub-",
+    "explanationZh": "sub- 与 mit 接合，拼成表示“提交”的 submit。"
+  },
+  {
+    "id": "unit-009-boss-4",
+    "unitId": "unit-009",
+    "targetWord": "transmit",
+    "meaningZh": "传输、传染、传达、遗传、发射、传播；发射信号、留传下来",
+    "coreRoot": "mit",
+    "rootMeaning": "送出",
+    "options": [
+      "trans-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "trans-",
+    "explanationZh": "trans- 与 mit 接合，拼成表示“传输”的 transmit。"
+  },
+  {
+    "id": "unit-010-boss-1",
+    "unitId": "unit-010",
+    "targetWord": "prefer",
+    "meaningZh": "宁可、较喜欢、提出",
+    "coreRoot": "fer",
+    "rootMeaning": "携带",
+    "options": [
+      "in-",
+      "re-",
+      "pre-",
+      "de-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 fer 接合，拼成表示“更喜欢”的 prefer。"
+  },
+  {
+    "id": "unit-010-boss-2",
+    "unitId": "unit-010",
+    "targetWord": "refer",
+    "meaningZh": "提交、归诸于、把……提交、使求助于；提到、涉及、查阅、查询、咨询",
+    "coreRoot": "fer",
+    "rootMeaning": "携带",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "re-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 fer 接合，拼成表示“提及”的 refer。"
+  },
+  {
+    "id": "unit-010-boss-3",
+    "unitId": "unit-010",
+    "targetWord": "transfer",
+    "meaningZh": "迁移、移动、传递、转让、转移、过户、汇兑、换车；使转移、调转、调任、改变、传递、转让；转移、转学、转职、换车",
+    "coreRoot": "fer",
+    "rootMeaning": "携带",
+    "options": [
+      "trans-",
+      "pre-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "trans-",
+    "explanationZh": "trans- 与 fer 接合，拼成表示“转移”的 transfer。"
+  },
+  {
+    "id": "unit-010-boss-4",
+    "unitId": "unit-010",
+    "targetWord": "offer",
+    "meaningZh": "给予、出价、提议、意图、报价；提供、出价、奉献、试图、使出现、演出；出现、献祭、提议、求婚",
+    "coreRoot": "fer",
+    "rootMeaning": "携带",
+    "options": [
+      "ex-",
+      "of-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "of-",
+    "explanationZh": "of- 与 fer 接合，拼成表示“提议”的 offer。"
+  },
+  {
+    "id": "unit-011-boss-1",
+    "unitId": "unit-011",
+    "targetWord": "compose",
+    "meaningZh": "组成、写作、作曲、使平静；创作、排字",
+    "coreRoot": "pose",
+    "rootMeaning": "放置",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "com-"
+    ],
+    "correctOption": "com-",
+    "explanationZh": "com- 与 pose 接合，拼成表示“组成”的 compose。"
+  },
+  {
+    "id": "unit-011-boss-2",
+    "unitId": "unit-011",
+    "targetWord": "propose",
+    "meaningZh": "计划、打算、建议、提议、求；打算、求婚",
+    "coreRoot": "pose",
+    "rootMeaning": "放置",
+    "options": [
+      "pro-",
+      "un-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 pose 接合，拼成表示“提议”的 propose。"
+  },
+  {
+    "id": "unit-011-boss-3",
+    "unitId": "unit-011",
+    "targetWord": "oppose",
+    "meaningZh": "反对、以……对抗、抗争；反对",
+    "coreRoot": "pose",
+    "rootMeaning": "放置",
+    "options": [
+      "de-",
+      "op-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "op-",
+    "explanationZh": "op- 与 pose 接合，拼成表示“反对”的 oppose。"
+  },
+  {
+    "id": "unit-011-boss-4",
+    "unitId": "unit-011",
+    "targetWord": "expose",
+    "meaningZh": "使暴露、使曝光、揭穿、陈列",
+    "coreRoot": "pose",
+    "rootMeaning": "放置",
+    "options": [
+      "un-",
+      "con-",
+      "ex-",
+      "pro-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 pose 接合，拼成表示“暴露”的 expose。"
+  },
+  {
+    "id": "unit-012-boss-1",
+    "unitId": "unit-012",
+    "targetWord": "construct",
+    "meaningZh": "构造、建造、对……进行构思、作图；构成物",
+    "coreRoot": "struct",
+    "rootMeaning": "建造",
+    "options": [
+      "con-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 struct 接合，拼成表示“建造”的 construct。"
+  },
+  {
+    "id": "unit-012-boss-2",
+    "unitId": "unit-012",
+    "targetWord": "instruct",
+    "meaningZh": "教、教育、命令、通知",
+    "coreRoot": "struct",
+    "rootMeaning": "建造",
+    "options": [
+      "de-",
+      "in-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 struct 接合，拼成表示“指导”的 instruct。"
+  },
+  {
+    "id": "unit-012-boss-3",
+    "unitId": "unit-012",
+    "targetWord": "construction",
+    "meaningZh": "建筑、构造、建筑物",
+    "coreRoot": "struction",
+    "rootMeaning": "建造",
+    "options": [
+      "de-",
+      "in-",
+      "con-",
+      "pre-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 struction 接合，拼成表示“建筑”的 construction。"
+  },
+  {
+    "id": "unit-013-boss-1",
+    "unitId": "unit-013",
+    "targetWord": "reform",
+    "meaningZh": "改革、改正、改造；改革、改过、革新、重整；革新、改过",
+    "coreRoot": "form",
+    "rootMeaning": "形状",
+    "options": [
+      "pro-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 form 接合，拼成表示“改革”的 reform。"
+  },
+  {
+    "id": "unit-013-boss-2",
+    "unitId": "unit-013",
+    "targetWord": "transform",
+    "meaningZh": "使转换、改变、改造、使……变形；改变、转化、变换",
+    "coreRoot": "form",
+    "rootMeaning": "形状",
+    "options": [
+      "con-",
+      "ex-",
+      "trans-",
+      "un-"
+    ],
+    "correctOption": "trans-",
+    "explanationZh": "trans- 与 form 接合，拼成表示“改变”的 transform。"
+  },
+  {
+    "id": "unit-013-boss-3",
+    "unitId": "unit-013",
+    "targetWord": "conform",
+    "meaningZh": "使一致、使遵守、使符合；一致、符合、适应",
+    "coreRoot": "form",
+    "rootMeaning": "形状",
+    "options": [
+      "re-",
+      "un-",
+      "pro-",
+      "con-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 form 接合，拼成表示“符合”的 conform。"
+  },
+  {
+    "id": "unit-013-boss-4",
+    "unitId": "unit-013",
+    "targetWord": "inform",
+    "meaningZh": "通知、使了解、使充满；提供资料、告发",
+    "coreRoot": "form",
+    "rootMeaning": "形状",
+    "options": [
+      "in-",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 form 接合，拼成表示“通知”的 inform。"
+  },
+  {
+    "id": "unit-014-boss-1",
+    "unitId": "unit-014",
+    "targetWord": "convert",
+    "meaningZh": "皈依者、改变宗教信仰者；使改变信仰、转换、兑换、倒置；皈依",
+    "coreRoot": "vert",
+    "rootMeaning": "转向",
+    "options": [
+      "ex-",
+      "pre-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 vert 接合，拼成表示“转换”的 convert。"
+  },
+  {
+    "id": "unit-014-boss-2",
+    "unitId": "unit-014",
+    "targetWord": "divert",
+    "meaningZh": "转移、使欢娱；转移",
+    "coreRoot": "vert",
+    "rootMeaning": "转向",
+    "options": [
+      "re-",
+      "un-",
+      "pro-",
+      "di-"
+    ],
+    "correctOption": "di-",
+    "explanationZh": "di- 与 vert 接合，拼成表示“转移”的 divert。"
+  },
+  {
+    "id": "unit-014-boss-3",
+    "unitId": "unit-014",
+    "targetWord": "reverse",
+    "meaningZh": "相反、背面、倒退、挫折、失败；反面的、相反的、反向的、颠倒的；使颠倒、使逆转、使倒退、使反向；倒退、反向、倒转、反转",
+    "coreRoot": "verse",
+    "rootMeaning": "转向",
+    "options": [
+      "re-",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 verse 接合，拼成表示“反转”的 reverse。"
+  },
+  {
+    "id": "unit-014-boss-4",
+    "unitId": "unit-014",
+    "targetWord": "conversion",
+    "meaningZh": "转变、转换、改变宗教信仰、换位法",
+    "coreRoot": "version",
+    "rootMeaning": "转向",
+    "options": [
+      "un-",
+      "con-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 version 接合，拼成表示“转变”的 conversion。"
+  },
+  {
+    "id": "unit-015-boss-1",
+    "unitId": "unit-015",
+    "targetWord": "proceed",
+    "meaningZh": "继续进行、进行、开始、发出、起诉",
+    "coreRoot": "ceed",
+    "rootMeaning": "行进去",
+    "options": [
+      "in-",
+      "un-",
+      "re-",
+      "pro-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 ceed 接合，拼成表示“继续”的 proceed。"
+  },
+  {
+    "id": "unit-015-boss-2",
+    "unitId": "unit-015",
+    "targetWord": "precede",
+    "meaningZh": "在……之前、优于、较……优先；在前面",
+    "coreRoot": "cede",
+    "rootMeaning": "行进去",
+    "options": [
+      "pre-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 cede 接合，拼成表示“先于”的 precede。"
+  },
+  {
+    "id": "unit-015-boss-3",
+    "unitId": "unit-015",
+    "targetWord": "succeed",
+    "meaningZh": "成功、继承、继续；继承、接替",
+    "coreRoot": "ceed",
+    "rootMeaning": "行进去",
+    "options": [
+      "de-",
+      "suc-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "suc-",
+    "explanationZh": "suc- 与 ceed 接合，拼成表示“成功”的 succeed。"
+  },
+  {
+    "id": "unit-015-boss-4",
+    "unitId": "unit-015",
+    "targetWord": "exceed",
+    "meaningZh": "超过、超越、胜过；超过其他",
+    "coreRoot": "ceed",
+    "rootMeaning": "行进去",
+    "options": [
+      "un-",
+      "con-",
+      "ex-",
+      "pro-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 ceed 接合，拼成表示“超过”的 exceed。"
+  },
+  {
+    "id": "unit-016-boss-1",
+    "unitId": "unit-016",
+    "targetWord": "compel",
+    "meaningZh": "强迫、迫使",
+    "coreRoot": "pel",
+    "rootMeaning": "推动",
+    "options": [
+      "com-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "com-",
+    "explanationZh": "com- 与 pel 接合，拼成表示“迫使”的 compel。"
+  },
+  {
+    "id": "unit-016-boss-2",
+    "unitId": "unit-016",
+    "targetWord": "expel",
+    "meaningZh": "驱逐、逐出、排出、开除",
+    "coreRoot": "pel",
+    "rootMeaning": "推动",
+    "options": [
+      "con-",
+      "ex-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 pel 接合，拼成表示“驱逐”的 expel。"
+  },
+  {
+    "id": "unit-016-boss-3",
+    "unitId": "unit-016",
+    "targetWord": "repel",
+    "meaningZh": "逐退、抵制、使厌恶、抗御；使厌恶、相互排斥",
+    "coreRoot": "pel",
+    "rootMeaning": "推动",
+    "options": [
+      "con-",
+      "ex-",
+      "re-",
+      "un-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 pel 接合，拼成表示“排斥”的 repel。"
+  },
+  {
+    "id": "unit-016-boss-4",
+    "unitId": "unit-016",
+    "targetWord": "propel",
+    "meaningZh": "推进、驱使",
+    "coreRoot": "pel",
+    "rootMeaning": "推动",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "pro-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 pel 接合，拼成表示“推动”的 propel。"
+  },
+  {
+    "id": "unit-017-boss-1",
+    "unitId": "unit-017",
+    "targetWord": "intend",
+    "meaningZh": "计划、打算、意思是",
+    "coreRoot": "tend",
+    "rootMeaning": "伸展",
+    "options": [
+      "ex-",
+      "in-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 tend 接合，拼成表示“打算”的 intend。"
+  },
+  {
+    "id": "unit-017-boss-2",
+    "unitId": "unit-017",
+    "targetWord": "extend",
+    "meaningZh": "扩充、延伸、伸展、扩大",
+    "coreRoot": "tend",
+    "rootMeaning": "伸展",
+    "options": [
+      "pre-",
+      "de-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 tend 接合，拼成表示“延长”的 extend。"
+  },
+  {
+    "id": "unit-017-boss-3",
+    "unitId": "unit-017",
+    "targetWord": "attend",
+    "meaningZh": "参加、照料、伴随；专心于、照顾、服侍、出席",
+    "coreRoot": "tend",
+    "rootMeaning": "伸展",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "at-"
+    ],
+    "correctOption": "at-",
+    "explanationZh": "at- 与 tend 接合，拼成表示“参加”的 attend。"
+  },
+  {
+    "id": "unit-017-boss-4",
+    "unitId": "unit-017",
+    "targetWord": "pretend",
+    "meaningZh": "假装、伪称、自命、自称",
+    "coreRoot": "tend",
+    "rootMeaning": "伸展",
+    "options": [
+      "pre-",
+      "de-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 tend 接合，拼成表示“假装”的 pretend。"
+  },
+  {
+    "id": "unit-018-boss-1",
+    "unitId": "unit-018",
+    "targetWord": "contain",
+    "meaningZh": "包含、容纳、控制；自制",
+    "coreRoot": "tain",
+    "rootMeaning": "握持",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "pro-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 tain 接合，拼成表示“包含”的 contain。"
+  },
+  {
+    "id": "unit-018-boss-2",
+    "unitId": "unit-018",
+    "targetWord": "retain",
+    "meaningZh": "保持、保有、留住、记得、付定金聘请",
+    "coreRoot": "tain",
+    "rootMeaning": "握持",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "re-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 tain 接合，拼成表示“保留”的 retain。"
+  },
+  {
+    "id": "unit-018-boss-3",
+    "unitId": "unit-018",
+    "targetWord": "obtain",
+    "meaningZh": "获得、达到；流行、得到公认",
+    "coreRoot": "tain",
+    "rootMeaning": "握持",
+    "options": [
+      "ob-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "ob-",
+    "explanationZh": "ob- 与 tain 接合，拼成表示“取得”的 obtain。"
+  },
+  {
+    "id": "unit-018-boss-4",
+    "unitId": "unit-018",
+    "targetWord": "container",
+    "meaningZh": "容器、集装箱",
+    "coreRoot": "tainer",
+    "rootMeaning": "握持",
+    "options": [
+      "in-",
+      "con-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 tainer 接合，拼成表示“容器”的 container。"
+  },
+  {
+    "id": "unit-019-boss-1",
+    "unitId": "unit-019",
+    "targetWord": "describe",
+    "meaningZh": "描述、描绘、画",
+    "coreRoot": "scribe",
+    "rootMeaning": "书写",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "de-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 scribe 接合，拼成表示“描述”的 describe。"
+  },
+  {
+    "id": "unit-019-boss-2",
+    "unitId": "unit-019",
+    "targetWord": "prescribe",
+    "meaningZh": "规定、指定、嘱咐、开处方",
+    "coreRoot": "scribe",
+    "rootMeaning": "书写",
+    "options": [
+      "pre-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 scribe 接合，拼成表示“开处方”的 prescribe。"
+  },
+  {
+    "id": "unit-019-boss-3",
+    "unitId": "unit-019",
+    "targetWord": "subscribe",
+    "meaningZh": "捐献、签署；赞成、同意、捐款、预订、认购",
+    "coreRoot": "scribe",
+    "rootMeaning": "书写",
+    "options": [
+      "de-",
+      "sub-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "sub-",
+    "explanationZh": "sub- 与 scribe 接合，拼成表示“订阅”的 subscribe。"
+  },
+  {
+    "id": "unit-019-boss-4",
+    "unitId": "unit-019",
+    "targetWord": "description",
+    "meaningZh": "描述、说明、种类",
+    "coreRoot": "scription",
+    "rootMeaning": "书写",
+    "options": [
+      "con-",
+      "ex-",
+      "de-",
+      "un-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 scription 接合，拼成表示“描述”的 description。"
+  },
+  {
+    "id": "unit-020-boss-1",
+    "unitId": "unit-020",
+    "targetWord": "occur",
+    "meaningZh": "发生、被想到、存在",
+    "coreRoot": "cur",
+    "rootMeaning": "奔跑",
+    "options": [
+      "oc-",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "oc-",
+    "explanationZh": "oc- 与 cur 接合，拼成表示“发生”的 occur。"
+  },
+  {
+    "id": "unit-020-boss-2",
+    "unitId": "unit-020",
+    "targetWord": "recur",
+    "meaningZh": "复发、回到、重现、再来、诉诸、采用、循环",
+    "coreRoot": "cur",
+    "rootMeaning": "奔跑",
+    "options": [
+      "con-",
+      "re-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 cur 接合，拼成表示“再发生”的 recur。"
+  },
+  {
+    "id": "unit-020-boss-3",
+    "unitId": "unit-020",
+    "targetWord": "discourse",
+    "meaningZh": "谈话、演讲；谈话、讲述",
+    "coreRoot": "course",
+    "rootMeaning": "奔跑",
+    "options": [
+      "de-",
+      "in-",
+      "dis-",
+      "pre-"
+    ],
+    "correctOption": "dis-",
+    "explanationZh": "dis- 与 course 接合，拼成表示“谈话”的 discourse。"
+  },
+  {
+    "id": "unit-021-boss-1",
+    "unitId": "unit-021",
+    "targetWord": "react",
+    "meaningZh": "起反应、起作用、反攻",
+    "coreRoot": "act",
+    "rootMeaning": "行动",
+    "options": [
+      "pro-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 act 接合，拼成表示“起反应”的 react。"
+  },
+  {
+    "id": "unit-021-boss-2",
+    "unitId": "unit-021",
+    "targetWord": "interact",
+    "meaningZh": "互相影响、交互作用；幕间剧、幕间休息",
+    "coreRoot": "act",
+    "rootMeaning": "行动",
+    "options": [
+      "pro-",
+      "un-",
+      "inter-",
+      "re-"
+    ],
+    "correctOption": "inter-",
+    "explanationZh": "inter- 与 act 接合，拼成表示“互相影响”的 interact。"
+  },
+  {
+    "id": "unit-021-boss-3",
+    "unitId": "unit-021",
+    "targetWord": "enact",
+    "meaningZh": "制定法律、扮演、颁布",
+    "coreRoot": "act",
+    "rootMeaning": "行动",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "en-"
+    ],
+    "correctOption": "en-",
+    "explanationZh": "en- 与 act 接合，拼成表示“制定法律”的 enact。"
+  },
+  {
+    "id": "unit-022-boss-1",
+    "unitId": "unit-022",
+    "targetWord": "accept",
+    "meaningZh": "接受、承认、同意、相信、赞成、承担、承兑、采纳、接纳、容忍；同意",
+    "coreRoot": "cept",
+    "rootMeaning": "抓取",
+    "options": [
+      "in-",
+      "re-",
+      "ac-",
+      "de-"
+    ],
+    "correctOption": "ac-",
+    "explanationZh": "ac- 与 cept 接合，拼成表示“接受”的 accept。"
+  },
+  {
+    "id": "unit-022-boss-2",
+    "unitId": "unit-022",
+    "targetWord": "except",
+    "meaningZh": "除、除外；反对；除了……之外、若不是、除非；只是",
+    "coreRoot": "cept",
+    "rootMeaning": "抓取",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "ex-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 cept 接合，拼成表示“除外”的 except。"
+  },
+  {
+    "id": "unit-022-boss-3",
+    "unitId": "unit-022",
+    "targetWord": "receive",
+    "meaningZh": "收到、接到、得到、接待、迎接、承受；收到、会客",
+    "coreRoot": "ceive",
+    "rootMeaning": "抓取",
+    "options": [
+      "re-",
+      "pre-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 ceive 接合，拼成表示“收到”的 receive。"
+  },
+  {
+    "id": "unit-022-boss-4",
+    "unitId": "unit-022",
+    "targetWord": "deceive",
+    "meaningZh": "欺骗、行骗",
+    "coreRoot": "ceive",
+    "rootMeaning": "抓取",
+    "options": [
+      "con-",
+      "de-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 ceive 接合，拼成表示“欺骗”的 deceive。"
+  },
+  {
+    "id": "unit-023-boss-1",
+    "unitId": "unit-023",
+    "targetWord": "affect",
+    "meaningZh": "影响、感动、假装、模仿、爱好、倾向于；自觉感情",
+    "coreRoot": "fect",
+    "rootMeaning": "制作",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "af-"
+    ],
+    "correctOption": "af-",
+    "explanationZh": "af- 与 fect 接合，拼成表示“影响”的 affect。"
+  },
+  {
+    "id": "unit-023-boss-2",
+    "unitId": "unit-023",
+    "targetWord": "effect",
+    "meaningZh": "结果、影响、效果、印象；实行、引起、完成",
+    "coreRoot": "fect",
+    "rootMeaning": "制作",
+    "options": [
+      "ef-",
+      "in-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "ef-",
+    "explanationZh": "ef- 与 fect 接合，拼成表示“效果”的 effect。"
+  },
+  {
+    "id": "unit-023-boss-3",
+    "unitId": "unit-023",
+    "targetWord": "perfect",
+    "meaningZh": "完成时；完美的、完好的、理想的、熟练的、精确的、完成式的；使完美、修改、使精通、改善、使熟练",
+    "coreRoot": "fect",
+    "rootMeaning": "制作",
+    "options": [
+      "con-",
+      "per-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "per-",
+    "explanationZh": "per- 与 fect 接合，拼成表示“完成时”的 perfect。"
+  },
+  {
+    "id": "unit-023-boss-4",
+    "unitId": "unit-023",
+    "targetWord": "defect",
+    "meaningZh": "缺点",
+    "coreRoot": "fect",
+    "rootMeaning": "制作",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "ex-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 fect 接合，拼成表示“缺点”的 defect。"
+  },
+  {
+    "id": "unit-024-boss-1",
+    "unitId": "unit-024",
+    "targetWord": "promote",
+    "meaningZh": "促进、晋升、创办、推销",
+    "coreRoot": "mote",
+    "rootMeaning": "移动",
+    "options": [
+      "pro-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 mote 接合，拼成表示“促进”的 promote。"
+  },
+  {
+    "id": "unit-024-boss-2",
+    "unitId": "unit-024",
+    "targetWord": "remove",
+    "meaningZh": "移动、调动、除去、迁移、开除、移交；迁移、移动、搬家；班级、升级、移动、搬家、间距",
+    "coreRoot": "move",
+    "rootMeaning": "移动",
+    "options": [
+      "ex-",
+      "re-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 move 接合，拼成表示“移动”的 remove。"
+  },
+  {
+    "id": "unit-024-boss-3",
+    "unitId": "unit-024",
+    "targetWord": "emotion",
+    "meaningZh": "情绪、激动、强烈的情感",
+    "coreRoot": "motion",
+    "rootMeaning": "移动",
+    "options": [
+      "ex-",
+      "pre-",
+      "e-",
+      "con-"
+    ],
+    "correctOption": "e-",
+    "explanationZh": "e- 与 motion 接合，拼成表示“情绪”的 emotion。"
+  },
+  {
+    "id": "unit-025-boss-1",
+    "unitId": "unit-025",
+    "targetWord": "insist",
+    "meaningZh": "坚持、坚决主张、强调",
+    "coreRoot": "sist",
+    "rootMeaning": "站立",
+    "options": [
+      "ex-",
+      "in-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 sist 接合，拼成表示“坚持”的 insist。"
+  },
+  {
+    "id": "unit-025-boss-2",
+    "unitId": "unit-025",
+    "targetWord": "resist",
+    "meaningZh": "抵抗、耐得住、抵制、反抗；防染材料",
+    "coreRoot": "sist",
+    "rootMeaning": "站立",
+    "options": [
+      "pre-",
+      "de-",
+      "re-",
+      "ex-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 sist 接合，拼成表示“抵抗”的 resist。"
+  },
+  {
+    "id": "unit-025-boss-3",
+    "unitId": "unit-025",
+    "targetWord": "assist",
+    "meaningZh": "帮助、协助；帮助、促进；协助、参加",
+    "coreRoot": "sist",
+    "rootMeaning": "站立",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "as-"
+    ],
+    "correctOption": "as-",
+    "explanationZh": "as- 与 sist 接合，拼成表示“帮助”的 assist。"
+  },
+  {
+    "id": "unit-025-boss-4",
+    "unitId": "unit-025",
+    "targetWord": "consist",
+    "meaningZh": "组成、存在于、一致",
+    "coreRoot": "sist",
+    "rootMeaning": "站立",
+    "options": [
+      "con-",
+      "in-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 sist 接合，拼成表示“组成”的 consist。"
+  },
+  {
+    "id": "unit-026-boss-1",
+    "unitId": "unit-026",
+    "targetWord": "invent",
+    "meaningZh": "发明、创作、虚构",
+    "coreRoot": "vent",
+    "rootMeaning": "到来",
+    "options": [
+      "pre-",
+      "de-",
+      "in-",
+      "ex-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 vent 接合，拼成表示“发明”的 invent。"
+  },
+  {
+    "id": "unit-026-boss-2",
+    "unitId": "unit-026",
+    "targetWord": "prevent",
+    "meaningZh": "预防、防止、阻止、妨碍",
+    "coreRoot": "vent",
+    "rootMeaning": "到来",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "pre-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 vent 接合，拼成表示“预防”的 prevent。"
+  },
+  {
+    "id": "unit-026-boss-3",
+    "unitId": "unit-026",
+    "targetWord": "intervene",
+    "meaningZh": "插入、调停、干涉",
+    "coreRoot": "vene",
+    "rootMeaning": "到来",
+    "options": [
+      "inter-",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "inter-",
+    "explanationZh": "inter- 与 vene 接合，拼成表示“插入”的 intervene。"
+  },
+  {
+    "id": "unit-027-boss-1",
+    "unitId": "unit-027",
+    "targetWord": "evoke",
+    "meaningZh": "唤起、引起、召",
+    "coreRoot": "voke",
+    "rootMeaning": "呼喊",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "e-"
+    ],
+    "correctOption": "e-",
+    "explanationZh": "e- 与 voke 接合，拼成表示“唤起”的 evoke。"
+  },
+  {
+    "id": "unit-027-boss-2",
+    "unitId": "unit-027",
+    "targetWord": "provoke",
+    "meaningZh": "激怒、惹起、诱导",
+    "coreRoot": "voke",
+    "rootMeaning": "呼喊",
+    "options": [
+      "pro-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 voke 接合，拼成表示“激怒”的 provoke。"
+  },
+  {
+    "id": "unit-027-boss-3",
+    "unitId": "unit-027",
+    "targetWord": "invoke",
+    "meaningZh": "祈求、恳求、实行、援引、引起",
+    "coreRoot": "voke",
+    "rootMeaning": "呼喊",
+    "options": [
+      "re-",
+      "in-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 voke 接合，拼成表示“祈求”的 invoke。"
+  },
+  {
+    "id": "unit-027-boss-4",
+    "unitId": "unit-027",
+    "targetWord": "revoke",
+    "meaningZh": "撤回、废除；藏牌；藏牌",
+    "coreRoot": "voke",
+    "rootMeaning": "呼喊",
+    "options": [
+      "pro-",
+      "un-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 voke 接合，拼成表示“撤回”的 revoke。"
+  },
+  {
+    "id": "unit-028-boss-1",
+    "unitId": "unit-028",
+    "targetWord": "photograph",
+    "meaningZh": "相片、照片、逼真的描绘；照相、摄影",
+    "coreRoot": "graph",
+    "rootMeaning": "写画",
+    "options": [
+      "photo-",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "photo-",
+    "explanationZh": "photo- 与 graph 接合，拼成表示“照片”的 photograph。"
+  },
+  {
+    "id": "unit-028-boss-2",
+    "unitId": "unit-028",
+    "targetWord": "autograph",
+    "meaningZh": "亲笔、亲笔签名、手稿；亲笔签名于、亲笔写",
+    "coreRoot": "graph",
+    "rootMeaning": "写画",
+    "options": [
+      "pro-",
+      "auto-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "auto-",
+    "explanationZh": "auto- 与 graph 接合，拼成表示“亲笔”的 autograph。"
+  },
+  {
+    "id": "unit-028-boss-3",
+    "unitId": "unit-028",
+    "targetWord": "diagram",
+    "meaningZh": "图表；图解",
+    "coreRoot": "gram",
+    "rootMeaning": "写画",
+    "options": [
+      "ex-",
+      "pre-",
+      "dia-",
+      "con-"
+    ],
+    "correctOption": "dia-",
+    "explanationZh": "dia- 与 gram 接合，拼成表示“图表”的 diagram。"
+  },
+  {
+    "id": "unit-029-boss-1",
+    "unitId": "unit-029",
+    "targetWord": "dialogue",
+    "meaningZh": "对话；对话；用对话表达",
+    "coreRoot": "logue",
+    "rootMeaning": "言说推理",
+    "options": [
+      "re-",
+      "dia-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "dia-",
+    "explanationZh": "dia- 与 logue 接合，拼成表示“对话”的 dialogue。"
+  },
+  {
+    "id": "unit-029-boss-2",
+    "unitId": "unit-029",
+    "targetWord": "monologue",
+    "meaningZh": "独白、独脚戏、独白场面、滔滔不绝的话",
+    "coreRoot": "logue",
+    "rootMeaning": "言说推理",
+    "options": [
+      "de-",
+      "in-",
+      "mono-",
+      "pre-"
+    ],
+    "correctOption": "mono-",
+    "explanationZh": "mono- 与 logue 接合，拼成表示“独白”的 monologue。"
+  },
+  {
+    "id": "unit-029-boss-3",
+    "unitId": "unit-029",
+    "targetWord": "catalogue",
+    "meaningZh": "目录、大学情况一览；编入目录",
+    "coreRoot": "logue",
+    "rootMeaning": "言说推理",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "cata-"
+    ],
+    "correctOption": "cata-",
+    "explanationZh": "cata- 与 logue 接合，拼成表示“目录”的 catalogue。"
+  },
+  {
+    "id": "unit-030-boss-1",
+    "unitId": "unit-030",
+    "targetWord": "biology",
+    "meaningZh": "生物学",
+    "coreRoot": "biology",
+    "rootMeaning": "生命",
+    "options": [
+      "un-",
+      "con-",
+      "∅",
+      "pro-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 biology 表示“生物学”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-030-boss-2",
+    "unitId": "unit-030",
+    "targetWord": "biography",
+    "meaningZh": "传记",
+    "coreRoot": "biography",
+    "rootMeaning": "生命",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 biography 表示“传记”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-030-boss-3",
+    "unitId": "unit-030",
+    "targetWord": "biotechnology",
+    "meaningZh": "生物工艺学；生物技术",
+    "coreRoot": "biotechnology",
+    "rootMeaning": "生命",
+    "options": [
+      "∅",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 biotechnology 表示“生物工艺学”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-031-boss-1",
+    "unitId": "unit-031",
+    "targetWord": "geography",
+    "meaningZh": "地理学、地理",
+    "coreRoot": "geography",
+    "rootMeaning": "地球土地",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 geography 表示“地理学”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-031-boss-2",
+    "unitId": "unit-031",
+    "targetWord": "geology",
+    "meaningZh": "地质学、地质情况",
+    "coreRoot": "geology",
+    "rootMeaning": "地球土地",
+    "options": [
+      "∅",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 geology 表示“地质学”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-031-boss-3",
+    "unitId": "unit-031",
+    "targetWord": "geothermal",
+    "meaningZh": "地温的、地热的",
+    "coreRoot": "geothermal",
+    "rootMeaning": "地球土地",
+    "options": [
+      "un-",
+      "∅",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 geothermal 表示“地温的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-032-boss-1",
+    "unitId": "unit-032",
+    "targetWord": "synchronize",
+    "meaningZh": "使同步、使合拍；同时发生",
+    "coreRoot": "chronize",
+    "rootMeaning": "时间",
+    "options": [
+      "syn-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "syn-",
+    "explanationZh": "syn- 与 chronize 接合，拼成表示“同步”的 synchronize。"
+  },
+  {
+    "id": "unit-032-boss-2",
+    "unitId": "unit-032",
+    "targetWord": "chronic",
+    "meaningZh": "慢性的、习惯性的；慢性病患者",
+    "coreRoot": "chronic",
+    "rootMeaning": "时间",
+    "options": [
+      "un-",
+      "∅",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 chronic 表示“慢性的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-032-boss-3",
+    "unitId": "unit-032",
+    "targetWord": "chronicle",
+    "meaningZh": "年代记、记录、编年史；把……载入编年史",
+    "coreRoot": "chronicle",
+    "rootMeaning": "时间",
+    "options": [
+      "re-",
+      "pro-",
+      "∅",
+      "in-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 chronicle 表示“年代记”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-033-boss-1",
+    "unitId": "unit-033",
+    "targetWord": "automatic",
+    "meaningZh": "自动手枪、自动机械；自动的、机械的、必然的、无意识的",
+    "coreRoot": "automatic",
+    "rootMeaning": "自身",
+    "options": [
+      "pre-",
+      "∅",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 automatic 表示“自动手枪”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-033-boss-2",
+    "unitId": "unit-033",
+    "targetWord": "automobile",
+    "meaningZh": "汽车",
+    "coreRoot": "automobile",
+    "rootMeaning": "自身",
+    "options": [
+      "de-",
+      "in-",
+      "∅",
+      "pre-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 automobile 表示“汽车”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-033-boss-3",
+    "unitId": "unit-033",
+    "targetWord": "autobiography",
+    "meaningZh": "自传",
+    "coreRoot": "autobiography",
+    "rootMeaning": "自身",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 autobiography 表示“自传”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-034-boss-1",
+    "unitId": "unit-034",
+    "targetWord": "telephone",
+    "meaningZh": "电话、电话机；打电话",
+    "coreRoot": "telephone",
+    "rootMeaning": "远处",
+    "options": [
+      "con-",
+      "ex-",
+      "∅",
+      "un-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 telephone 表示“电话”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-034-boss-2",
+    "unitId": "unit-034",
+    "targetWord": "telegram",
+    "meaningZh": "电报、一封电报",
+    "coreRoot": "telegram",
+    "rootMeaning": "远处",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 telegram 表示“电报”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-034-boss-3",
+    "unitId": "unit-034",
+    "targetWord": "telescope",
+    "meaningZh": "望远镜；叠缩、嵌进、缩短；使叠缩、使缩短",
+    "coreRoot": "telescope",
+    "rootMeaning": "远处",
+    "options": [
+      "∅",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 telescope 表示“望远镜”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-035-boss-1",
+    "unitId": "unit-035",
+    "targetWord": "microphone",
+    "meaningZh": "扩音器、麦克风",
+    "coreRoot": "microphone",
+    "rootMeaning": "微小",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 microphone 表示“扩音器”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-035-boss-2",
+    "unitId": "unit-035",
+    "targetWord": "microscope",
+    "meaningZh": "显微镜",
+    "coreRoot": "microscope",
+    "rootMeaning": "微小",
+    "options": [
+      "∅",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 microscope 表示“显微镜”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-035-boss-3",
+    "unitId": "unit-035",
+    "targetWord": "microwave",
+    "meaningZh": "微波",
+    "coreRoot": "microwave",
+    "rootMeaning": "微小",
+    "options": [
+      "con-",
+      "∅",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 microwave 表示“微波”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-036-boss-1",
+    "unitId": "unit-036",
+    "targetWord": "telephone",
+    "meaningZh": "电话、电话机；打电话",
+    "coreRoot": "phone",
+    "rootMeaning": "声音",
+    "options": [
+      "tele-",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "tele-",
+    "explanationZh": "tele- 与 phone 接合，拼成表示“电话”的 telephone。"
+  },
+  {
+    "id": "unit-036-boss-2",
+    "unitId": "unit-036",
+    "targetWord": "microphone",
+    "meaningZh": "扩音器、麦克风",
+    "coreRoot": "phone",
+    "rootMeaning": "声音",
+    "options": [
+      "de-",
+      "micro-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "micro-",
+    "explanationZh": "micro- 与 phone 接合，拼成表示“扩音器”的 microphone。"
+  },
+  {
+    "id": "unit-036-boss-3",
+    "unitId": "unit-036",
+    "targetWord": "symphony",
+    "meaningZh": "交响乐、交响曲",
+    "coreRoot": "phony",
+    "rootMeaning": "声音",
+    "options": [
+      "ex-",
+      "pre-",
+      "sym-",
+      "con-"
+    ],
+    "correctOption": "sym-",
+    "explanationZh": "sym- 与 phony 接合，拼成表示“交响乐”的 symphony。"
+  },
+  {
+    "id": "unit-037-boss-1",
+    "unitId": "unit-037",
+    "targetWord": "photograph",
+    "meaningZh": "相片、照片、逼真的描绘；照相、摄影",
+    "coreRoot": "photograph",
+    "rootMeaning": "光线",
+    "options": [
+      "ex-",
+      "∅",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 photograph 表示“照片”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-037-boss-2",
+    "unitId": "unit-037",
+    "targetWord": "photocopy",
+    "meaningZh": "影印、复印件；影印",
+    "coreRoot": "photocopy",
+    "rootMeaning": "光线",
+    "options": [
+      "re-",
+      "pro-",
+      "∅",
+      "in-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 photocopy 表示“影印”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-037-boss-3",
+    "unitId": "unit-037",
+    "targetWord": "photosynthesis",
+    "meaningZh": "光合作用",
+    "coreRoot": "photosynthesis",
+    "rootMeaning": "光线",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 photosynthesis 表示“光合作用”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-038-boss-1",
+    "unitId": "unit-038",
+    "targetWord": "geothermal",
+    "meaningZh": "地温的、地热的",
+    "coreRoot": "thermal",
+    "rootMeaning": "热量",
+    "options": [
+      "pro-",
+      "un-",
+      "geo-",
+      "re-"
+    ],
+    "correctOption": "geo-",
+    "explanationZh": "geo- 与 thermal 接合，拼成表示“地温的”的 geothermal。"
+  },
+  {
+    "id": "unit-038-boss-2",
+    "unitId": "unit-038",
+    "targetWord": "hypothermia",
+    "meaningZh": "低体温",
+    "coreRoot": "thermia",
+    "rootMeaning": "热量",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "hypo-"
+    ],
+    "correctOption": "hypo-",
+    "explanationZh": "hypo- 与 thermia 接合，拼成表示“低体温”的 hypothermia。"
+  },
+  {
+    "id": "unit-038-boss-3",
+    "unitId": "unit-038",
+    "targetWord": "thermometer",
+    "meaningZh": "温度计、体温计",
+    "coreRoot": "thermometer",
+    "rootMeaning": "热量",
+    "options": [
+      "∅",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 thermometer 表示“温度计”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-039-boss-1",
+    "unitId": "unit-039",
+    "targetWord": "dehydrate",
+    "meaningZh": "脱水",
+    "coreRoot": "hydrate",
+    "rootMeaning": "水分",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "de-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 hydrate 接合，拼成表示“脱水”的 dehydrate。"
+  },
+  {
+    "id": "unit-039-boss-2",
+    "unitId": "unit-039",
+    "targetWord": "dehydration",
+    "meaningZh": "脱水",
+    "coreRoot": "hydration",
+    "rootMeaning": "水分",
+    "options": [
+      "de-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 hydration 接合，拼成表示“脱水”的 dehydration。"
+  },
+  {
+    "id": "unit-039-boss-3",
+    "unitId": "unit-039",
+    "targetWord": "hydrate",
+    "meaningZh": "水合物、水化合物、氢氧化物；使成水化合物",
+    "coreRoot": "hydrate",
+    "rootMeaning": "水分",
+    "options": [
+      "pre-",
+      "∅",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 hydrate 表示“水合物”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-040-boss-1",
+    "unitId": "unit-040",
+    "targetWord": "incredible",
+    "meaningZh": "难以置信的",
+    "coreRoot": "credible",
+    "rootMeaning": "相信",
+    "options": [
+      "in-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 credible 接合，拼成表示“难以置信的”的 incredible。"
+  },
+  {
+    "id": "unit-040-boss-2",
+    "unitId": "unit-040",
+    "targetWord": "discredit",
+    "meaningZh": "无信用、丢脸、不名誉；不信、怀疑、使丢脸",
+    "coreRoot": "credit",
+    "rootMeaning": "相信",
+    "options": [
+      "pro-",
+      "dis-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "dis-",
+    "explanationZh": "dis- 与 credit 接合，拼成表示“无信用”的 discredit。"
+  },
+  {
+    "id": "unit-040-boss-3",
+    "unitId": "unit-040",
+    "targetWord": "credible",
+    "meaningZh": "可信的、可靠的",
+    "coreRoot": "credible",
+    "rootMeaning": "相信",
+    "options": [
+      "in-",
+      "re-",
+      "∅",
+      "de-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 credible 表示“可信的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-041-boss-1",
+    "unitId": "unit-041",
+    "targetWord": "confide",
+    "meaningZh": "吐露、委托；信赖",
+    "coreRoot": "fide",
+    "rootMeaning": "信任",
+    "options": [
+      "un-",
+      "con-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 fide 接合，拼成表示“吐露”的 confide。"
+  },
+  {
+    "id": "unit-041-boss-2",
+    "unitId": "unit-041",
+    "targetWord": "confident",
+    "meaningZh": "有信心的、有把握的",
+    "coreRoot": "fident",
+    "rootMeaning": "信任",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "pro-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 fident 接合，拼成表示“有信心的”的 confident。"
+  },
+  {
+    "id": "unit-041-boss-3",
+    "unitId": "unit-041",
+    "targetWord": "confidential",
+    "meaningZh": "机密的、获他人信赖的、易于信任他人的",
+    "coreRoot": "fidential",
+    "rootMeaning": "信任",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "con-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 fidential 接合，拼成表示“机密的”的 confidential。"
+  },
+  {
+    "id": "unit-042-boss-1",
+    "unitId": "unit-042",
+    "targetWord": "define",
+    "meaningZh": "定义、规定、使明确",
+    "coreRoot": "fine",
+    "rootMeaning": "边界终点",
+    "options": [
+      "ex-",
+      "pre-",
+      "de-",
+      "con-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 fine 接合，拼成表示“定义”的 define。"
+  },
+  {
+    "id": "unit-042-boss-2",
+    "unitId": "unit-042",
+    "targetWord": "infinite",
+    "meaningZh": "无限、神；无穷的、无限的、极大的",
+    "coreRoot": "finite",
+    "rootMeaning": "边界终点",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 finite 接合，拼成表示“无限”的 infinite。"
+  },
+  {
+    "id": "unit-042-boss-3",
+    "unitId": "unit-042",
+    "targetWord": "confine",
+    "meaningZh": "限制、使不外出、禁闭；邻接、交界；边缘、范围、区域",
+    "coreRoot": "fine",
+    "rootMeaning": "边界终点",
+    "options": [
+      "con-",
+      "ex-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 fine 接合，拼成表示“限制”的 confine。"
+  },
+  {
+    "id": "unit-042-boss-4",
+    "unitId": "unit-042",
+    "targetWord": "refine",
+    "meaningZh": "精炼、净化、使优雅、使精炼；被精炼、被净化",
+    "coreRoot": "fine",
+    "rootMeaning": "边界终点",
+    "options": [
+      "con-",
+      "re-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 fine 接合，拼成表示“精炼”的 refine。"
+  },
+  {
+    "id": "unit-043-boss-1",
+    "unitId": "unit-043",
+    "targetWord": "influence",
+    "meaningZh": "影响力、权力、势力；影响、改变",
+    "coreRoot": "fluence",
+    "rootMeaning": "流动",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 fluence 接合，拼成表示“影响力”的 influence。"
+  },
+  {
+    "id": "unit-043-boss-2",
+    "unitId": "unit-043",
+    "targetWord": "influx",
+    "meaningZh": "流入、河口、汇集",
+    "coreRoot": "flux",
+    "rootMeaning": "流动",
+    "options": [
+      "in-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 flux 接合，拼成表示“流入”的 influx。"
+  },
+  {
+    "id": "unit-043-boss-3",
+    "unitId": "unit-043",
+    "targetWord": "fluctuate",
+    "meaningZh": "变动、起伏、动摇；使波动、使动摇",
+    "coreRoot": "fluctuate",
+    "rootMeaning": "流动",
+    "options": [
+      "con-",
+      "∅",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 fluctuate 表示“变动”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-044-boss-1",
+    "unitId": "unit-044",
+    "targetWord": "progress",
+    "meaningZh": "进步、发展、前进；进步、进行",
+    "coreRoot": "gress",
+    "rootMeaning": "步级",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "re-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 gress 接合，拼成表示“进步”的 progress。"
+  },
+  {
+    "id": "unit-044-boss-2",
+    "unitId": "unit-044",
+    "targetWord": "congress",
+    "meaningZh": "国会、会议、讨论会",
+    "coreRoot": "gress",
+    "rootMeaning": "步级",
+    "options": [
+      "re-",
+      "con-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 gress 接合，拼成表示“国会”的 congress。"
+  },
+  {
+    "id": "unit-044-boss-3",
+    "unitId": "unit-044",
+    "targetWord": "regress",
+    "meaningZh": "退回、复归权、回归、倒退、退步、退化、退行；退回、复归、回归、倒退、退步、退化、退行",
+    "coreRoot": "gress",
+    "rootMeaning": "步级",
+    "options": [
+      "in-",
+      "pro-",
+      "re-",
+      "de-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 gress 接合，拼成表示“退回”的 regress。"
+  },
+  {
+    "id": "unit-045-boss-1",
+    "unitId": "unit-045",
+    "targetWord": "relocate",
+    "meaningZh": "重新安置、再配置、放在新地方",
+    "coreRoot": "locate",
+    "rootMeaning": "地点",
+    "options": [
+      "con-",
+      "re-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 locate 接合，拼成表示“重新安置”的 relocate。"
+  },
+  {
+    "id": "unit-045-boss-2",
+    "unitId": "unit-045",
+    "targetWord": "relocation",
+    "meaningZh": "再布置、变换布置",
+    "coreRoot": "location",
+    "rootMeaning": "地点",
+    "options": [
+      "de-",
+      "in-",
+      "re-",
+      "pre-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 location 接合，拼成表示“再布置”的 relocation。"
+  },
+  {
+    "id": "unit-045-boss-3",
+    "unitId": "unit-045",
+    "targetWord": "allocation",
+    "meaningZh": "配置、分配、拨给",
+    "coreRoot": "location",
+    "rootMeaning": "地点",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "al-"
+    ],
+    "correctOption": "al-",
+    "explanationZh": "al- 与 location 接合，拼成表示“配置”的 allocation。"
+  },
+  {
+    "id": "unit-046-boss-1",
+    "unitId": "unit-046",
+    "targetWord": "manual",
+    "meaningZh": "手册、指南；手的、手动的、手工的、体力的",
+    "coreRoot": "manual",
+    "rootMeaning": "手部",
+    "options": [
+      "pro-",
+      "un-",
+      "∅",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 manual 表示“手册”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-046-boss-2",
+    "unitId": "unit-046",
+    "targetWord": "manufacture",
+    "meaningZh": "产品、制造；制造、假造；制造",
+    "coreRoot": "manufacture",
+    "rootMeaning": "手部",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 manufacture 表示“产品”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-046-boss-3",
+    "unitId": "unit-046",
+    "targetWord": "manuscript",
+    "meaningZh": "手稿、原稿、底稿；手写的",
+    "coreRoot": "manuscript",
+    "rootMeaning": "手部",
+    "options": [
+      "∅",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 manuscript 表示“手稿”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-047-boss-1",
+    "unitId": "unit-047",
+    "targetWord": "submarine",
+    "meaningZh": "潜水艇、海底生物；海中的、生长在海中的；用潜水艇攻击；在下疾行、在下滑动",
+    "coreRoot": "marine",
+    "rootMeaning": "海洋",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "sub-"
+    ],
+    "correctOption": "sub-",
+    "explanationZh": "sub- 与 marine 接合，拼成表示“潜水艇”的 submarine。"
+  },
+  {
+    "id": "unit-047-boss-2",
+    "unitId": "unit-047",
+    "targetWord": "marine",
+    "meaningZh": "舰队、水兵、海景画；海的、海产的、海底的、船舶的、海运的",
+    "coreRoot": "marine",
+    "rootMeaning": "海洋",
+    "options": [
+      "∅",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 marine 表示“舰队”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-047-boss-3",
+    "unitId": "unit-047",
+    "targetWord": "maritime",
+    "meaningZh": "海的、海上的、海事的、沿海的、海员的",
+    "coreRoot": "maritime",
+    "rootMeaning": "海洋",
+    "options": [
+      "re-",
+      "∅",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 maritime 表示“海的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-048-boss-1",
+    "unitId": "unit-048",
+    "targetWord": "remember",
+    "meaningZh": "记得、回忆起、记住、铭记、纪念；记得",
+    "coreRoot": "member",
+    "rootMeaning": "记忆",
+    "options": [
+      "re-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 member 接合，拼成表示“记得”的 remember。"
+  },
+  {
+    "id": "unit-048-boss-2",
+    "unitId": "unit-048",
+    "targetWord": "commemorate",
+    "meaningZh": "纪念",
+    "coreRoot": "memorate",
+    "rootMeaning": "记忆",
+    "options": [
+      "pre-",
+      "com-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "com-",
+    "explanationZh": "com- 与 memorate 接合，拼成表示“纪念”的 commemorate。"
+  },
+  {
+    "id": "unit-048-boss-3",
+    "unitId": "unit-048",
+    "targetWord": "commemoration",
+    "meaningZh": "纪念、纪念物、庆典",
+    "coreRoot": "memoration",
+    "rootMeaning": "记忆",
+    "options": [
+      "pro-",
+      "un-",
+      "com-",
+      "re-"
+    ],
+    "correctOption": "com-",
+    "explanationZh": "com- 与 memoration 接合，拼成表示“纪念”的 commemoration。"
+  },
+  {
+    "id": "unit-049-boss-1",
+    "unitId": "unit-049",
+    "targetWord": "mental",
+    "meaningZh": "心智的、精神病的、心理的、颏的；精神病患者",
+    "coreRoot": "mental",
+    "rootMeaning": "心智",
+    "options": [
+      "in-",
+      "∅",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 mental 表示“心理”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-049-boss-2",
+    "unitId": "unit-049",
+    "targetWord": "mentally",
+    "meaningZh": "心理上、精神上、智力上",
+    "coreRoot": "mentally",
+    "rootMeaning": "心智",
+    "options": [
+      "pro-",
+      "un-",
+      "∅",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 mentally 表示“心理上”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-049-boss-3",
+    "unitId": "unit-049",
+    "targetWord": "mentality",
+    "meaningZh": "精神力、智力、头脑作用、心态",
+    "coreRoot": "mentality",
+    "rootMeaning": "心智",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 mentality 表示“精神力”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-050-boss-1",
+    "unitId": "unit-050",
+    "targetWord": "diminish",
+    "meaningZh": "减少、变小",
+    "coreRoot": "minish",
+    "rootMeaning": "微小",
+    "options": [
+      "de-",
+      "in-",
+      "di-",
+      "pre-"
+    ],
+    "correctOption": "di-",
+    "explanationZh": "di- 与 minish 接合，拼成表示“减少”的 diminish。"
+  },
+  {
+    "id": "unit-050-boss-2",
+    "unitId": "unit-050",
+    "targetWord": "minimum",
+    "meaningZh": "最小的、最低的；最小值",
+    "coreRoot": "minimum",
+    "rootMeaning": "微小",
+    "options": [
+      "re-",
+      "un-",
+      "pro-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 minimum 表示“最小的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-050-boss-3",
+    "unitId": "unit-050",
+    "targetWord": "minimize",
+    "meaningZh": "将……减到最少；最小化；最小化",
+    "coreRoot": "minimize",
+    "rootMeaning": "微小",
+    "options": [
+      "∅",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 minimize 表示“将减到最少”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-051-boss-1",
+    "unitId": "unit-051",
+    "targetWord": "innovate",
+    "meaningZh": "改革、创新",
+    "coreRoot": "novate",
+    "rootMeaning": "新鲜",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 novate 接合，拼成表示“改革”的 innovate。"
+  },
+  {
+    "id": "unit-051-boss-2",
+    "unitId": "unit-051",
+    "targetWord": "renovate",
+    "meaningZh": "更新、革新、刷新、修复、使恢复活力",
+    "coreRoot": "novate",
+    "rootMeaning": "新鲜",
+    "options": [
+      "re-",
+      "in-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 novate 接合，拼成表示“更新”的 renovate。"
+  },
+  {
+    "id": "unit-051-boss-3",
+    "unitId": "unit-051",
+    "targetWord": "innovation",
+    "meaningZh": "改革、创新",
+    "coreRoot": "novation",
+    "rootMeaning": "新鲜",
+    "options": [
+      "con-",
+      "in-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 novation 接合，拼成表示“改革”的 innovation。"
+  },
+  {
+    "id": "unit-052-boss-1",
+    "unitId": "unit-052",
+    "targetWord": "disorder",
+    "meaningZh": "杂乱、混乱；扰乱、使失调",
+    "coreRoot": "order",
+    "rootMeaning": "次序",
+    "options": [
+      "dis-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "dis-",
+    "explanationZh": "dis- 与 order 接合，拼成表示“杂乱”的 disorder。"
+  },
+  {
+    "id": "unit-052-boss-2",
+    "unitId": "unit-052",
+    "targetWord": "extraordinary",
+    "meaningZh": "非常的、特别的、非凡的",
+    "coreRoot": "ordinary",
+    "rootMeaning": "次序",
+    "options": [
+      "de-",
+      "extra-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "extra-",
+    "explanationZh": "extra- 与 ordinary 接合，拼成表示“非常的”的 extraordinary。"
+  },
+  {
+    "id": "unit-052-boss-3",
+    "unitId": "unit-052",
+    "targetWord": "coordinate",
+    "meaningZh": "同等的人、坐标；同等的、并列的；协调",
+    "coreRoot": "ordinate",
+    "rootMeaning": "次序",
+    "options": [
+      "in-",
+      "re-",
+      "co-",
+      "de-"
+    ],
+    "correctOption": "co-",
+    "explanationZh": "co- 与 ordinate 接合，拼成表示“同等的人”的 coordinate。"
+  },
+  {
+    "id": "unit-053-boss-1",
+    "unitId": "unit-053",
+    "targetWord": "impatient",
+    "meaningZh": "不耐烦的、着急的、急切的",
+    "coreRoot": "patient",
+    "rootMeaning": "承受感受",
+    "options": [
+      "in-",
+      "im-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "im-",
+    "explanationZh": "im- 与 patient 接合，拼成表示“不耐烦的”的 impatient。"
+  },
+  {
+    "id": "unit-053-boss-2",
+    "unitId": "unit-053",
+    "targetWord": "compassion",
+    "meaningZh": "同情、怜悯",
+    "coreRoot": "passion",
+    "rootMeaning": "承受感受",
+    "options": [
+      "pro-",
+      "un-",
+      "com-",
+      "re-"
+    ],
+    "correctOption": "com-",
+    "explanationZh": "com- 与 passion 接合，拼成表示“同情”的 compassion。"
+  },
+  {
+    "id": "unit-053-boss-3",
+    "unitId": "unit-053",
+    "targetWord": "passion",
+    "meaningZh": "激情、酷爱、热爱、强烈感情、耶稣受难",
+    "coreRoot": "passion",
+    "rootMeaning": "承受感受",
+    "options": [
+      "in-",
+      "pro-",
+      "re-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 passion 表示“激情”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-054-boss-1",
+    "unitId": "unit-054",
+    "targetWord": "impede",
+    "meaningZh": "妨碍、阻碍、阻止",
+    "coreRoot": "pede",
+    "rootMeaning": "脚部",
+    "options": [
+      "pre-",
+      "de-",
+      "im-",
+      "ex-"
+    ],
+    "correctOption": "im-",
+    "explanationZh": "im- 与 pede 接合，拼成表示“妨碍”的 impede。"
+  },
+  {
+    "id": "unit-054-boss-2",
+    "unitId": "unit-054",
+    "targetWord": "pedal",
+    "meaningZh": "踏板、脚蹬子；脚的、脚踏的；用脚踏动；踩踏板、骑车",
+    "coreRoot": "pedal",
+    "rootMeaning": "脚部",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 pedal 表示“踏板”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-054-boss-3",
+    "unitId": "unit-054",
+    "targetWord": "pedestrian",
+    "meaningZh": "行人、步行者；人行的、徒步的、呆板的、通俗的、平淡无奇的",
+    "coreRoot": "pedestrian",
+    "rootMeaning": "脚部",
+    "options": [
+      "∅",
+      "pre-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 pedestrian 表示“行人”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-055-boss-1",
+    "unitId": "unit-055",
+    "targetWord": "depend",
+    "meaningZh": "靠、视……而定、信赖",
+    "coreRoot": "pend",
+    "rootMeaning": "悬挂称重",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "de-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 pend 接合，拼成表示“视而定”的 depend。"
+  },
+  {
+    "id": "unit-055-boss-2",
+    "unitId": "unit-055",
+    "targetWord": "suspend",
+    "meaningZh": "悬、吊、使悬浮、暂停、中止、推迟；暂停、中止、悬浮、停止偿付债务",
+    "coreRoot": "pend",
+    "rootMeaning": "悬挂称重",
+    "options": [
+      "sus-",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "sus-",
+    "explanationZh": "sus- 与 pend 接合，拼成表示“使悬浮”的 suspend。"
+  },
+  {
+    "id": "unit-055-boss-3",
+    "unitId": "unit-055",
+    "targetWord": "expend",
+    "meaningZh": "花费、消耗、用光",
+    "coreRoot": "pend",
+    "rootMeaning": "悬挂称重",
+    "options": [
+      "un-",
+      "ex-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 pend 接合，拼成表示“花费”的 expend。"
+  },
+  {
+    "id": "unit-055-boss-4",
+    "unitId": "unit-055",
+    "targetWord": "compensate",
+    "meaningZh": "偿还、补偿、付报酬",
+    "coreRoot": "pensate",
+    "rootMeaning": "悬挂称重",
+    "options": [
+      "re-",
+      "pro-",
+      "com-",
+      "in-"
+    ],
+    "correctOption": "com-",
+    "explanationZh": "com- 与 pensate 接合，拼成表示“偿还”的 compensate。"
+  },
+  {
+    "id": "unit-056-boss-1",
+    "unitId": "unit-056",
+    "targetWord": "applaud",
+    "meaningZh": "拍手喝彩、称赞、赞同",
+    "coreRoot": "plaud",
+    "rootMeaning": "拍击爆裂",
+    "options": [
+      "ap-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "ap-",
+    "explanationZh": "ap- 与 plaud 接合，拼成表示“拍手喝彩”的 applaud。"
+  },
+  {
+    "id": "unit-056-boss-2",
+    "unitId": "unit-056",
+    "targetWord": "explode",
+    "meaningZh": "爆炸、爆发、激增；使爆炸",
+    "coreRoot": "plode",
+    "rootMeaning": "拍击爆裂",
+    "options": [
+      "in-",
+      "ex-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 plode 接合，拼成表示“爆炸”的 explode。"
+  },
+  {
+    "id": "unit-056-boss-3",
+    "unitId": "unit-056",
+    "targetWord": "implode",
+    "meaningZh": "内爆、向内破裂、爆裂",
+    "coreRoot": "plode",
+    "rootMeaning": "拍击爆裂",
+    "options": [
+      "in-",
+      "re-",
+      "im-",
+      "de-"
+    ],
+    "correctOption": "im-",
+    "explanationZh": "im- 与 plode 接合，拼成表示“内爆”的 implode。"
+  },
+  {
+    "id": "unit-057-boss-1",
+    "unitId": "unit-057",
+    "targetWord": "complete",
+    "meaningZh": "完全的、十足的、完成的；完成、完工、使圆满",
+    "coreRoot": "plete",
+    "rootMeaning": "填满",
+    "options": [
+      "in-",
+      "com-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "com-",
+    "explanationZh": "com- 与 plete 接合，拼成表示“完全的”的 complete。"
+  },
+  {
+    "id": "unit-057-boss-2",
+    "unitId": "unit-057",
+    "targetWord": "complement",
+    "meaningZh": "补足物、补语、补数；补充、补足",
+    "coreRoot": "plement",
+    "rootMeaning": "填满",
+    "options": [
+      "pro-",
+      "un-",
+      "com-",
+      "re-"
+    ],
+    "correctOption": "com-",
+    "explanationZh": "com- 与 plement 接合，拼成表示“补充”的 complement。"
+  },
+  {
+    "id": "unit-057-boss-3",
+    "unitId": "unit-057",
+    "targetWord": "supplement",
+    "meaningZh": "补充物、增刊、补充、补遗、补编、附录、补角；补充、增补",
+    "coreRoot": "plement",
+    "rootMeaning": "填满",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "sup-"
+    ],
+    "correctOption": "sup-",
+    "explanationZh": "sup- 与 plement 接合，拼成表示“补充物”的 supplement。"
+  },
+  {
+    "id": "unit-058-boss-1",
+    "unitId": "unit-058",
+    "targetWord": "apply",
+    "meaningZh": "涂、应用；申请、适用",
+    "coreRoot": "ply",
+    "rootMeaning": "折叠",
+    "options": [
+      "pro-",
+      "un-",
+      "ap-",
+      "re-"
+    ],
+    "correctOption": "ap-",
+    "explanationZh": "ap- 与 ply 接合，拼成表示“应用”的 apply。"
+  },
+  {
+    "id": "unit-058-boss-2",
+    "unitId": "unit-058",
+    "targetWord": "reply",
+    "meaningZh": "答复、回答、答辩；答复、回答、回击、反响、答辩；回答",
+    "coreRoot": "ply",
+    "rootMeaning": "折叠",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "re-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 ply 接合，拼成表示“答复”的 reply。"
+  },
+  {
+    "id": "unit-058-boss-3",
+    "unitId": "unit-058",
+    "targetWord": "multiply",
+    "meaningZh": "繁殖、乘、增加",
+    "coreRoot": "ply",
+    "rootMeaning": "折叠",
+    "options": [
+      "multi-",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "multi-",
+    "explanationZh": "multi- 与 ply 接合，拼成表示“繁殖”的 multiply。"
+  },
+  {
+    "id": "unit-058-boss-4",
+    "unitId": "unit-058",
+    "targetWord": "imply",
+    "meaningZh": "暗示、意味",
+    "coreRoot": "ply",
+    "rootMeaning": "折叠",
+    "options": [
+      "in-",
+      "im-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "im-",
+    "explanationZh": "im- 与 ply 接合，拼成表示“暗示”的 imply。"
+  },
+  {
+    "id": "unit-059-boss-1",
+    "unitId": "unit-059",
+    "targetWord": "interrupt",
+    "meaningZh": "中断、妨碍、插嘴；打断；中断",
+    "coreRoot": "rupt",
+    "rootMeaning": "破裂",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "inter-"
+    ],
+    "correctOption": "inter-",
+    "explanationZh": "inter- 与 rupt 接合，拼成表示“中断”的 interrupt。"
+  },
+  {
+    "id": "unit-059-boss-2",
+    "unitId": "unit-059",
+    "targetWord": "disrupt",
+    "meaningZh": "分裂的、中断的；使分裂、使瓦解",
+    "coreRoot": "rupt",
+    "rootMeaning": "破裂",
+    "options": [
+      "dis-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "dis-",
+    "explanationZh": "dis- 与 rupt 接合，拼成表示“分裂的”的 disrupt。"
+  },
+  {
+    "id": "unit-059-boss-3",
+    "unitId": "unit-059",
+    "targetWord": "erupt",
+    "meaningZh": "爆发；喷出",
+    "coreRoot": "rupt",
+    "rootMeaning": "破裂",
+    "options": [
+      "ex-",
+      "e-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "e-",
+    "explanationZh": "e- 与 rupt 接合，拼成表示“爆发”的 erupt。"
+  },
+  {
+    "id": "unit-059-boss-4",
+    "unitId": "unit-059",
+    "targetWord": "corrupt",
+    "meaningZh": "腐败的、贪污的、讹误充斥的；使腐烂、腐蚀、使恶化；腐烂、堕落",
+    "coreRoot": "rupt",
+    "rootMeaning": "破裂",
+    "options": [
+      "un-",
+      "con-",
+      "cor-",
+      "pro-"
+    ],
+    "correctOption": "cor-",
+    "explanationZh": "cor- 与 rupt 接合，拼成表示“腐败的”的 corrupt。"
+  },
+  {
+    "id": "unit-060-boss-1",
+    "unitId": "unit-060",
+    "targetWord": "consequence",
+    "meaningZh": "结果、重要性",
+    "coreRoot": "sequence",
+    "rootMeaning": "跟随",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "un-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 sequence 接合，拼成表示“结果”的 consequence。"
+  },
+  {
+    "id": "unit-060-boss-2",
+    "unitId": "unit-060",
+    "targetWord": "subsequent",
+    "meaningZh": "后来的、接下去的",
+    "coreRoot": "sequent",
+    "rootMeaning": "跟随",
+    "options": [
+      "con-",
+      "sub-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "sub-",
+    "explanationZh": "sub- 与 sequent 接合，拼成表示“后来的”的 subsequent。"
+  },
+  {
+    "id": "unit-060-boss-3",
+    "unitId": "unit-060",
+    "targetWord": "consecutive",
+    "meaningZh": "连续的、联贯的",
+    "coreRoot": "secutive",
+    "rootMeaning": "跟随",
+    "options": [
+      "pre-",
+      "de-",
+      "con-",
+      "ex-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 secutive 接合，拼成表示“连续的”的 consecutive。"
+  },
+  {
+    "id": "unit-061-boss-1",
+    "unitId": "unit-061",
+    "targetWord": "consent",
+    "meaningZh": "同意、许可；同意、赞同",
+    "coreRoot": "sent",
+    "rootMeaning": "感觉",
+    "options": [
+      "de-",
+      "con-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 sent 接合，拼成表示“同意”的 consent。"
+  },
+  {
+    "id": "unit-061-boss-2",
+    "unitId": "unit-061",
+    "targetWord": "dissent",
+    "meaningZh": "异议；持异议、不同意",
+    "coreRoot": "sent",
+    "rootMeaning": "感觉",
+    "options": [
+      "pro-",
+      "un-",
+      "dis-",
+      "re-"
+    ],
+    "correctOption": "dis-",
+    "explanationZh": "dis- 与 sent 接合，拼成表示“异议”的 dissent。"
+  },
+  {
+    "id": "unit-061-boss-3",
+    "unitId": "unit-061",
+    "targetWord": "resent",
+    "meaningZh": "愤恨、憎恶、怨恨",
+    "coreRoot": "sent",
+    "rootMeaning": "感觉",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "re-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 sent 接合，拼成表示“愤恨”的 resent。"
+  },
+  {
+    "id": "unit-062-boss-1",
+    "unitId": "unit-062",
+    "targetWord": "reserve",
+    "meaningZh": "储备品、贮量、后备军、自然保护区、保留、拘谨、节制、储备金；保留、保存、预订、延期、推迟",
+    "coreRoot": "serve",
+    "rootMeaning": "服务守护",
+    "options": [
+      "con-",
+      "ex-",
+      "re-",
+      "un-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 serve 接合，拼成表示“储备品”的 reserve。"
+  },
+  {
+    "id": "unit-062-boss-2",
+    "unitId": "unit-062",
+    "targetWord": "preserve",
+    "meaningZh": "保护、保持、保存、维持、腌、禁猎；加工食品、禁猎；加工成的食品、禁猎地、保护区、防护物",
+    "coreRoot": "serve",
+    "rootMeaning": "服务守护",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "pre-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 serve 接合，拼成表示“保护”的 preserve。"
+  },
+  {
+    "id": "unit-062-boss-3",
+    "unitId": "unit-062",
+    "targetWord": "conserve",
+    "meaningZh": "蜜饯、果酱；保存、使守恒",
+    "coreRoot": "serve",
+    "rootMeaning": "服务守护",
+    "options": [
+      "con-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 serve 接合，拼成表示“蜜饯”的 conserve。"
+  },
+  {
+    "id": "unit-062-boss-4",
+    "unitId": "unit-062",
+    "targetWord": "observe",
+    "meaningZh": "觉察到、遵守、注意到、庆祝；注意、评论",
+    "coreRoot": "serve",
+    "rootMeaning": "服务守护",
+    "options": [
+      "ex-",
+      "ob-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "ob-",
+    "explanationZh": "ob- 与 serve 接合，拼成表示“觉察到”的 observe。"
+  },
+  {
+    "id": "unit-063-boss-1",
+    "unitId": "unit-063",
+    "targetWord": "assign",
+    "meaningZh": "分配、指派、赋值",
+    "coreRoot": "sign",
+    "rootMeaning": "标记",
+    "options": [
+      "in-",
+      "pro-",
+      "re-",
+      "as-"
+    ],
+    "correctOption": "as-",
+    "explanationZh": "as- 与 sign 接合，拼成表示“分配”的 assign。"
+  },
+  {
+    "id": "unit-063-boss-2",
+    "unitId": "unit-063",
+    "targetWord": "design",
+    "meaningZh": "设计、图样、方案、企图；设计、计划",
+    "coreRoot": "sign",
+    "rootMeaning": "标记",
+    "options": [
+      "de-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 sign 接合，拼成表示“设计”的 design。"
+  },
+  {
+    "id": "unit-063-boss-3",
+    "unitId": "unit-063",
+    "targetWord": "resign",
+    "meaningZh": "辞职、放弃、使顺从；辞职、屈从",
+    "coreRoot": "sign",
+    "rootMeaning": "标记",
+    "options": [
+      "in-",
+      "re-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 sign 接合，拼成表示“辞职”的 resign。"
+  },
+  {
+    "id": "unit-064-boss-1",
+    "unitId": "unit-064",
+    "targetWord": "assimilate",
+    "meaningZh": "使同化、吸收、使相拟、把……比作；被吸收、被同化",
+    "coreRoot": "similate",
+    "rootMeaning": "相似同时",
+    "options": [
+      "as-",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "as-",
+    "explanationZh": "as- 与 similate 接合，拼成表示“同化”的 assimilate。"
+  },
+  {
+    "id": "unit-064-boss-2",
+    "unitId": "unit-064",
+    "targetWord": "simulate",
+    "meaningZh": "模拟、假装、模仿",
+    "coreRoot": "simulate",
+    "rootMeaning": "相似同时",
+    "options": [
+      "ex-",
+      "∅",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 simulate 表示“模拟”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-064-boss-3",
+    "unitId": "unit-064",
+    "targetWord": "simultaneous",
+    "meaningZh": "同时的、同时发生的",
+    "coreRoot": "simultaneous",
+    "rootMeaning": "相似同时",
+    "options": [
+      "ex-",
+      "pre-",
+      "∅",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 simultaneous 表示“同时的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-065-boss-1",
+    "unitId": "unit-065",
+    "targetWord": "solitary",
+    "meaningZh": "独居者；孤独的、独居的",
+    "coreRoot": "solitary",
+    "rootMeaning": "独自太阳",
+    "options": [
+      "con-",
+      "∅",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 solitary 表示“独居者”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-065-boss-2",
+    "unitId": "unit-065",
+    "targetWord": "isolated",
+    "meaningZh": "孤立的、孤零零的",
+    "coreRoot": "isolated",
+    "rootMeaning": "独自太阳",
+    "options": [
+      "de-",
+      "in-",
+      "∅",
+      "pre-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 isolated 表示“孤立的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-065-boss-3",
+    "unitId": "unit-065",
+    "targetWord": "solar",
+    "meaningZh": "太阳的、日光的、源自太阳的",
+    "coreRoot": "solar",
+    "rootMeaning": "独自太阳",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 solar 表示“太阳的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-066-boss-1",
+    "unitId": "unit-066",
+    "targetWord": "specialize",
+    "meaningZh": "使特殊化、列举、特别指明、限定……的范围；成为专家、专攻",
+    "coreRoot": "specialize",
+    "rootMeaning": "外观种类",
+    "options": [
+      "ex-",
+      "pre-",
+      "∅",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 specialize 表示“特殊化”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-066-boss-2",
+    "unitId": "unit-066",
+    "targetWord": "specific",
+    "meaningZh": "特效药、特性；特殊的、明确的、具有特效的、特定地、具体地",
+    "coreRoot": "specific",
+    "rootMeaning": "外观种类",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 specific 表示“特效药”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-066-boss-3",
+    "unitId": "unit-066",
+    "targetWord": "specimen",
+    "meaningZh": "样品、标本、试料",
+    "coreRoot": "specimen",
+    "rootMeaning": "外观种类",
+    "options": [
+      "∅",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 specimen 表示“样品”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-067-boss-1",
+    "unitId": "unit-067",
+    "targetWord": "inspire",
+    "meaningZh": "使感动、激发、启示、吸入、鼓舞、产生、使生灵感；吸入、赋予灵感",
+    "coreRoot": "spire",
+    "rootMeaning": "呼吸",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 spire 接合，拼成表示“感动”的 inspire。"
+  },
+  {
+    "id": "unit-067-boss-2",
+    "unitId": "unit-067",
+    "targetWord": "aspire",
+    "meaningZh": "渴望、立志于",
+    "coreRoot": "spire",
+    "rootMeaning": "呼吸",
+    "options": [
+      "a-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "a-",
+    "explanationZh": "a- 与 spire 接合，拼成表示“渴望”的 aspire。"
+  },
+  {
+    "id": "unit-067-boss-3",
+    "unitId": "unit-067",
+    "targetWord": "inspiration",
+    "meaningZh": "灵感、鼓舞人心的人或物、妙计、吸气",
+    "coreRoot": "spiration",
+    "rootMeaning": "呼吸",
+    "options": [
+      "de-",
+      "in-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 spiration 接合，拼成表示“灵感”的 inspiration。"
+  },
+  {
+    "id": "unit-068-boss-1",
+    "unitId": "unit-068",
+    "targetWord": "restrict",
+    "meaningZh": "限制、限定、约束",
+    "coreRoot": "strict",
+    "rootMeaning": "拉紧",
+    "options": [
+      "re-",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 strict 接合，拼成表示“限制”的 restrict。"
+  },
+  {
+    "id": "unit-068-boss-2",
+    "unitId": "unit-068",
+    "targetWord": "restriction",
+    "meaningZh": "限制、限定、约束",
+    "coreRoot": "striction",
+    "rootMeaning": "拉紧",
+    "options": [
+      "ex-",
+      "re-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 striction 接合，拼成表示“限制”的 restriction。"
+  },
+  {
+    "id": "unit-068-boss-3",
+    "unitId": "unit-068",
+    "targetWord": "restrictive",
+    "meaningZh": "限制的、约束的、限定的；限制词",
+    "coreRoot": "strictive",
+    "rootMeaning": "拉紧",
+    "options": [
+      "con-",
+      "ex-",
+      "re-",
+      "un-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 strictive 接合，拼成表示“限制的”的 restrictive。"
+  },
+  {
+    "id": "unit-069-boss-1",
+    "unitId": "unit-069",
+    "targetWord": "assume",
+    "meaningZh": "假定、承担、呈现；装腔作势、僭越",
+    "coreRoot": "sume",
+    "rootMeaning": "取用",
+    "options": [
+      "ex-",
+      "as-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "as-",
+    "explanationZh": "as- 与 sume 接合，拼成表示“假定”的 assume。"
+  },
+  {
+    "id": "unit-069-boss-2",
+    "unitId": "unit-069",
+    "targetWord": "consume",
+    "meaningZh": "消耗、消费、消灭；耗尽、毁灭",
+    "coreRoot": "sume",
+    "rootMeaning": "取用",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "pro-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 sume 接合，拼成表示“消耗”的 consume。"
+  },
+  {
+    "id": "unit-069-boss-3",
+    "unitId": "unit-069",
+    "targetWord": "resume",
+    "meaningZh": "重新开始、取回、恢复；再开始；摘要、个人简历",
+    "coreRoot": "sume",
+    "rootMeaning": "取用",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "re-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 sume 接合，拼成表示“重新开始”的 resume。"
+  },
+  {
+    "id": "unit-069-boss-4",
+    "unitId": "unit-069",
+    "targetWord": "presume",
+    "meaningZh": "假定、推测、擅自、意味着；擅自行动、相信",
+    "coreRoot": "sume",
+    "rootMeaning": "取用",
+    "options": [
+      "pre-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 sume 接合，拼成表示“假定”的 presume。"
+  },
+  {
+    "id": "unit-070-boss-1",
+    "unitId": "unit-070",
+    "targetWord": "contact",
+    "meaningZh": "联系、交际、熟人、接触；接触、联系；使接触",
+    "coreRoot": "tact",
+    "rootMeaning": "接触",
+    "options": [
+      "in-",
+      "re-",
+      "con-",
+      "de-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 tact 接合，拼成表示“联系”的 contact。"
+  },
+  {
+    "id": "unit-070-boss-2",
+    "unitId": "unit-070",
+    "targetWord": "intact",
+    "meaningZh": "尚未被人碰过的、原封不动的、完整的",
+    "coreRoot": "tact",
+    "rootMeaning": "接触",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 tact 接合，拼成表示“原封不动的”的 intact。"
+  },
+  {
+    "id": "unit-070-boss-3",
+    "unitId": "unit-070",
+    "targetWord": "intangible",
+    "meaningZh": "难以明了的、无形的",
+    "coreRoot": "tangible",
+    "rootMeaning": "接触",
+    "options": [
+      "in-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 tangible 接合，拼成表示“难以明了的”的 intangible。"
+  },
+  {
+    "id": "unit-071-boss-1",
+    "unitId": "unit-071",
+    "targetWord": "contemporary",
+    "meaningZh": "同时代的人；同时代的、属于同一时期的",
+    "coreRoot": "temporary",
+    "rootMeaning": "时间",
+    "options": [
+      "in-",
+      "pro-",
+      "re-",
+      "con-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 temporary 接合，拼成表示“同时代的人”的 contemporary。"
+  },
+  {
+    "id": "unit-071-boss-2",
+    "unitId": "unit-071",
+    "targetWord": "extempore",
+    "meaningZh": "即席的、当场的；即席、当场；即席之作",
+    "coreRoot": "tempore",
+    "rootMeaning": "时间",
+    "options": [
+      "ex-",
+      "pre-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 tempore 接合，拼成表示“即席的”的 extempore。"
+  },
+  {
+    "id": "unit-071-boss-3",
+    "unitId": "unit-071",
+    "targetWord": "temporary",
+    "meaningZh": "暂时的、临时的；临时工、临时雇员",
+    "coreRoot": "temporary",
+    "rootMeaning": "时间",
+    "options": [
+      "in-",
+      "∅",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 temporary 表示“暂时的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-072-boss-1",
+    "unitId": "unit-072",
+    "targetWord": "determine",
+    "meaningZh": "决定、决心",
+    "coreRoot": "termine",
+    "rootMeaning": "界限",
+    "options": [
+      "de-",
+      "pre-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 termine 接合，拼成表示“决定”的 determine。"
+  },
+  {
+    "id": "unit-072-boss-2",
+    "unitId": "unit-072",
+    "targetWord": "determination",
+    "meaningZh": "决心、果断",
+    "coreRoot": "termination",
+    "rootMeaning": "界限",
+    "options": [
+      "pre-",
+      "de-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 termination 接合，拼成表示“决心”的 determination。"
+  },
+  {
+    "id": "unit-072-boss-3",
+    "unitId": "unit-072",
+    "targetWord": "determined",
+    "meaningZh": "坚决的、已下决心的",
+    "coreRoot": "termined",
+    "rootMeaning": "界限",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "ex-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 termined 接合，拼成表示“坚决的”的 determined。"
+  },
+  {
+    "id": "unit-073-boss-1",
+    "unitId": "unit-073",
+    "targetWord": "extraterrestrial",
+    "meaningZh": "地球外的、地球大气圈外的",
+    "coreRoot": "terrestrial",
+    "rootMeaning": "土地",
+    "options": [
+      "pro-",
+      "extra-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "extra-",
+    "explanationZh": "extra- 与 terrestrial 接合，拼成表示“地球外的”的 extraterrestrial。"
+  },
+  {
+    "id": "unit-073-boss-2",
+    "unitId": "unit-073",
+    "targetWord": "terrain",
+    "meaningZh": "地带、地区、地形、领域、范围",
+    "coreRoot": "terrain",
+    "rootMeaning": "土地",
+    "options": [
+      "un-",
+      "con-",
+      "∅",
+      "pro-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 terrain 表示“地带”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-073-boss-3",
+    "unitId": "unit-073",
+    "targetWord": "terrestrial",
+    "meaningZh": "地球上的人；地球的、陆生的、陆地的、人间的",
+    "coreRoot": "terrestrial",
+    "rootMeaning": "土地",
+    "options": [
+      "in-",
+      "pro-",
+      "re-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 terrestrial 表示“地球上的人”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-074-boss-1",
+    "unitId": "unit-074",
+    "targetWord": "attest",
+    "meaningZh": "证明、表明、作证；为……作证",
+    "coreRoot": "test",
+    "rootMeaning": "见证",
+    "options": [
+      "un-",
+      "con-",
+      "at-",
+      "pro-"
+    ],
+    "correctOption": "at-",
+    "explanationZh": "at- 与 test 接合，拼成表示“证明”的 attest。"
+  },
+  {
+    "id": "unit-074-boss-2",
+    "unitId": "unit-074",
+    "targetWord": "protest",
+    "meaningZh": "抗议、反对、抗议书、断言；反对、抗议、断言",
+    "coreRoot": "test",
+    "rootMeaning": "见证",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "pro-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 test 接合，拼成表示“抗议”的 protest。"
+  },
+  {
+    "id": "unit-074-boss-3",
+    "unitId": "unit-074",
+    "targetWord": "contest",
+    "meaningZh": "竞赛、争论；竞争、争取、争辩；竞争",
+    "coreRoot": "test",
+    "rootMeaning": "见证",
+    "options": [
+      "con-",
+      "ex-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 test 接合，拼成表示“竞赛”的 contest。"
+  },
+  {
+    "id": "unit-074-boss-4",
+    "unitId": "unit-074",
+    "targetWord": "protester",
+    "meaningZh": "抗议者、持异议者、拒付者",
+    "coreRoot": "tester",
+    "rootMeaning": "见证",
+    "options": [
+      "ex-",
+      "pro-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 tester 接合，拼成表示“抗议者”的 protester。"
+  },
+  {
+    "id": "unit-075-boss-1",
+    "unitId": "unit-075",
+    "targetWord": "context",
+    "meaningZh": "上下文、背景、来龙去脉；上下文",
+    "coreRoot": "text",
+    "rootMeaning": "编织",
+    "options": [
+      "in-",
+      "pro-",
+      "re-",
+      "con-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 text 接合，拼成表示“上下文”的 context。"
+  },
+  {
+    "id": "unit-075-boss-2",
+    "unitId": "unit-075",
+    "targetWord": "pretext",
+    "meaningZh": "借口、托词；以……为借口",
+    "coreRoot": "text",
+    "rootMeaning": "编织",
+    "options": [
+      "pre-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 text 接合，拼成表示“借口”的 pretext。"
+  },
+  {
+    "id": "unit-075-boss-3",
+    "unitId": "unit-075",
+    "targetWord": "contextual",
+    "meaningZh": "上下文的、前后关系的",
+    "coreRoot": "textual",
+    "rootMeaning": "编织",
+    "options": [
+      "in-",
+      "con-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 textual 接合，拼成表示“上下文的”的 contextual。"
+  },
+  {
+    "id": "unit-076-boss-1",
+    "unitId": "unit-076",
+    "targetWord": "distort",
+    "meaningZh": "扭曲、歪曲",
+    "coreRoot": "tort",
+    "rootMeaning": "扭转",
+    "options": [
+      "dis-",
+      "pre-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "dis-",
+    "explanationZh": "dis- 与 tort 接合，拼成表示“扭曲”的 distort。"
+  },
+  {
+    "id": "unit-076-boss-2",
+    "unitId": "unit-076",
+    "targetWord": "retort",
+    "meaningZh": "反驳、顶嘴、蒸馏器、曲颈甑；反驳、回嘴、反击；反击、反驳、蒸馏",
+    "coreRoot": "tort",
+    "rootMeaning": "扭转",
+    "options": [
+      "in-",
+      "re-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 tort 接合，拼成表示“反驳”的 retort。"
+  },
+  {
+    "id": "unit-076-boss-3",
+    "unitId": "unit-076",
+    "targetWord": "contort",
+    "meaningZh": "扭弯、曲解；扭弯",
+    "coreRoot": "tort",
+    "rootMeaning": "扭转",
+    "options": [
+      "re-",
+      "pro-",
+      "con-",
+      "in-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 tort 接合，拼成表示“扭弯”的 contort。"
+  },
+  {
+    "id": "unit-077-boss-1",
+    "unitId": "unit-077",
+    "targetWord": "contribute",
+    "meaningZh": "有助于、捐助、投稿；出力、捐献、投稿",
+    "coreRoot": "tribute",
+    "rootMeaning": "分配给予",
+    "options": [
+      "un-",
+      "con-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 tribute 接合，拼成表示“有助于”的 contribute。"
+  },
+  {
+    "id": "unit-077-boss-2",
+    "unitId": "unit-077",
+    "targetWord": "distribute",
+    "meaningZh": "分配、散布、分发",
+    "coreRoot": "tribute",
+    "rootMeaning": "分配给予",
+    "options": [
+      "de-",
+      "in-",
+      "dis-",
+      "pre-"
+    ],
+    "correctOption": "dis-",
+    "explanationZh": "dis- 与 tribute 接合，拼成表示“分配”的 distribute。"
+  },
+  {
+    "id": "unit-077-boss-3",
+    "unitId": "unit-077",
+    "targetWord": "attribute",
+    "meaningZh": "属性、标志、定语；把……归于、认为……属于",
+    "coreRoot": "tribute",
+    "rootMeaning": "分配给予",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "at-"
+    ],
+    "correctOption": "at-",
+    "explanationZh": "at- 与 tribute 接合，拼成表示“属性”的 attribute。"
+  },
+  {
+    "id": "unit-078-boss-1",
+    "unitId": "unit-078",
+    "targetWord": "intrude",
+    "meaningZh": "闯入、侵入；强加于",
+    "coreRoot": "trude",
+    "rootMeaning": "推挤",
+    "options": [
+      "ex-",
+      "pre-",
+      "in-",
+      "con-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 trude 接合，拼成表示“闯入”的 intrude。"
+  },
+  {
+    "id": "unit-078-boss-2",
+    "unitId": "unit-078",
+    "targetWord": "protrude",
+    "meaningZh": "伸出、突出；使伸出、使突出",
+    "coreRoot": "trude",
+    "rootMeaning": "推挤",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "pro-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 trude 接合，拼成表示“伸出”的 protrude。"
+  },
+  {
+    "id": "unit-078-boss-3",
+    "unitId": "unit-078",
+    "targetWord": "extrude",
+    "meaningZh": "挤出、压出、逐出；伸出、突出",
+    "coreRoot": "trude",
+    "rootMeaning": "推挤",
+    "options": [
+      "ex-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 trude 接合，拼成表示“挤出”的 extrude。"
+  },
+  {
+    "id": "unit-079-boss-1",
+    "unitId": "unit-079",
+    "targetWord": "suburban",
+    "meaningZh": "郊外的、郊区的、偏狭的、土气的、见识不广的；郊区居民",
+    "coreRoot": "urban",
+    "rootMeaning": "城市",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "sub-"
+    ],
+    "correctOption": "sub-",
+    "explanationZh": "sub- 与 urban 接合，拼成表示“郊外的”的 suburban。"
+  },
+  {
+    "id": "unit-079-boss-2",
+    "unitId": "unit-079",
+    "targetWord": "suburb",
+    "meaningZh": "市郊住宅区、郊区、边缘",
+    "coreRoot": "urb",
+    "rootMeaning": "城市",
+    "options": [
+      "sub-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "sub-",
+    "explanationZh": "sub- 与 urb 接合，拼成表示“市郊住宅区”的 suburb。"
+  },
+  {
+    "id": "unit-079-boss-3",
+    "unitId": "unit-079",
+    "targetWord": "urban",
+    "meaningZh": "都市的、住在都市的、习惯于都市的",
+    "coreRoot": "urban",
+    "rootMeaning": "城市",
+    "options": [
+      "de-",
+      "∅",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 urban 表示“都市的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-080-boss-1",
+    "unitId": "unit-080",
+    "targetWord": "evacuate",
+    "meaningZh": "疏散、撤出、排泄",
+    "coreRoot": "vacuate",
+    "rootMeaning": "空缺",
+    "options": [
+      "e-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "e-",
+    "explanationZh": "e- 与 vacuate 接合，拼成表示“疏散”的 evacuate。"
+  },
+  {
+    "id": "unit-080-boss-2",
+    "unitId": "unit-080",
+    "targetWord": "vacant",
+    "meaningZh": "空的、空白的、空虚的、空闲的、茫然的、空缺的",
+    "coreRoot": "vacant",
+    "rootMeaning": "空缺",
+    "options": [
+      "pro-",
+      "∅",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 vacant 表示“空的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-080-boss-3",
+    "unitId": "unit-080",
+    "targetWord": "vanish",
+    "meaningZh": "消失、不见、成为零",
+    "coreRoot": "vanish",
+    "rootMeaning": "空缺",
+    "options": [
+      "ex-",
+      "pre-",
+      "∅",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 vanish 表示“消失”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-081-boss-1",
+    "unitId": "unit-081",
+    "targetWord": "available",
+    "meaningZh": "可利用的、可获得的、有效的",
+    "coreRoot": "vailable",
+    "rootMeaning": "强健有价值",
+    "options": [
+      "in-",
+      "a-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "a-",
+    "explanationZh": "a- 与 vailable 接合，拼成表示“可利用的”的 available。"
+  },
+  {
+    "id": "unit-081-boss-2",
+    "unitId": "unit-081",
+    "targetWord": "prevail",
+    "meaningZh": "获胜、流行、盛行",
+    "coreRoot": "vail",
+    "rootMeaning": "强健有价值",
+    "options": [
+      "de-",
+      "in-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 vail 接合，拼成表示“获胜”的 prevail。"
+  },
+  {
+    "id": "unit-081-boss-3",
+    "unitId": "unit-081",
+    "targetWord": "invaluable",
+    "meaningZh": "无价的、价值无法衡量的",
+    "coreRoot": "valuable",
+    "rootMeaning": "强健有价值",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 valuable 接合，拼成表示“无价的”的 invaluable。"
+  },
+  {
+    "id": "unit-082-boss-1",
+    "unitId": "unit-082",
+    "targetWord": "invariable",
+    "meaningZh": "不变的东西、常数；不变的、常数的",
+    "coreRoot": "variable",
+    "rootMeaning": "变化",
+    "options": [
+      "pre-",
+      "de-",
+      "in-",
+      "ex-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 variable 接合，拼成表示“不变的东西”的 invariable。"
+  },
+  {
+    "id": "unit-082-boss-2",
+    "unitId": "unit-082",
+    "targetWord": "variable",
+    "meaningZh": "易变的事物、变数、可变物、变量；可变的、不定的、易变的、变量的",
+    "coreRoot": "variable",
+    "rootMeaning": "变化",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 variable 表示“易变的事物”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-082-boss-3",
+    "unitId": "unit-082",
+    "targetWord": "variation",
+    "meaningZh": "变更、变化、变种、变奏",
+    "coreRoot": "variation",
+    "rootMeaning": "变化",
+    "options": [
+      "∅",
+      "pre-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 variation 表示“变更”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-083-boss-1",
+    "unitId": "unit-083",
+    "targetWord": "verify",
+    "meaningZh": "证明、查证、证实、检验、校验",
+    "coreRoot": "verify",
+    "rootMeaning": "真实",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 verify 表示“证明”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-083-boss-2",
+    "unitId": "unit-083",
+    "targetWord": "verifiable",
+    "meaningZh": "可核实的、可证实的",
+    "coreRoot": "verifiable",
+    "rootMeaning": "真实",
+    "options": [
+      "∅",
+      "pre-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 verifiable 表示“可核实的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-083-boss-3",
+    "unitId": "unit-083",
+    "targetWord": "verdict",
+    "meaningZh": "裁决、判决、判断性意见、定论、结论",
+    "coreRoot": "verdict",
+    "rootMeaning": "真实",
+    "options": [
+      "in-",
+      "∅",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 verdict 表示“裁决”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-084-boss-1",
+    "unitId": "unit-084",
+    "targetWord": "deviate",
+    "meaningZh": "脱离、偏离；使偏离；脱离常规的；脱离常规的人",
+    "coreRoot": "viate",
+    "rootMeaning": "道路",
+    "options": [
+      "de-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 viate 接合，拼成表示“脱离”的 deviate。"
+  },
+  {
+    "id": "unit-084-boss-2",
+    "unitId": "unit-084",
+    "targetWord": "previous",
+    "meaningZh": "早先的、前面的、过急的",
+    "coreRoot": "vious",
+    "rootMeaning": "道路",
+    "options": [
+      "pro-",
+      "pre-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 vious 接合，拼成表示“早先的”的 previous。"
+  },
+  {
+    "id": "unit-084-boss-3",
+    "unitId": "unit-084",
+    "targetWord": "obvious",
+    "meaningZh": "明显的、明白的、显然的、平淡无奇的",
+    "coreRoot": "vious",
+    "rootMeaning": "道路",
+    "options": [
+      "re-",
+      "pro-",
+      "ob-",
+      "in-"
+    ],
+    "correctOption": "ob-",
+    "explanationZh": "ob- 与 vious 接合，拼成表示“明显的”的 obvious。"
+  },
+  {
+    "id": "unit-085-boss-1",
+    "unitId": "unit-085",
+    "targetWord": "convince",
+    "meaningZh": "说服、使相信",
+    "coreRoot": "vince",
+    "rootMeaning": "征服",
+    "options": [
+      "pre-",
+      "con-",
+      "ex-",
+      "un-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 vince 接合，拼成表示“说服”的 convince。"
+  },
+  {
+    "id": "unit-085-boss-2",
+    "unitId": "unit-085",
+    "targetWord": "convict",
+    "meaningZh": "囚犯、罪犯；宣告有罪、使知罪",
+    "coreRoot": "vict",
+    "rootMeaning": "征服",
+    "options": [
+      "pro-",
+      "un-",
+      "con-",
+      "re-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 vict 接合，拼成表示“囚犯”的 convict。"
+  },
+  {
+    "id": "unit-085-boss-3",
+    "unitId": "unit-085",
+    "targetWord": "invincible",
+    "meaningZh": "不能征服的、无敌的",
+    "coreRoot": "vincible",
+    "rootMeaning": "征服",
+    "options": [
+      "de-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 vincible 接合，拼成表示“不能征服的”的 invincible。"
+  },
+  {
+    "id": "unit-086-boss-1",
+    "unitId": "unit-086",
+    "targetWord": "survive",
+    "meaningZh": "比……活得长、生存、生还、幸免于；活下来、幸存",
+    "coreRoot": "vive",
+    "rootMeaning": "生命",
+    "options": [
+      "pre-",
+      "de-",
+      "sur-",
+      "ex-"
+    ],
+    "correctOption": "sur-",
+    "explanationZh": "sur- 与 vive 接合，拼成表示“比活得长”的 survive。"
+  },
+  {
+    "id": "unit-086-boss-2",
+    "unitId": "unit-086",
+    "targetWord": "revive",
+    "meaningZh": "使苏醒、使复兴、使振奋、回想起、重播；苏醒、复活、复兴、恢复精神",
+    "coreRoot": "vive",
+    "rootMeaning": "生命",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "re-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 vive 接合，拼成表示“苏醒”的 revive。"
+  },
+  {
+    "id": "unit-086-boss-3",
+    "unitId": "unit-086",
+    "targetWord": "revival",
+    "meaningZh": "复兴、复活、恢复精神、苏醒",
+    "coreRoot": "vival",
+    "rootMeaning": "生命",
+    "options": [
+      "re-",
+      "pre-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 vival 接合，拼成表示“复兴”的 revival。"
+  },
+  {
+    "id": "unit-087-boss-1",
+    "unitId": "unit-087",
+    "targetWord": "evolve",
+    "meaningZh": "进展、进化、展开；使发展、使推断出、使进化",
+    "coreRoot": "volve",
+    "rootMeaning": "滚转",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "e-"
+    ],
+    "correctOption": "e-",
+    "explanationZh": "e- 与 volve 接合，拼成表示“进展”的 evolve。"
+  },
+  {
+    "id": "unit-087-boss-2",
+    "unitId": "unit-087",
+    "targetWord": "revolve",
+    "meaningZh": "旋转、反复考虑、循环出现",
+    "coreRoot": "volve",
+    "rootMeaning": "滚转",
+    "options": [
+      "re-",
+      "pro-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 volve 接合，拼成表示“旋转”的 revolve。"
+  },
+  {
+    "id": "unit-087-boss-3",
+    "unitId": "unit-087",
+    "targetWord": "involve",
+    "meaningZh": "包括、使陷于、潜心于、包围",
+    "coreRoot": "volve",
+    "rootMeaning": "滚转",
+    "options": [
+      "con-",
+      "in-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 volve 接合，拼成表示“包括”的 involve。"
+  },
+  {
+    "id": "unit-088-boss-1",
+    "unitId": "unit-088",
+    "targetWord": "biennial",
+    "meaningZh": "两年生植物、两年一次的事；两年生的、两年一次的",
+    "coreRoot": "ennial",
+    "rootMeaning": "年份",
+    "options": [
+      "bi-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "bi-",
+    "explanationZh": "bi- 与 ennial 接合，拼成表示“两年生植物”的 biennial。"
+  },
+  {
+    "id": "unit-088-boss-2",
+    "unitId": "unit-088",
+    "targetWord": "perennial",
+    "meaningZh": "常年的、长期的、反复的",
+    "coreRoot": "ennial",
+    "rootMeaning": "年份",
+    "options": [
+      "ex-",
+      "per-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "per-",
+    "explanationZh": "per- 与 ennial 接合，拼成表示“常年的”的 perennial。"
+  },
+  {
+    "id": "unit-088-boss-3",
+    "unitId": "unit-088",
+    "targetWord": "annual",
+    "meaningZh": "年刊、年报；每年的、一年一次的、全年的、一年生的",
+    "coreRoot": "annual",
+    "rootMeaning": "年份",
+    "options": [
+      "re-",
+      "pro-",
+      "∅",
+      "in-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 annual 表示“年刊”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-089-boss-1",
+    "unitId": "unit-089",
+    "targetWord": "inaudible",
+    "meaningZh": "听不见的",
+    "coreRoot": "audible",
+    "rootMeaning": "听闻",
+    "options": [
+      "con-",
+      "in-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 audible 接合，拼成表示“听不见的”的 inaudible。"
+  },
+  {
+    "id": "unit-089-boss-2",
+    "unitId": "unit-089",
+    "targetWord": "audible",
+    "meaningZh": "听得见的",
+    "coreRoot": "audible",
+    "rootMeaning": "听闻",
+    "options": [
+      "pre-",
+      "de-",
+      "∅",
+      "ex-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 audible 表示“听得见的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-089-boss-3",
+    "unitId": "unit-089",
+    "targetWord": "audition",
+    "meaningZh": "听、听力、试听",
+    "coreRoot": "audition",
+    "rootMeaning": "听闻",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 audition 表示“听见”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-090-boss-1",
+    "unitId": "unit-090",
+    "targetWord": "benefit",
+    "meaningZh": "利益；有益于；受益",
+    "coreRoot": "benefit",
+    "rootMeaning": "良好善意",
+    "options": [
+      "re-",
+      "pro-",
+      "∅",
+      "in-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 benefit 表示“利益”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-090-boss-2",
+    "unitId": "unit-090",
+    "targetWord": "beneficiary",
+    "meaningZh": "受惠者、受益人；受封的",
+    "coreRoot": "beneficiary",
+    "rootMeaning": "良好善意",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 beneficiary 表示“受惠者”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-090-boss-3",
+    "unitId": "unit-090",
+    "targetWord": "benevolent",
+    "meaningZh": "善意的、慈善的",
+    "coreRoot": "benevolent",
+    "rootMeaning": "良好善意",
+    "options": [
+      "∅",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 benevolent 表示“善意的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-091-boss-1",
+    "unitId": "unit-091",
+    "targetWord": "abbreviate",
+    "meaningZh": "缩写、使……简略、缩短；使用缩写词",
+    "coreRoot": "breviate",
+    "rootMeaning": "短简",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "ab-"
+    ],
+    "correctOption": "ab-",
+    "explanationZh": "ab- 与 breviate 接合，拼成表示“缩写”的 abbreviate。"
+  },
+  {
+    "id": "unit-091-boss-2",
+    "unitId": "unit-091",
+    "targetWord": "abbreviation",
+    "meaningZh": "缩写词、缩写、缩短、节略",
+    "coreRoot": "breviation",
+    "rootMeaning": "短简",
+    "options": [
+      "ab-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "ab-",
+    "explanationZh": "ab- 与 breviation 接合，拼成表示“缩写词”的 abbreviation。"
+  },
+  {
+    "id": "unit-091-boss-3",
+    "unitId": "unit-091",
+    "targetWord": "brief",
+    "meaningZh": "摘要、简报；简短的、短暂的；对……作简报、摘要、节录",
+    "coreRoot": "brief",
+    "rootMeaning": "短简",
+    "options": [
+      "de-",
+      "∅",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 brief 表示“摘要”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-092-boss-1",
+    "unitId": "unit-092",
+    "targetWord": "accident",
+    "meaningZh": "意外事件、机遇、事故、次要方面",
+    "coreRoot": "cident",
+    "rootMeaning": "落下",
+    "options": [
+      "ac-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "ac-",
+    "explanationZh": "ac- 与 cident 接合，拼成表示“意外事件”的 accident。"
+  },
+  {
+    "id": "unit-092-boss-2",
+    "unitId": "unit-092",
+    "targetWord": "incident",
+    "meaningZh": "事件、事变、小事；附带的、易于发生的、外来的、入射的",
+    "coreRoot": "cident",
+    "rootMeaning": "落下",
+    "options": [
+      "de-",
+      "in-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 cident 接合，拼成表示“事件”的 incident。"
+  },
+  {
+    "id": "unit-092-boss-3",
+    "unitId": "unit-092",
+    "targetWord": "occasion",
+    "meaningZh": "场合、时机、机会、诱因、理由；惹起、引起",
+    "coreRoot": "casion",
+    "rootMeaning": "落下",
+    "options": [
+      "re-",
+      "pro-",
+      "oc-",
+      "in-"
+    ],
+    "correctOption": "oc-",
+    "explanationZh": "oc- 与 casion 接合，拼成表示“场合”的 occasion。"
+  },
+  {
+    "id": "unit-093-boss-1",
+    "unitId": "unit-093",
+    "targetWord": "percent",
+    "meaningZh": "百分比、百分数、部分",
+    "coreRoot": "cent",
+    "rootMeaning": "百位",
+    "options": [
+      "con-",
+      "per-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "per-",
+    "explanationZh": "per- 与 cent 接合，拼成表示“百分比”的 percent。"
+  },
+  {
+    "id": "unit-093-boss-2",
+    "unitId": "unit-093",
+    "targetWord": "percentage",
+    "meaningZh": "百分比、比率、部分、可能性",
+    "coreRoot": "centage",
+    "rootMeaning": "百位",
+    "options": [
+      "pre-",
+      "de-",
+      "per-",
+      "ex-"
+    ],
+    "correctOption": "per-",
+    "explanationZh": "per- 与 centage 接合，拼成表示“百分比”的 percentage。"
+  },
+  {
+    "id": "unit-093-boss-3",
+    "unitId": "unit-093",
+    "targetWord": "centimeter",
+    "meaningZh": "厘米",
+    "coreRoot": "centimeter",
+    "rootMeaning": "百位",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 centimeter 表示“厘米”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-094-boss-1",
+    "unitId": "unit-094",
+    "targetWord": "uncertain",
+    "meaningZh": "不确定的、无常的、不确信的、不可预测的",
+    "coreRoot": "certain",
+    "rootMeaning": "确定",
+    "options": [
+      "de-",
+      "in-",
+      "un-",
+      "pre-"
+    ],
+    "correctOption": "un-",
+    "explanationZh": "un- 与 certain 接合，拼成表示“不确定的”的 uncertain。"
+  },
+  {
+    "id": "unit-094-boss-2",
+    "unitId": "unit-094",
+    "targetWord": "ascertain",
+    "meaningZh": "确定、查明",
+    "coreRoot": "certain",
+    "rootMeaning": "确定",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "as-"
+    ],
+    "correctOption": "as-",
+    "explanationZh": "as- 与 certain 接合，拼成表示“确定”的 ascertain。"
+  },
+  {
+    "id": "unit-094-boss-3",
+    "unitId": "unit-094",
+    "targetWord": "uncertainty",
+    "meaningZh": "不确定、不可靠、不确定的事物",
+    "coreRoot": "certainty",
+    "rootMeaning": "确定",
+    "options": [
+      "un-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "un-",
+    "explanationZh": "un- 与 certainty 接合，拼成表示“不确定”的 uncertainty。"
+  },
+  {
+    "id": "unit-095-boss-1",
+    "unitId": "unit-095",
+    "targetWord": "decide",
+    "meaningZh": "决定、判决",
+    "coreRoot": "cide",
+    "rootMeaning": "切割杀伤",
+    "options": [
+      "pre-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 cide 接合，拼成表示“决定”的 decide。"
+  },
+  {
+    "id": "unit-095-boss-2",
+    "unitId": "unit-095",
+    "targetWord": "precise",
+    "meaningZh": "精确的、严谨的、明确的",
+    "coreRoot": "cise",
+    "rootMeaning": "切割杀伤",
+    "options": [
+      "pre-",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 cise 接合，拼成表示“精确的”的 precise。"
+  },
+  {
+    "id": "unit-095-boss-3",
+    "unitId": "unit-095",
+    "targetWord": "concise",
+    "meaningZh": "简洁的、简明的",
+    "coreRoot": "cise",
+    "rootMeaning": "切割杀伤",
+    "options": [
+      "de-",
+      "con-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 cise 接合，拼成表示“简洁的”的 concise。"
+  },
+  {
+    "id": "unit-096-boss-1",
+    "unitId": "unit-096",
+    "targetWord": "recite",
+    "meaningZh": "背诵、朗读、叙述",
+    "coreRoot": "cite",
+    "rootMeaning": "唤起召来",
+    "options": [
+      "re-",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 cite 接合，拼成表示“背诵”的 recite。"
+  },
+  {
+    "id": "unit-096-boss-2",
+    "unitId": "unit-096",
+    "targetWord": "excite",
+    "meaningZh": "刺激、使兴奋、激励",
+    "coreRoot": "cite",
+    "rootMeaning": "唤起召来",
+    "options": [
+      "de-",
+      "ex-",
+      "pre-",
+      "con-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 cite 接合，拼成表示“刺激”的 excite。"
+  },
+  {
+    "id": "unit-096-boss-3",
+    "unitId": "unit-096",
+    "targetWord": "incite",
+    "meaningZh": "刺激、激励、引诱",
+    "coreRoot": "cite",
+    "rootMeaning": "唤起召来",
+    "options": [
+      "con-",
+      "ex-",
+      "in-",
+      "un-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 cite 接合，拼成表示“刺激”的 incite。"
+  },
+  {
+    "id": "unit-097-boss-1",
+    "unitId": "unit-097",
+    "targetWord": "reclaim",
+    "meaningZh": "开垦、改造、感化、纠正、回收；喊叫、抗议",
+    "coreRoot": "claim",
+    "rootMeaning": "喊叫",
+    "options": [
+      "in-",
+      "re-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 claim 接合，拼成表示“开垦”的 reclaim。"
+  },
+  {
+    "id": "unit-097-boss-2",
+    "unitId": "unit-097",
+    "targetWord": "exclaim",
+    "meaningZh": "大叫、呼喊、大声叫",
+    "coreRoot": "claim",
+    "rootMeaning": "喊叫",
+    "options": [
+      "de-",
+      "in-",
+      "ex-",
+      "pre-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 claim 接合，拼成表示“大叫”的 exclaim。"
+  },
+  {
+    "id": "unit-097-boss-3",
+    "unitId": "unit-097",
+    "targetWord": "proclaim",
+    "meaningZh": "宣布、公告、宣言、表明、赞扬",
+    "coreRoot": "claim",
+    "rootMeaning": "喊叫",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "pro-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 claim 接合，拼成表示“宣布”的 proclaim。"
+  },
+  {
+    "id": "unit-098-boss-1",
+    "unitId": "unit-098",
+    "targetWord": "include",
+    "meaningZh": "包括、把……算入、包住",
+    "coreRoot": "clude",
+    "rootMeaning": "闭合",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "pre-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 clude 接合，拼成表示“包括”的 include。"
+  },
+  {
+    "id": "unit-098-boss-2",
+    "unitId": "unit-098",
+    "targetWord": "exclude",
+    "meaningZh": "除外、排除、排斥",
+    "coreRoot": "clude",
+    "rootMeaning": "闭合",
+    "options": [
+      "con-",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 clude 接合，拼成表示“除外”的 exclude。"
+  },
+  {
+    "id": "unit-098-boss-3",
+    "unitId": "unit-098",
+    "targetWord": "conclude",
+    "meaningZh": "结束、作结论、推断；结束、推断",
+    "coreRoot": "clude",
+    "rootMeaning": "闭合",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "un-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 clude 接合，拼成表示“结束”的 conclude。"
+  },
+  {
+    "id": "unit-099-boss-1",
+    "unitId": "unit-099",
+    "targetWord": "recognize",
+    "meaningZh": "认出、认可、承认、公认、识别、赏识；承认、具结",
+    "coreRoot": "cognize",
+    "rootMeaning": "认知",
+    "options": [
+      "in-",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 cognize 接合，拼成表示“认出”的 recognize。"
+  },
+  {
+    "id": "unit-099-boss-2",
+    "unitId": "unit-099",
+    "targetWord": "incognito",
+    "meaningZh": "微行地、隐姓埋名地；微行者、匿名者；微行的、改名的、匿名的",
+    "coreRoot": "cognito",
+    "rootMeaning": "认知",
+    "options": [
+      "in-",
+      "ex-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 cognito 接合，拼成表示“微行地”的 incognito。"
+  },
+  {
+    "id": "unit-099-boss-3",
+    "unitId": "unit-099",
+    "targetWord": "recognise",
+    "meaningZh": "认识、辩认、认出、承认、认可、清楚地认识到、自认、公认、赏识、准许某人发言",
+    "coreRoot": "cognise",
+    "rootMeaning": "认知",
+    "options": [
+      "con-",
+      "re-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 cognise 接合，拼成表示“认识”的 recognise。"
+  },
+  {
+    "id": "unit-100-boss-1",
+    "unitId": "unit-100",
+    "targetWord": "encourage",
+    "meaningZh": "鼓励、支持、激励",
+    "coreRoot": "courage",
+    "rootMeaning": "心意",
+    "options": [
+      "en-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "en-",
+    "explanationZh": "en- 与 courage 接合，拼成表示“鼓励”的 encourage。"
+  },
+  {
+    "id": "unit-100-boss-2",
+    "unitId": "unit-100",
+    "targetWord": "discourage",
+    "meaningZh": "使气馁、阻碍",
+    "coreRoot": "courage",
+    "rootMeaning": "心意",
+    "options": [
+      "re-",
+      "dis-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "dis-",
+    "explanationZh": "dis- 与 courage 接合，拼成表示“使泄气”的 discourage。"
+  },
+  {
+    "id": "unit-100-boss-3",
+    "unitId": "unit-100",
+    "targetWord": "concord",
+    "meaningZh": "一致、和睦、协定",
+    "coreRoot": "cord",
+    "rootMeaning": "心意",
+    "options": [
+      "in-",
+      "re-",
+      "con-",
+      "de-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 cord 接合，拼成表示“一致”的 concord。"
+  },
+  {
+    "id": "unit-101-boss-1",
+    "unitId": "unit-101",
+    "targetWord": "incorporate",
+    "meaningZh": "合并的、组成公司的、一体化的；吸收、合并、使组成公司、体现；合并、混合、组成公司",
+    "coreRoot": "corporate",
+    "rootMeaning": "身体整体",
+    "options": [
+      "re-",
+      "in-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 corporate 接合，拼成表示“合并的”的 incorporate。"
+  },
+  {
+    "id": "unit-101-boss-2",
+    "unitId": "unit-101",
+    "targetWord": "corpse",
+    "meaningZh": "尸体",
+    "coreRoot": "corpse",
+    "rootMeaning": "身体整体",
+    "options": [
+      "con-",
+      "ex-",
+      "∅",
+      "un-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 corpse 表示“尸体”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-101-boss-3",
+    "unitId": "unit-101",
+    "targetWord": "corporation",
+    "meaningZh": "公司、合作、法人团体",
+    "coreRoot": "corporation",
+    "rootMeaning": "身体整体",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 corporation 表示“公司”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-102-boss-1",
+    "unitId": "unit-102",
+    "targetWord": "multicultural",
+    "meaningZh": "融合或具有多种文化的；多种文化的",
+    "coreRoot": "cultural",
+    "rootMeaning": "耕作培养",
+    "options": [
+      "ex-",
+      "pre-",
+      "multi-",
+      "con-"
+    ],
+    "correctOption": "multi-",
+    "explanationZh": "multi- 与 cultural 接合，拼成表示“多种文化的”的 multicultural。"
+  },
+  {
+    "id": "unit-102-boss-2",
+    "unitId": "unit-102",
+    "targetWord": "agriculture",
+    "meaningZh": "农业",
+    "coreRoot": "agriculture",
+    "rootMeaning": "耕作培养",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 agriculture 表示“农业”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-102-boss-3",
+    "unitId": "unit-102",
+    "targetWord": "horticulture",
+    "meaningZh": "园艺",
+    "coreRoot": "horticulture",
+    "rootMeaning": "耕作培养",
+    "options": [
+      "∅",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 horticulture 表示“园艺”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-103-boss-1",
+    "unitId": "unit-103",
+    "targetWord": "incurable",
+    "meaningZh": "不能医治的、不能矫正的、无救的；不治的病人、无救的人",
+    "coreRoot": "curable",
+    "rootMeaning": "照料关心",
+    "options": [
+      "pro-",
+      "con-",
+      "un-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 curable 接合，拼成表示“不能医治的”的 incurable。"
+  },
+  {
+    "id": "unit-103-boss-2",
+    "unitId": "unit-103",
+    "targetWord": "secure",
+    "meaningZh": "无虑的、安心的、安全的、可靠的、保险的；固定、获得、保证、使安全、掩护、招致；停止操作、船抛锚",
+    "coreRoot": "cure",
+    "rootMeaning": "照料关心",
+    "options": [
+      "se-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "se-",
+    "explanationZh": "se- 与 cure 接合，拼成表示“无虑的”的 secure。"
+  },
+  {
+    "id": "unit-103-boss-3",
+    "unitId": "unit-103",
+    "targetWord": "accurate",
+    "meaningZh": "正确的、精确的",
+    "coreRoot": "curate",
+    "rootMeaning": "照料关心",
+    "options": [
+      "ex-",
+      "ac-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "ac-",
+    "explanationZh": "ac- 与 curate 接合，拼成表示“准确”的 accurate。"
+  },
+  {
+    "id": "unit-103-boss-4",
+    "unitId": "unit-103",
+    "targetWord": "security",
+    "meaningZh": "安全、安全性、防护物、保安、可靠性、担保人、抵押品、保证金",
+    "coreRoot": "curity",
+    "rootMeaning": "照料关心",
+    "options": [
+      "in-",
+      "re-",
+      "se-",
+      "de-"
+    ],
+    "correctOption": "se-",
+    "explanationZh": "se- 与 curity 接合，拼成表示“安全”的 security。"
+  },
+  {
+    "id": "unit-104-boss-1",
+    "unitId": "unit-104",
+    "targetWord": "epidemic",
+    "meaningZh": "传染病、流行病；流行的、传染性的",
+    "coreRoot": "demic",
+    "rootMeaning": "人民",
+    "options": [
+      "epi-",
+      "re-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "epi-",
+    "explanationZh": "epi- 与 demic 接合，拼成表示“传染病”的 epidemic。"
+  },
+  {
+    "id": "unit-104-boss-2",
+    "unitId": "unit-104",
+    "targetWord": "pandemic",
+    "meaningZh": "大流行的、普遍的、全世界的",
+    "coreRoot": "demic",
+    "rootMeaning": "人民",
+    "options": [
+      "in-",
+      "pan-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "pan-",
+    "explanationZh": "pan- 与 demic 接合，拼成表示“大流行的”的 pandemic。"
+  },
+  {
+    "id": "unit-104-boss-3",
+    "unitId": "unit-104",
+    "targetWord": "democracy",
+    "meaningZh": "民主政治、民主主义",
+    "coreRoot": "democracy",
+    "rootMeaning": "人民",
+    "options": [
+      "un-",
+      "con-",
+      "∅",
+      "pro-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 democracy 表示“民主政治”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-105-boss-1",
+    "unitId": "unit-105",
+    "targetWord": "inequality",
+    "meaningZh": "不平等、不同、不平坦、不平均；不平等、不等式",
+    "coreRoot": "equality",
+    "rootMeaning": "相等公平",
+    "options": [
+      "pro-",
+      "in-",
+      "re-",
+      "de-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 equality 接合，拼成表示“不平等”的 inequality。"
+  },
+  {
+    "id": "unit-105-boss-2",
+    "unitId": "unit-105",
+    "targetWord": "unequal",
+    "meaningZh": "不相等的、不规则的、不能胜任的",
+    "coreRoot": "equal",
+    "rootMeaning": "相等公平",
+    "options": [
+      "ex-",
+      "pre-",
+      "un-",
+      "con-"
+    ],
+    "correctOption": "un-",
+    "explanationZh": "un- 与 equal 接合，拼成表示“不相等的”的 unequal。"
+  },
+  {
+    "id": "unit-105-boss-3",
+    "unitId": "unit-105",
+    "targetWord": "equivalent",
+    "meaningZh": "同等物、等价物、相等物；相等的、相当的、同意义的",
+    "coreRoot": "equivalent",
+    "rootMeaning": "相等公平",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 equivalent 表示“同等物”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-106-boss-1",
+    "unitId": "unit-106",
+    "targetWord": "errant",
+    "meaningZh": "周游的、离开正道的、不定的",
+    "coreRoot": "errant",
+    "rootMeaning": "漫游失误",
+    "options": [
+      "pre-",
+      "de-",
+      "∅",
+      "ex-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 errant 表示“周游的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-106-boss-2",
+    "unitId": "unit-106",
+    "targetWord": "erroneous",
+    "meaningZh": "错误的、不正确的",
+    "coreRoot": "erroneous",
+    "rootMeaning": "漫游失误",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 erroneous 表示“错误的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-106-boss-3",
+    "unitId": "unit-106",
+    "targetWord": "erratic",
+    "meaningZh": "古怪的人、漂泊无定的人；不稳定的、奇怪的",
+    "coreRoot": "erratic",
+    "rootMeaning": "漫游失误",
+    "options": [
+      "∅",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 erratic 表示“古怪的人”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-107-boss-1",
+    "unitId": "unit-107",
+    "targetWord": "fervent",
+    "meaningZh": "热的、炎热的、热心的",
+    "coreRoot": "fervent",
+    "rootMeaning": "沸腾热烈",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 fervent 表示“热的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-107-boss-2",
+    "unitId": "unit-107",
+    "targetWord": "fervor",
+    "meaningZh": "热情、热心、炽热",
+    "coreRoot": "fervor",
+    "rootMeaning": "沸腾热烈",
+    "options": [
+      "∅",
+      "un-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 fervor 表示“热情”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-107-boss-3",
+    "unitId": "unit-107",
+    "targetWord": "fervour",
+    "meaningZh": "炽热、热诚、热情、热烈",
+    "coreRoot": "fervour",
+    "rootMeaning": "沸腾热烈",
+    "options": [
+      "in-",
+      "∅",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 fervour 表示“炽热”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-108-boss-1",
+    "unitId": "unit-108",
+    "targetWord": "reflect",
+    "meaningZh": "反射、反映、招致、深思；被反射、映出、深思、考虑、指责",
+    "coreRoot": "flect",
+    "rootMeaning": "弯曲",
+    "options": [
+      "re-",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 flect 接合，拼成表示“反射”的 reflect。"
+  },
+  {
+    "id": "unit-108-boss-2",
+    "unitId": "unit-108",
+    "targetWord": "deflect",
+    "meaningZh": "转移、使偏斜；偏斜",
+    "coreRoot": "flect",
+    "rootMeaning": "弯曲",
+    "options": [
+      "pro-",
+      "de-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "de-",
+    "explanationZh": "de- 与 flect 接合，拼成表示“转移”的 deflect。"
+  },
+  {
+    "id": "unit-108-boss-3",
+    "unitId": "unit-108",
+    "targetWord": "inflexible",
+    "meaningZh": "不屈曲的、不屈挠的、顽固的",
+    "coreRoot": "flexible",
+    "rootMeaning": "弯曲",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "pre-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 flexible 接合，拼成表示“不屈曲的”的 inflexible。"
+  },
+  {
+    "id": "unit-109-boss-1",
+    "unitId": "unit-109",
+    "targetWord": "fortify",
+    "meaningZh": "设要塞于、加强、使坚强、增加；筑防御工事",
+    "coreRoot": "fortify",
+    "rootMeaning": "强壮坚固",
+    "options": [
+      "in-",
+      "∅",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 fortify 表示“设要塞于”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-109-boss-2",
+    "unitId": "unit-109",
+    "targetWord": "fortress",
+    "meaningZh": "城堡、要塞；筑要塞、以要塞防守",
+    "coreRoot": "fortress",
+    "rootMeaning": "强壮坚固",
+    "options": [
+      "pro-",
+      "un-",
+      "∅",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 fortress 表示“城堡”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-109-boss-3",
+    "unitId": "unit-109",
+    "targetWord": "effort",
+    "meaningZh": "努力、成就",
+    "coreRoot": "effort",
+    "rootMeaning": "强壮坚固",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 effort 表示“努力”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-110-boss-1",
+    "unitId": "unit-110",
+    "targetWord": "fragile",
+    "meaningZh": "易碎的、脆的",
+    "coreRoot": "fragile",
+    "rootMeaning": "破碎",
+    "options": [
+      "in-",
+      "re-",
+      "∅",
+      "de-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 fragile 表示“易碎的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-110-boss-2",
+    "unitId": "unit-110",
+    "targetWord": "fragment",
+    "meaningZh": "碎片、破片、片段",
+    "coreRoot": "fragment",
+    "rootMeaning": "破碎",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 fragment 表示“碎片”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-110-boss-3",
+    "unitId": "unit-110",
+    "targetWord": "fracture",
+    "meaningZh": "破碎、骨折；破碎、破裂",
+    "coreRoot": "fracture",
+    "rootMeaning": "破碎",
+    "options": [
+      "∅",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 fracture 表示“破碎”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-111-boss-1",
+    "unitId": "unit-111",
+    "targetWord": "refund",
+    "meaningZh": "偿还；付还、偿还借款；归还、偿还",
+    "coreRoot": "fund",
+    "rootMeaning": "底部倾倒",
+    "options": [
+      "pre-",
+      "in-",
+      "de-",
+      "re-"
+    ],
+    "correctOption": "re-",
+    "explanationZh": "re- 与 fund 接合，拼成表示“偿还”的 refund。"
+  },
+  {
+    "id": "unit-111-boss-2",
+    "unitId": "unit-111",
+    "targetWord": "confuse",
+    "meaningZh": "使混乱、使狼狈、使困惑",
+    "coreRoot": "fuse",
+    "rootMeaning": "底部倾倒",
+    "options": [
+      "con-",
+      "pre-",
+      "ex-",
+      "un-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 fuse 接合，拼成表示“混乱”的 confuse。"
+  },
+  {
+    "id": "unit-111-boss-3",
+    "unitId": "unit-111",
+    "targetWord": "confusion",
+    "meaningZh": "混乱、混淆、无秩序",
+    "coreRoot": "fusion",
+    "rootMeaning": "底部倾倒",
+    "options": [
+      "un-",
+      "con-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 fusion 接合，拼成表示“混乱”的 confusion。"
+  },
+  {
+    "id": "unit-112-boss-1",
+    "unitId": "unit-112",
+    "targetWord": "generate",
+    "meaningZh": "产生、发生、导致",
+    "coreRoot": "generate",
+    "rootMeaning": "产生种属",
+    "options": [
+      "∅",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 generate 表示“产生”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-112-boss-2",
+    "unitId": "unit-112",
+    "targetWord": "genetic",
+    "meaningZh": "创始的、遗传的、起源的、遗传学的",
+    "coreRoot": "genetic",
+    "rootMeaning": "产生种属",
+    "options": [
+      "in-",
+      "∅",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 genetic 表示“创始的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-112-boss-3",
+    "unitId": "unit-112",
+    "targetWord": "genuine",
+    "meaningZh": "真正的、真实的、诚恳的",
+    "coreRoot": "genuine",
+    "rootMeaning": "产生种属",
+    "options": [
+      "ex-",
+      "pre-",
+      "∅",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 genuine 表示“真正的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-113-boss-1",
+    "unitId": "unit-113",
+    "targetWord": "congratulate",
+    "meaningZh": "祝贺、庆贺",
+    "coreRoot": "gratulate",
+    "rootMeaning": "感谢喜悦",
+    "options": [
+      "pre-",
+      "con-",
+      "ex-",
+      "un-"
+    ],
+    "correctOption": "con-",
+    "explanationZh": "con- 与 gratulate 接合，拼成表示“祝贺”的 congratulate。"
+  },
+  {
+    "id": "unit-113-boss-2",
+    "unitId": "unit-113",
+    "targetWord": "grateful",
+    "meaningZh": "感谢的、感激的、令人快意的、受欢迎的",
+    "coreRoot": "grateful",
+    "rootMeaning": "感谢喜悦",
+    "options": [
+      "pro-",
+      "un-",
+      "∅",
+      "re-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 grateful 表示“感谢的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-113-boss-3",
+    "unitId": "unit-113",
+    "targetWord": "gratify",
+    "meaningZh": "使满足",
+    "coreRoot": "gratify",
+    "rootMeaning": "感谢喜悦",
+    "options": [
+      "re-",
+      "un-",
+      "pro-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 gratify 表示“满足”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-114-boss-1",
+    "unitId": "unit-114",
+    "targetWord": "aggravate",
+    "meaningZh": "使恶化、使更严重、加重",
+    "coreRoot": "gravate",
+    "rootMeaning": "重沉严肃",
+    "options": [
+      "con-",
+      "ex-",
+      "ag-",
+      "un-"
+    ],
+    "correctOption": "ag-",
+    "explanationZh": "ag- 与 gravate 接合，拼成表示“恶化”的 aggravate。"
+  },
+  {
+    "id": "unit-114-boss-2",
+    "unitId": "unit-114",
+    "targetWord": "gravitation",
+    "meaningZh": "引力、重力、沉下",
+    "coreRoot": "gravitation",
+    "rootMeaning": "重沉严肃",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 gravitation 表示“引力”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-114-boss-3",
+    "unitId": "unit-114",
+    "targetWord": "gravitational",
+    "meaningZh": "重力的",
+    "coreRoot": "gravitational",
+    "rootMeaning": "重沉严肃",
+    "options": [
+      "∅",
+      "con-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 gravitational 表示“重力的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-115-boss-1",
+    "unitId": "unit-115",
+    "targetWord": "inhabit",
+    "meaningZh": "居住于、占据、栖息",
+    "coreRoot": "habit",
+    "rootMeaning": "持有居住",
+    "options": [
+      "de-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 habit 接合，拼成表示“居住于”的 inhabit。"
+  },
+  {
+    "id": "unit-115-boss-2",
+    "unitId": "unit-115",
+    "targetWord": "exhibit",
+    "meaningZh": "显示、显现、展览品、陈列品、展览；展现、陈列、展览；开展览会",
+    "coreRoot": "hibit",
+    "rootMeaning": "持有居住",
+    "options": [
+      "ex-",
+      "in-",
+      "de-",
+      "pre-"
+    ],
+    "correctOption": "ex-",
+    "explanationZh": "ex- 与 hibit 接合，拼成表示“显示”的 exhibit。"
+  },
+  {
+    "id": "unit-115-boss-3",
+    "unitId": "unit-115",
+    "targetWord": "prohibit",
+    "meaningZh": "禁止、阻止",
+    "coreRoot": "hibit",
+    "rootMeaning": "持有居住",
+    "options": [
+      "re-",
+      "pro-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "pro-",
+    "explanationZh": "pro- 与 hibit 接合，拼成表示“禁止”的 prohibit。"
+  },
+  {
+    "id": "unit-115-boss-4",
+    "unitId": "unit-115",
+    "targetWord": "inhibit",
+    "meaningZh": "禁止、抑制；起抑制作用",
+    "coreRoot": "hibit",
+    "rootMeaning": "持有居住",
+    "options": [
+      "re-",
+      "pro-",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 hibit 接合，拼成表示“禁止”的 inhibit。"
+  },
+  {
+    "id": "unit-116-boss-1",
+    "unitId": "unit-116",
+    "targetWord": "adhere",
+    "meaningZh": "依附、粘着、坚持、追随、拥护；使粘附",
+    "coreRoot": "here",
+    "rootMeaning": "黏附",
+    "options": [
+      "ad-",
+      "pre-",
+      "ex-",
+      "con-"
+    ],
+    "correctOption": "ad-",
+    "explanationZh": "ad- 与 here 接合，拼成表示“依附”的 adhere。"
+  },
+  {
+    "id": "unit-116-boss-2",
+    "unitId": "unit-116",
+    "targetWord": "cohere",
+    "meaningZh": "附着、粘着、凝聚、一致",
+    "coreRoot": "here",
+    "rootMeaning": "黏附",
+    "options": [
+      "ex-",
+      "co-",
+      "con-",
+      "un-"
+    ],
+    "correctOption": "co-",
+    "explanationZh": "co- 与 here 接合，拼成表示“附着”的 cohere。"
+  },
+  {
+    "id": "unit-116-boss-3",
+    "unitId": "unit-116",
+    "targetWord": "adherence",
+    "meaningZh": "依附、固执、坚持",
+    "coreRoot": "herence",
+    "rootMeaning": "黏附",
+    "options": [
+      "un-",
+      "con-",
+      "ad-",
+      "pro-"
+    ],
+    "correctOption": "ad-",
+    "explanationZh": "ad- 与 herence 接合，拼成表示“依附”的 adherence。"
+  },
+  {
+    "id": "unit-117-boss-1",
+    "unitId": "unit-117",
+    "targetWord": "humane",
+    "meaningZh": "有人情的、人道的、仁慈的",
+    "coreRoot": "humane",
+    "rootMeaning": "大地人类",
+    "options": [
+      "re-",
+      "∅",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 humane 表示“有人情的”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-117-boss-2",
+    "unitId": "unit-117",
+    "targetWord": "humanitarian",
+    "meaningZh": "人道主义者、博爱者、基督凡人论者；人道主义的、博爱的、凡人论的",
+    "coreRoot": "humanitarian",
+    "rootMeaning": "大地人类",
+    "options": [
+      "un-",
+      "con-",
+      "∅",
+      "pro-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 humanitarian 表示“人道主义者”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-117-boss-3",
+    "unitId": "unit-117",
+    "targetWord": "humiliate",
+    "meaningZh": "使丢脸、使蒙羞、屈辱",
+    "coreRoot": "humiliate",
+    "rootMeaning": "大地人类",
+    "options": [
+      "un-",
+      "ex-",
+      "con-",
+      "∅"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 humiliate 表示“丢脸”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-118-boss-1",
+    "unitId": "unit-118",
+    "targetWord": "prejudice",
+    "meaningZh": "偏见、成见、侵害；使存偏见、使有成见、侵害",
+    "coreRoot": "judice",
+    "rootMeaning": "判断裁断",
+    "options": [
+      "un-",
+      "con-",
+      "pre-",
+      "pro-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 judice 接合，拼成表示“偏见”的 prejudice。"
+  },
+  {
+    "id": "unit-118-boss-2",
+    "unitId": "unit-118",
+    "targetWord": "misjudge",
+    "meaningZh": "判断错",
+    "coreRoot": "judge",
+    "rootMeaning": "判断裁断",
+    "options": [
+      "de-",
+      "re-",
+      "in-",
+      "mis-"
+    ],
+    "correctOption": "mis-",
+    "explanationZh": "mis- 与 judge 接合，拼成表示“判断错”的 misjudge。"
+  },
+  {
+    "id": "unit-118-boss-3",
+    "unitId": "unit-118",
+    "targetWord": "prejudiced",
+    "meaningZh": "怀偏见的",
+    "coreRoot": "judiced",
+    "rootMeaning": "判断裁断",
+    "options": [
+      "pre-",
+      "pro-",
+      "re-",
+      "in-"
+    ],
+    "correctOption": "pre-",
+    "explanationZh": "pre- 与 judiced 接合，拼成表示“怀偏见的”的 prejudiced。"
+  },
+  {
+    "id": "unit-119-boss-1",
+    "unitId": "unit-119",
+    "targetWord": "injustice",
+    "meaningZh": "不公平、非正义的行为",
+    "coreRoot": "justice",
+    "rootMeaning": "法权公正",
+    "options": [
+      "ex-",
+      "de-",
+      "pre-",
+      "in-"
+    ],
+    "correctOption": "in-",
+    "explanationZh": "in- 与 justice 接合，拼成表示“不公平”的 injustice。"
+  },
+  {
+    "id": "unit-119-boss-2",
+    "unitId": "unit-119",
+    "targetWord": "unjust",
+    "meaningZh": "不公平的",
+    "coreRoot": "just",
+    "rootMeaning": "法权公正",
+    "options": [
+      "un-",
+      "con-",
+      "pro-",
+      "re-"
+    ],
+    "correctOption": "un-",
+    "explanationZh": "un- 与 just 接合，拼成表示“不公平的”的 unjust。"
+  },
+  {
+    "id": "unit-119-boss-3",
+    "unitId": "unit-119",
+    "targetWord": "justify",
+    "meaningZh": "替……辩护、证明；证明合法",
+    "coreRoot": "justify",
+    "rootMeaning": "法权公正",
+    "options": [
+      "re-",
+      "∅",
+      "in-",
+      "de-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 justify 表示“替辩护”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-120-boss-1",
+    "unitId": "unit-120",
+    "targetWord": "collaborate",
+    "meaningZh": "合作、勾结",
+    "coreRoot": "laborate",
+    "rootMeaning": "劳作",
+    "options": [
+      "col-",
+      "de-",
+      "pre-",
+      "ex-"
+    ],
+    "correctOption": "col-",
+    "explanationZh": "col- 与 laborate 接合，拼成表示“合作”的 collaborate。"
+  },
+  {
+    "id": "unit-120-boss-2",
+    "unitId": "unit-120",
+    "targetWord": "collaboration",
+    "meaningZh": "合作、勾结",
+    "coreRoot": "laboration",
+    "rootMeaning": "劳作",
+    "options": [
+      "con-",
+      "col-",
+      "un-",
+      "pro-"
+    ],
+    "correctOption": "col-",
+    "explanationZh": "col- 与 laboration 接合，拼成表示“合作”的 collaboration。"
+  },
+  {
+    "id": "unit-120-boss-3",
+    "unitId": "unit-120",
+    "targetWord": "laboratory",
+    "meaningZh": "实验室、研究室、化工厂",
+    "coreRoot": "laboratory",
+    "rootMeaning": "劳作",
+    "options": [
+      "ex-",
+      "pre-",
+      "∅",
+      "con-"
+    ],
+    "correctOption": "∅",
+    "explanationZh": "目标词 laboratory 表示“实验室”，提示已给出完整词形，左边选 ∅。"
+  },
+  {
+    "id": "unit-121-boss-1",
+    "unitId": "unit-121",
+    "targetWord": "blackberry",
+    "meaningZh": "刺、黑莓",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 日常饮食与果蔬",
+    "options": [
+      "fruit",
+      "blackberry",
+      "nut",
+      "vegetable"
+    ],
+    "correctOption": "blackberry",
+    "explanationZh": "blackberry 意为“黑莓”，可在“日常饮食与果蔬”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-121-boss-2",
+    "unitId": "unit-121",
+    "targetWord": "blueberry",
+    "meaningZh": "乌饭树",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 日常饮食与果蔬",
+    "options": [
+      "blueberry",
+      "chicken",
+      "duck",
+      "ice"
+    ],
+    "correctOption": "blueberry",
+    "explanationZh": "blueberry 意为“乌饭树”，可在“日常饮食与果蔬”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-121-boss-3",
+    "unitId": "unit-121",
+    "targetWord": "breakfast",
+    "meaningZh": "早餐",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 日常饮食与果蔬",
+    "options": [
+      "breakfast",
+      "sugar",
+      "honey",
+      "oil"
+    ],
+    "correctOption": "breakfast",
+    "explanationZh": "breakfast 意为“早餐”，可在“日常饮食与果蔬”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-122-boss-1",
+    "unitId": "unit-122",
+    "targetWord": "rainfall",
+    "meaningZh": "降雨、降雨量",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 自然天气与四季",
+    "options": [
+      "shower",
+      "climate",
+      "season",
+      "rainfall"
+    ],
+    "correctOption": "rainfall",
+    "explanationZh": "rainfall 意为“降雨”，可在“自然天气与四季”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-122-boss-2",
+    "unitId": "unit-122",
+    "targetWord": "snowstorm",
+    "meaningZh": "暴风雪",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 自然天气与四季",
+    "options": [
+      "snow",
+      "snowstorm",
+      "snowy",
+      "rainy"
+    ],
+    "correctOption": "snowstorm",
+    "explanationZh": "snowstorm 意为“暴风雪”，可在“自然天气与四季”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-122-boss-3",
+    "unitId": "unit-122",
+    "targetWord": "moonlight",
+    "meaningZh": "月光；有月光的、月夜的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 自然天气与四季",
+    "options": [
+      "snow",
+      "rainy",
+      "rain",
+      "moonlight"
+    ],
+    "correctOption": "moonlight",
+    "explanationZh": "moonlight 意为“月光”，可在“自然天气与四季”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-123-boss-1",
+    "unitId": "unit-123",
+    "targetWord": "eyebrow",
+    "meaningZh": "眉毛",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 身体与感官",
+    "options": [
+      "flesh",
+      "eyebrow",
+      "bone",
+      "blood"
+    ],
+    "correctOption": "eyebrow",
+    "explanationZh": "eyebrow 意为“眉毛”，可在“身体与感官”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-123-boss-2",
+    "unitId": "unit-123",
+    "targetWord": "forehead",
+    "meaningZh": "额、前额、前部",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 身体与感官",
+    "options": [
+      "neck",
+      "forehead",
+      "cheek",
+      "jaw"
+    ],
+    "correctOption": "forehead",
+    "explanationZh": "forehead 意为“前额”，可在“身体与感官”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-123-boss-3",
+    "unitId": "unit-123",
+    "targetWord": "heartbeat",
+    "meaningZh": "心跳",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 身体与感官",
+    "options": [
+      "heartbeat",
+      "neck",
+      "cheek",
+      "jaw"
+    ],
+    "correctOption": "heartbeat",
+    "explanationZh": "heartbeat 意为“心跳”，可在“身体与感官”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-124-boss-1",
+    "unitId": "unit-124",
+    "targetWord": "grandfather",
+    "meaningZh": "祖父、始祖",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 家庭与人际称谓",
+    "options": [
+      "niece",
+      "grandfather",
+      "baby",
+      "nephew"
+    ],
+    "correctOption": "grandfather",
+    "explanationZh": "grandfather 意为“祖父”，可在“家庭与人际称谓”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-124-boss-2",
+    "unitId": "unit-124",
+    "targetWord": "granddaughter",
+    "meaningZh": "孙女、外孙女",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 家庭与人际称谓",
+    "options": [
+      "youth",
+      "boy",
+      "granddaughter",
+      "adult"
+    ],
+    "correctOption": "granddaughter",
+    "explanationZh": "granddaughter 意为“孙女”，可在“家庭与人际称谓”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-124-boss-3",
+    "unitId": "unit-124",
+    "targetWord": "stepmother",
+    "meaningZh": "继母",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 家庭与人际称谓",
+    "options": [
+      "widow",
+      "stepmother",
+      "single",
+      "married"
+    ],
+    "correctOption": "stepmother",
+    "explanationZh": "stepmother 意为“继母”，可在“家庭与人际称谓”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-125-boss-1",
+    "unitId": "unit-125",
+    "targetWord": "bedroom",
+    "meaningZh": "卧室",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 居所与日常器物",
+    "options": [
+      "lamp",
+      "desk",
+      "drawer",
+      "bedroom"
+    ],
+    "correctOption": "bedroom",
+    "explanationZh": "bedroom 意为“卧室”，可在“居所与日常器物”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-125-boss-2",
+    "unitId": "unit-125",
+    "targetWord": "doorway",
+    "meaningZh": "门口、途径",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 居所与日常器物",
+    "options": [
+      "carpet",
+      "doorway",
+      "knife",
+      "spoon"
+    ],
+    "correctOption": "doorway",
+    "explanationZh": "doorway 意为“门口”，可在“居所与日常器物”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-125-boss-3",
+    "unitId": "unit-125",
+    "targetWord": "backyard",
+    "meaningZh": "后院、后庭",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 居所与日常器物",
+    "options": [
+      "stair",
+      "backyard",
+      "ceiling",
+      "upstairs"
+    ],
+    "correctOption": "backyard",
+    "explanationZh": "backyard 意为“后院”，可在“居所与日常器物”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-126-boss-1",
+    "unitId": "unit-126",
+    "targetWord": "midnight",
+    "meaningZh": "午夜、子夜、半夜；午夜的、半夜的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 时间方位与数字",
+    "options": [
+      "late",
+      "early",
+      "soon",
+      "midnight"
+    ],
+    "correctOption": "midnight",
+    "explanationZh": "midnight 意为“午夜”，可在“时间方位与数字”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-126-boss-2",
+    "unitId": "unit-126",
+    "targetWord": "afternoon",
+    "meaningZh": "午后、下午",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 时间方位与数字",
+    "options": [
+      "day",
+      "time",
+      "date",
+      "afternoon"
+    ],
+    "correctOption": "afternoon",
+    "explanationZh": "afternoon 意为“午后”，可在“时间方位与数字”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-126-boss-3",
+    "unitId": "unit-126",
+    "targetWord": "weekday",
+    "meaningZh": "周日、平日",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 时间方位与数字",
+    "options": [
+      "then",
+      "weekday",
+      "after",
+      "before"
+    ],
+    "correctOption": "weekday",
+    "explanationZh": "weekday 意为“周日”，可在“时间方位与数字”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-127-boss-1",
+    "unitId": "unit-127",
+    "targetWord": "although",
+    "meaningZh": "虽然、尽管",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 核心虚词与连词",
+    "options": [
+      "although",
+      "whereas",
+      "neither",
+      "and"
+    ],
+    "correctOption": "although",
+    "explanationZh": "although 意为“虽然”，可在“核心虚词与连词”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-127-boss-2",
+    "unitId": "unit-127",
+    "targetWord": "whereas",
+    "meaningZh": "然而、鉴于",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 核心虚词与连词",
+    "options": [
+      "while",
+      "though",
+      "whereas",
+      "when"
+    ],
+    "correctOption": "whereas",
+    "explanationZh": "whereas 意为“然而”，可在“核心虚词与连词”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-127-boss-3",
+    "unitId": "unit-127",
+    "targetWord": "neither",
+    "meaningZh": "皆不、两个都不；都不的；两者都不；既非、既不",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 核心虚词与连词",
+    "options": [
+      "nor",
+      "neither",
+      "both",
+      "either"
+    ],
+    "correctOption": "neither",
+    "explanationZh": "neither 意为“皆不”，可在“核心虚词与连词”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-128-boss-1",
+    "unitId": "unit-128",
+    "targetWord": "underneath",
+    "meaningZh": "在下面；在……的下面",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 核心介词与副词",
+    "options": [
+      "forward",
+      "away",
+      "underneath",
+      "round"
+    ],
+    "correctOption": "underneath",
+    "explanationZh": "underneath 意为“在下面”，可在“核心介词与副词”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-128-boss-2",
+    "unitId": "unit-128",
+    "targetWord": "alongside",
+    "meaningZh": "在旁边、靠拢着；在……旁边、与……在一起",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 核心介词与副词",
+    "options": [
+      "inside",
+      "alongside",
+      "outside",
+      "nearby"
+    ],
+    "correctOption": "alongside",
+    "explanationZh": "alongside 意为“在旁边”，可在“核心介词与副词”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-128-boss-3",
+    "unitId": "unit-128",
+    "targetWord": "throughout",
+    "meaningZh": "到处、贯穿全部地、自始至终；遍及、在各处",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 核心介词与副词",
+    "options": [
+      "over",
+      "under",
+      "throughout",
+      "upon"
+    ],
+    "correctOption": "throughout",
+    "explanationZh": "throughout 意为“到处”，可在“核心介词与副词”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-129-boss-1",
+    "unitId": "unit-129",
+    "targetWord": "myself",
+    "meaningZh": "我自己、我亲自、我独自",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 基础情态与代词",
+    "options": [
+      "myself",
+      "nothing",
+      "something",
+      "anything"
+    ],
+    "correctOption": "myself",
+    "explanationZh": "myself 意为“我自己”，可在“基础情态与代词”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-129-boss-2",
+    "unitId": "unit-129",
+    "targetWord": "yourself",
+    "meaningZh": "你自己",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 基础情态与代词",
+    "options": [
+      "nothing",
+      "everything",
+      "yourself",
+      "anything"
+    ],
+    "correctOption": "yourself",
+    "explanationZh": "yourself 意为“你自己”，可在“基础情态与代词”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-129-boss-3",
+    "unitId": "unit-129",
+    "targetWord": "themselves",
+    "meaningZh": "他们自己、她们自己、它们自己",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 基础情态与代词",
+    "options": [
+      "ourselves",
+      "ours",
+      "themselves",
+      "they"
+    ],
+    "correctOption": "themselves",
+    "explanationZh": "themselves 意为“他们自己”，可在“基础情态与代词”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-130-boss-1",
+    "unitId": "unit-130",
+    "targetWord": "farmland",
+    "meaningZh": "农田",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 动植物与田园",
+    "options": [
+      "farmland",
+      "grassland",
+      "farmer",
+      "farm"
+    ],
+    "correctOption": "farmland",
+    "explanationZh": "farmland 意为“农田”，可在“动植物与田园”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-130-boss-2",
+    "unitId": "unit-130",
+    "targetWord": "sheepdog",
+    "meaningZh": "牧羊狗",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 动植物与田园",
+    "options": [
+      "sheep",
+      "goat",
+      "sheepdog",
+      "lamb"
+    ],
+    "correctOption": "sheepdog",
+    "explanationZh": "sheepdog 意为“牧羊狗”，可在“动植物与田园”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-130-boss-3",
+    "unitId": "unit-130",
+    "targetWord": "grassland",
+    "meaningZh": "牧草地、草原",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 动植物与田园",
+    "options": [
+      "acre",
+      "grassland",
+      "harvest",
+      "milk"
+    ],
+    "correctOption": "grassland",
+    "explanationZh": "grassland 意为“牧草地”，可在“动植物与田园”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-131-boss-1",
+    "unitId": "unit-131",
+    "targetWord": "sunlight",
+    "meaningZh": "日光",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 色彩光影与材质",
+    "options": [
+      "sunlight",
+      "black",
+      "white",
+      "red"
+    ],
+    "correctOption": "sunlight",
+    "explanationZh": "sunlight 意为“日光”，可在“色彩光影与材质”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-131-boss-2",
+    "unitId": "unit-131",
+    "targetWord": "blackboard",
+    "meaningZh": "黑板",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 色彩光影与材质",
+    "options": [
+      "blackboard",
+      "grey",
+      "yellow",
+      "brown"
+    ],
+    "correctOption": "blackboard",
+    "explanationZh": "blackboard 意为“黑板”，可在“色彩光影与材质”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-131-boss-3",
+    "unitId": "unit-131",
+    "targetWord": "silverware",
+    "meaningZh": "银器",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 色彩光影与材质",
+    "options": [
+      "orange",
+      "pink",
+      "purple",
+      "silverware"
+    ],
+    "correctOption": "silverware",
+    "explanationZh": "silverware 意为“银器”，可在“色彩光影与材质”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-132-boss-1",
+    "unitId": "unit-132",
+    "targetWord": "unhappy",
+    "meaningZh": "不快乐的、不幸的、不适当的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 情绪与心境",
+    "options": [
+      "ashamed",
+      "shame",
+      "shy",
+      "unhappy"
+    ],
+    "correctOption": "unhappy",
+    "explanationZh": "unhappy 意为“不快乐的”，可在“情绪与心境”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-132-boss-2",
+    "unitId": "unit-132",
+    "targetWord": "hopeless",
+    "meaningZh": "无希望的、绝望的、不可救药的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 情绪与心境",
+    "options": [
+      "pride",
+      "proud",
+      "hopeless",
+      "ashamed"
+    ],
+    "correctOption": "hopeless",
+    "explanationZh": "hopeless 意为“无希望的”，可在“情绪与心境”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-132-boss-3",
+    "unitId": "unit-132",
+    "targetWord": "frighten",
+    "meaningZh": "使惊吓；惊恐",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 情绪与心境",
+    "options": [
+      "frighten",
+      "lonely",
+      "shy",
+      "loneliness"
+    ],
+    "correctOption": "frighten",
+    "explanationZh": "frighten 意为“惊吓”，可在“情绪与心境”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-133-boss-1",
+    "unitId": "unit-133",
+    "targetWord": "outgrow",
+    "meaningZh": "过大而不适于、长得比……高、成长得不再具有……",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 身体动作与移动",
+    "options": [
+      "knock",
+      "kick",
+      "hit",
+      "outgrow"
+    ],
+    "correctOption": "outgrow",
+    "explanationZh": "outgrow 意为“长得比高”，可在“身体动作与移动”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-133-boss-2",
+    "unitId": "unit-133",
+    "targetWord": "overthrow",
+    "meaningZh": "推翻、瓦解、倾覆；打倒、推翻、倾覆",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 身体动作与移动",
+    "options": [
+      "push",
+      "pull",
+      "overthrow",
+      "drag"
+    ],
+    "correctOption": "overthrow",
+    "explanationZh": "overthrow 意为“推翻”，可在“身体动作与移动”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-133-boss-3",
+    "unitId": "unit-133",
+    "targetWord": "overtake",
+    "meaningZh": "赶上、突然降临于、压倒、代替",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 身体动作与移动",
+    "options": [
+      "shot",
+      "overtake",
+      "outgrow",
+      "skip"
+    ],
+    "correctOption": "overtake",
+    "explanationZh": "overtake 意为“赶上”，可在“身体动作与移动”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-134-boss-1",
+    "unitId": "unit-134",
+    "targetWord": "seashore",
+    "meaningZh": "海岸、海滨",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 河湖海岸与水路",
+    "options": [
+      "flood",
+      "seashore",
+      "lake",
+      "pond"
+    ],
+    "correctOption": "seashore",
+    "explanationZh": "seashore 意为“海岸”，可在“河湖海岸与水路”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-134-boss-2",
+    "unitId": "unit-134",
+    "targetWord": "waterfall",
+    "meaningZh": "瀑布",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 河湖海岸与水路",
+    "options": [
+      "wave",
+      "sand",
+      "mud",
+      "waterfall"
+    ],
+    "correctOption": "waterfall",
+    "explanationZh": "waterfall 意为“瀑布”，可在“河湖海岸与水路”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-134-boss-3",
+    "unitId": "unit-134",
+    "targetWord": "seashell",
+    "meaningZh": "海贝壳",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 河湖海岸与水路",
+    "options": [
+      "wave",
+      "seashell",
+      "sand",
+      "mud"
+    ],
+    "correctOption": "seashell",
+    "explanationZh": "seashell 意为“海贝壳”，可在“河湖海岸与水路”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-135-boss-1",
+    "unitId": "unit-135",
+    "targetWord": "hillside",
+    "meaningZh": "山坡、山腹",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 地貌道路与野外",
+    "options": [
+      "path",
+      "hole",
+      "hillside",
+      "cave"
+    ],
+    "correctOption": "hillside",
+    "explanationZh": "hillside 意为“山坡”，可在“地貌道路与野外”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-135-boss-2",
+    "unitId": "unit-135",
+    "targetWord": "woodland",
+    "meaningZh": "林区、林地",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 地貌道路与野外",
+    "options": [
+      "dust",
+      "woodland",
+      "soil",
+      "dirt"
+    ],
+    "correctOption": "woodland",
+    "explanationZh": "woodland 意为“林区”，可在“地貌道路与野外”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-135-boss-3",
+    "unitId": "unit-135",
+    "targetWord": "roadside",
+    "meaningZh": "路旁、路边；路边的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 地貌道路与野外",
+    "options": [
+      "grassland",
+      "roadside",
+      "bush",
+      "tree"
+    ],
+    "correctOption": "roadside",
+    "explanationZh": "roadside 意为“路旁”，可在“地貌道路与野外”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-136-boss-1",
+    "unitId": "unit-136",
+    "targetWord": "hedgehog",
+    "meaningZh": "豪猪、刺猬、难交朋友的人、防卫森严的阵地",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 野生动物与虫鸟",
+    "options": [
+      "fly",
+      "butterfly",
+      "hedgehog",
+      "bee"
+    ],
+    "correctOption": "hedgehog",
+    "explanationZh": "hedgehog 意为“豪猪”，可在“野生动物与虫鸟”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-136-boss-2",
+    "unitId": "unit-136",
+    "targetWord": "dragonfly",
+    "meaningZh": "蜻蜓",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 野生动物与虫鸟",
+    "options": [
+      "frog",
+      "dragonfly",
+      "tortoise",
+      "worm"
+    ],
+    "correctOption": "dragonfly",
+    "explanationZh": "dragonfly 意为“蜻蜓”，可在“野生动物与虫鸟”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-136-boss-3",
+    "unitId": "unit-136",
+    "targetWord": "reindeer",
+    "meaningZh": "驯鹿",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 野生动物与虫鸟",
+    "options": [
+      "lion",
+      "tiger",
+      "reindeer",
+      "fox"
+    ],
+    "correctOption": "reindeer",
+    "explanationZh": "reindeer 意为“驯鹿”，可在“野生动物与虫鸟”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-137-boss-1",
+    "unitId": "unit-137",
+    "targetWord": "evergreen",
+    "meaningZh": "常绿树、常绿植物；常绿的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 植物树木与园艺",
+    "options": [
+      "seed",
+      "stem",
+      "evergreen",
+      "flower"
+    ],
+    "correctOption": "evergreen",
+    "explanationZh": "evergreen 意为“常绿树”，可在“植物树木与园艺”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-137-boss-2",
+    "unitId": "unit-137",
+    "targetWord": "sunflower",
+    "meaningZh": "向日葵",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 植物树木与园艺",
+    "options": [
+      "root",
+      "trunk",
+      "sunflower",
+      "tree"
+    ],
+    "correctOption": "sunflower",
+    "explanationZh": "sunflower 意为“向日葵”，可在“植物树木与园艺”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-137-boss-3",
+    "unitId": "unit-137",
+    "targetWord": "seedling",
+    "meaningZh": "秧苗、树苗",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 植物树木与园艺",
+    "options": [
+      "fruit",
+      "bamboo",
+      "seedling",
+      "mushroom"
+    ],
+    "correctOption": "seedling",
+    "explanationZh": "seedling 意为“秧苗”，可在“植物树木与园艺”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-138-boss-1",
+    "unitId": "unit-138",
+    "targetWord": "raincoat",
+    "meaningZh": "雨衣",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 衣着纺织与配饰",
+    "options": [
+      "clothing",
+      "clothes",
+      "raincoat",
+      "shirt"
+    ],
+    "correctOption": "raincoat",
+    "explanationZh": "raincoat 意为“雨衣”，可在“衣着纺织与配饰”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-138-boss-2",
+    "unitId": "unit-138",
+    "targetWord": "sweatshirt",
+    "meaningZh": "园领长袖运动衫",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 衣着纺织与配饰",
+    "options": [
+      "sweatshirt",
+      "woollen",
+      "wear",
+      "handkerchief"
+    ],
+    "correctOption": "sweatshirt",
+    "explanationZh": "sweatshirt 意为“园领长袖运”，可在“衣着纺织与配饰”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-138-boss-3",
+    "unitId": "unit-138",
+    "targetWord": "shoelace",
+    "meaningZh": "鞋带",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 衣着纺织与配饰",
+    "options": [
+      "suit",
+      "blouse",
+      "tie",
+      "shoelace"
+    ],
+    "correctOption": "shoelace",
+    "explanationZh": "shoelace 意为“鞋带”，可在“衣着纺织与配饰”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-139-boss-1",
+    "unitId": "unit-139",
+    "targetWord": "cookbook",
+    "meaningZh": "食谱",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 炊事备餐和餐桌",
+    "options": [
+      "feast",
+      "feed",
+      "cookbook",
+      "hungry"
+    ],
+    "correctOption": "cookbook",
+    "explanationZh": "cookbook 意为“食谱”，可在“炊事备餐和餐桌”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-139-boss-2",
+    "unitId": "unit-139",
+    "targetWord": "teaspoon",
+    "meaningZh": "茶匙",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 炊事备餐和餐桌",
+    "options": [
+      "pour",
+      "teaspoon",
+      "spoonful",
+      "serve"
+    ],
+    "correctOption": "teaspoon",
+    "explanationZh": "teaspoon 意为“茶匙”，可在“炊事备餐和餐桌”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-139-boss-3",
+    "unitId": "unit-139",
+    "targetWord": "tablespoon",
+    "meaningZh": "大汤匙",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 炊事备餐和餐桌",
+    "options": [
+      "tablespoon",
+      "spoonful",
+      "meal",
+      "serve"
+    ],
+    "correctOption": "tablespoon",
+    "explanationZh": "tablespoon 意为“大汤匙”，可在“炊事备餐和餐桌”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-140-boss-1",
+    "unitId": "unit-140",
+    "targetWord": "homework",
+    "meaningZh": "家庭作业、家里做的工作",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 学校学习与书写",
+    "options": [
+      "homework",
+      "spelling",
+      "grade",
+      "spell"
+    ],
+    "correctOption": "homework",
+    "explanationZh": "homework 意为“家庭作业”，可在“学校学习与书写”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-140-boss-2",
+    "unitId": "unit-140",
+    "targetWord": "notebook",
+    "meaningZh": "笔记本、手册、期票簿",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 学校学习与书写",
+    "options": [
+      "school",
+      "teacher",
+      "notebook",
+      "teaching"
+    ],
+    "correctOption": "notebook",
+    "explanationZh": "notebook 意为“笔记本”，可在“学校学习与书写”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-140-boss-3",
+    "unitId": "unit-140",
+    "targetWord": "classroom",
+    "meaningZh": "教室",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 学校学习与书写",
+    "options": [
+      "schoolmate",
+      "classroom",
+      "pupil",
+      "classmate"
+    ],
+    "correctOption": "classroom",
+    "explanationZh": "classroom 意为“教室”，可在“学校学习与书写”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-141-boss-1",
+    "unitId": "unit-141",
+    "targetWord": "outspoken",
+    "meaningZh": "直言无讳的、坦率的、坦白无隐的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 说话听觉与口耳相传",
+    "options": [
+      "yell",
+      "whistle",
+      "outspoken",
+      "whisper"
+    ],
+    "correctOption": "outspoken",
+    "explanationZh": "outspoken 意为“直言无讳的”，可在“说话听觉与口耳相传”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-141-boss-2",
+    "unitId": "unit-141",
+    "targetWord": "storytelling",
+    "meaningZh": "说故事、说谎话",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 说话听觉与口耳相传",
+    "options": [
+      "speaker",
+      "spoken",
+      "speech",
+      "storytelling"
+    ],
+    "correctOption": "storytelling",
+    "explanationZh": "storytelling 意为“说故事”，可在“说话听觉与口耳相传”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-141-boss-3",
+    "unitId": "unit-141",
+    "targetWord": "listener",
+    "meaningZh": "收听者、听众",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 说话听觉与口耳相传",
+    "options": [
+      "yell",
+      "listener",
+      "whistle",
+      "whisper"
+    ],
+    "correctOption": "listener",
+    "explanationZh": "listener 意为“收听者”，可在“说话听觉与口耳相传”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-142-boss-1",
+    "unitId": "unit-142",
+    "targetWord": "workshop",
+    "meaningZh": "工场、车间、研讨会",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 劳动工具与手工",
+    "options": [
+      "hammer",
+      "trade",
+      "job",
+      "workshop"
+    ],
+    "correctOption": "workshop",
+    "explanationZh": "workshop 意为“工场”，可在“劳动工具与手工”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-142-boss-2",
+    "unitId": "unit-142",
+    "targetWord": "screwdriver",
+    "meaningZh": "螺丝起子",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 劳动工具与手工",
+    "options": [
+      "screwdriver",
+      "blacksmith",
+      "hook",
+      "workshop"
+    ],
+    "correctOption": "screwdriver",
+    "explanationZh": "screwdriver 意为“螺丝起子”，可在“劳动工具与手工”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-142-boss-3",
+    "unitId": "unit-142",
+    "targetWord": "blacksmith",
+    "meaningZh": "铁匠",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 劳动工具与手工",
+    "options": [
+      "ladder",
+      "vice",
+      "blacksmith",
+      "rope"
+    ],
+    "correctOption": "blacksmith",
+    "explanationZh": "blacksmith 意为“铁匠”，可在“劳动工具与手工”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-143-boss-1",
+    "unitId": "unit-143",
+    "targetWord": "subway",
+    "meaningZh": "地铁、地道；乘地铁",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 出行交通和行李",
+    "options": [
+      "truck",
+      "lorry",
+      "bus",
+      "subway"
+    ],
+    "correctOption": "subway",
+    "explanationZh": "subway 意为“地铁”，可在“出行交通和行李”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-143-boss-2",
+    "unitId": "unit-143",
+    "targetWord": "railway",
+    "meaningZh": "铁路、轨道",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 出行交通和行李",
+    "options": [
+      "fly",
+      "railway",
+      "land",
+      "carriage"
+    ],
+    "correctOption": "railway",
+    "explanationZh": "railway 意为“铁路”，可在“出行交通和行李”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-143-boss-3",
+    "unitId": "unit-143",
+    "targetWord": "backpack",
+    "meaningZh": "远足用的背包；双肩背包、背包",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 出行交通和行李",
+    "options": [
+      "drive",
+      "backpack",
+      "driver",
+      "ride"
+    ],
+    "correctOption": "backpack",
+    "explanationZh": "backpack 意为“双肩背包”，可在“出行交通和行李”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-144-boss-1",
+    "unitId": "unit-144",
+    "targetWord": "misunderstand",
+    "meaningZh": "误解、误会",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 思考知识与查问",
+    "options": [
+      "knowledge",
+      "misunderstand",
+      "know",
+      "guess"
+    ],
+    "correctOption": "misunderstand",
+    "explanationZh": "misunderstand 意为“误解”，可在“思考知识与查问”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-144-boss-2",
+    "unitId": "unit-144",
+    "targetWord": "outthink",
+    "meaningZh": "思考得比……来得深入、迅速或老练",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 思考知识与查问",
+    "options": [
+      "misunderstand",
+      "think",
+      "forethought",
+      "outthink"
+    ],
+    "correctOption": "outthink",
+    "explanationZh": "outthink 意为“迅速或老练”，可在“思考知识与查问”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-144-boss-3",
+    "unitId": "unit-144",
+    "targetWord": "forethought",
+    "meaningZh": "事先的考虑、事先的筹划、深虑、先见",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 思考知识与查问",
+    "options": [
+      "forethought",
+      "learn",
+      "smart",
+      "find"
+    ],
+    "correctOption": "forethought",
+    "explanationZh": "forethought 意为“事先的考虑”，可在“思考知识与查问”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-145-boss-1",
+    "unitId": "unit-145",
+    "targetWord": "headache",
+    "meaningZh": "头痛、令人头痛之事",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 伤病护理与休息",
+    "options": [
+      "headache",
+      "toothache",
+      "cure",
+      "breathless"
+    ],
+    "correctOption": "headache",
+    "explanationZh": "headache 意为“头痛”，可在“伤病护理与休息”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-145-boss-2",
+    "unitId": "unit-145",
+    "targetWord": "toothache",
+    "meaningZh": "牙痛",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 伤病护理与休息",
+    "options": [
+      "toothache",
+      "stomachache",
+      "well",
+      "ache"
+    ],
+    "correctOption": "toothache",
+    "explanationZh": "toothache 意为“牙痛”，可在“伤病护理与休息”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-145-boss-3",
+    "unitId": "unit-145",
+    "targetWord": "breathless",
+    "meaningZh": "喘不过气来的、屏气的、气喘吁吁的、无风的、死的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 伤病护理与休息",
+    "options": [
+      "sick",
+      "healthy",
+      "breathless",
+      "heal"
+    ],
+    "correctOption": "breathless",
+    "explanationZh": "breathless 意为“屏气的”，可在“伤病护理与休息”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-146-boss-1",
+    "unitId": "unit-146",
+    "targetWord": "shopkeeper",
+    "meaningZh": "零售商、店主、老板",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 集市买卖与数量",
+    "options": [
+      "coin",
+      "shopkeeper",
+      "cash",
+      "bill"
+    ],
+    "correctOption": "shopkeeper",
+    "explanationZh": "shopkeeper 意为“零售商”，可在“集市买卖与数量”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-146-boss-2",
+    "unitId": "unit-146",
+    "targetWord": "wholesale",
+    "meaningZh": "批发；批发的、大规模的；大规模、照批发方式；经营批发业、批发；批发",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 集市买卖与数量",
+    "options": [
+      "money",
+      "cash",
+      "pound",
+      "wholesale"
+    ],
+    "correctOption": "wholesale",
+    "explanationZh": "wholesale 意为“批发”，可在“集市买卖与数量”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-146-boss-3",
+    "unitId": "unit-146",
+    "targetWord": "worthwhile",
+    "meaningZh": "值得花时间的、值得做的、有真实价值的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 集市买卖与数量",
+    "options": [
+      "weight",
+      "worthwhile",
+      "worthless",
+      "surplus"
+    ],
+    "correctOption": "worthwhile",
+    "explanationZh": "worthwhile 意为“值得做的”，可在“集市买卖与数量”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-147-boss-1",
+    "unitId": "unit-147",
+    "targetWord": "goalkeeper",
+    "meaningZh": "守门员",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 运动竞技与游戏",
+    "options": [
+      "goalkeeper",
+      "ball",
+      "throw",
+      "pass"
+    ],
+    "correctOption": "goalkeeper",
+    "explanationZh": "goalkeeper 意为“守门员”，可在“运动竞技与游戏”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-147-boss-2",
+    "unitId": "unit-147",
+    "targetWord": "baseball",
+    "meaningZh": "棒球",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 运动竞技与游戏",
+    "options": [
+      "draw",
+      "baseball",
+      "winner",
+      "beat"
+    ],
+    "correctOption": "baseball",
+    "explanationZh": "baseball 意为“棒球”，可在“运动竞技与游戏”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-147-boss-3",
+    "unitId": "unit-147",
+    "targetWord": "teammate",
+    "meaningZh": "队友",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 运动竞技与游戏",
+    "options": [
+      "tennis",
+      "teammate",
+      "badminton",
+      "softball"
+    ],
+    "correctOption": "teammate",
+    "explanationZh": "teammate 意为“队友”，可在“运动竞技与游戏”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-148-boss-1",
+    "unitId": "unit-148",
+    "targetWord": "birthday",
+    "meaningZh": "生日",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 节日聚会和交往",
+    "options": [
+      "holiday",
+      "custom",
+      "welcome",
+      "birthday"
+    ],
+    "correctOption": "birthday",
+    "explanationZh": "birthday 意为“生日”，可在“节日聚会和交往”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-148-boss-2",
+    "unitId": "unit-148",
+    "targetWord": "welcome",
+    "meaningZh": "欢迎、欢迎词；受欢迎的、可随意的、可喜的；欢迎、接待；欢迎",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 节日聚会和交往",
+    "options": [
+      "friend",
+      "cheer",
+      "welcome",
+      "greet"
+    ],
+    "correctOption": "welcome",
+    "explanationZh": "welcome 意为“欢迎”，可在“节日聚会和交往”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-148-boss-3",
+    "unitId": "unit-148",
+    "targetWord": "holiday",
+    "meaningZh": "假日、假期、节日；度假",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 节日聚会和交往",
+    "options": [
+      "holiday",
+      "guest",
+      "feast",
+      "hostess"
+    ],
+    "correctOption": "holiday",
+    "explanationZh": "holiday 意为“假日”，可在“节日聚会和交往”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-149-boss-1",
+    "unitId": "unit-149",
+    "targetWord": "lengthen",
+    "meaningZh": "加长、使延长；变长",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 大小形状与度量",
+    "options": [
+      "low",
+      "lengthen",
+      "high",
+      "long"
+    ],
+    "correctOption": "lengthen",
+    "explanationZh": "lengthen 意为“加长”，可在“大小形状与度量”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-149-boss-2",
+    "unitId": "unit-149",
+    "targetWord": "broaden",
+    "meaningZh": "变宽、扩大；放宽、使扩大",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 大小形状与度量",
+    "options": [
+      "broaden",
+      "point",
+      "bend",
+      "angle"
+    ],
+    "correctOption": "broaden",
+    "explanationZh": "broaden 意为“变宽”，可在“大小形状与度量”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-149-boss-3",
+    "unitId": "unit-149",
+    "targetWord": "deepen",
+    "meaningZh": "深化；使加深、使强烈",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 大小形状与度量",
+    "options": [
+      "flat",
+      "straight",
+      "deepen",
+      "square"
+    ],
+    "correctOption": "deepen",
+    "explanationZh": "deepen 意为“深化”，可在“大小形状与度量”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-150-boss-1",
+    "unitId": "unit-150",
+    "targetWord": "unfold",
+    "meaningZh": "展开、打开、披露、开展、挑明；伸展、开花、呈现",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 手上动作与取放",
+    "options": [
+      "unfold",
+      "twist",
+      "turn",
+      "hang"
+    ],
+    "correctOption": "unfold",
+    "explanationZh": "unfold 意为“展开”，可在“手上动作与取放”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-150-boss-2",
+    "unitId": "unit-150",
+    "targetWord": "untie",
+    "meaningZh": "解开；松开",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 手上动作与取放",
+    "options": [
+      "open",
+      "press",
+      "pick",
+      "untie"
+    ],
+    "correctOption": "untie",
+    "explanationZh": "untie 意为“解开”，可在“手上动作与取放”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-150-boss-3",
+    "unitId": "unit-150",
+    "targetWord": "unwrap",
+    "meaningZh": "打开",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 手上动作与取放",
+    "options": [
+      "unwrap",
+      "pick",
+      "grasp",
+      "catch"
+    ],
+    "correctOption": "unwrap",
+    "explanationZh": "unwrap 意为“打开”，可在“手上动作与取放”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-151-boss-1",
+    "unitId": "unit-151",
+    "targetWord": "bedtime",
+    "meaningZh": "就寝时间",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 起居习惯与家务",
+    "options": [
+      "bedtime",
+      "notebook",
+      "envelope",
+      "stamp"
+    ],
+    "correctOption": "bedtime",
+    "explanationZh": "bedtime 意为“就寝时间”，可在“起居习惯与家务”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-151-boss-2",
+    "unitId": "unit-151",
+    "targetWord": "housework",
+    "meaningZh": "家事、家务",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 起居习惯与家务",
+    "options": [
+      "housework",
+      "handout",
+      "stamp",
+      "hand"
+    ],
+    "correctOption": "housework",
+    "explanationZh": "housework 意为“家事”，可在“起居习惯与家务”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-151-boss-3",
+    "unitId": "unit-151",
+    "targetWord": "oversleep",
+    "meaningZh": "睡过头",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 起居习惯与家务",
+    "options": [
+      "fold",
+      "dust",
+      "tidy",
+      "oversleep"
+    ],
+    "correctOption": "oversleep",
+    "explanationZh": "oversleep 意为“睡过头”，可在“起居习惯与家务”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-152-boss-1",
+    "unitId": "unit-152",
+    "targetWord": "unfriendly",
+    "meaningZh": "不友善地",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 关系礼貌与群体",
+    "options": [
+      "thankful",
+      "people",
+      "unfriendly",
+      "helpful"
+    ],
+    "correctOption": "unfriendly",
+    "explanationZh": "unfriendly 意为“不友善地”，可在“关系礼貌与群体”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-152-boss-2",
+    "unitId": "unit-152",
+    "targetWord": "helpful",
+    "meaningZh": "有帮助的、有益的、有用的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 关系礼貌与群体",
+    "options": [
+      "fellow",
+      "kind",
+      "kindness",
+      "helpful"
+    ],
+    "correctOption": "helpful",
+    "explanationZh": "helpful 意为“有帮助的”，可在“关系礼貌与群体”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-152-boss-3",
+    "unitId": "unit-152",
+    "targetWord": "thankful",
+    "meaningZh": "感谢的、感激的、欣慰的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 关系礼貌与群体",
+    "options": [
+      "thankful",
+      "fellow",
+      "team",
+      "kind"
+    ],
+    "correctOption": "thankful",
+    "explanationZh": "thankful 意为“感谢的”，可在“关系礼貌与群体”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-153-boss-1",
+    "unitId": "unit-153",
+    "targetWord": "renew",
+    "meaningZh": "使更新、使恢复、复兴、修补、补充、继续、重订、重申、续借；更新、重新开始",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 变化开始与结束",
+    "options": [
+      "quick",
+      "renew",
+      "broken",
+      "slow"
+    ],
+    "correctOption": "renew",
+    "explanationZh": "renew 意为“更新”，可在“变化开始与结束”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-153-boss-2",
+    "unitId": "unit-153",
+    "targetWord": "overgrow",
+    "meaningZh": "在……上长满、长得太大使……不适用；长满、长得过大",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 变化开始与结束",
+    "options": [
+      "quick",
+      "overgrow",
+      "broken",
+      "slow"
+    ],
+    "correctOption": "overgrow",
+    "explanationZh": "overgrow 意为“在上长满”，可在“变化开始与结束”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-153-boss-3",
+    "unitId": "unit-153",
+    "targetWord": "breakdown",
+    "meaningZh": "崩溃、故障",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 变化开始与结束",
+    "options": [
+      "start",
+      "beginning",
+      "stop",
+      "breakdown"
+    ],
+    "correctOption": "breakdown",
+    "explanationZh": "breakdown 意为“崩溃”，可在“变化开始与结束”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-154-boss-1",
+    "unitId": "unit-154",
+    "targetWord": "unfair",
+    "meaningZh": "不公平的、不正直的、不正当的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 好坏是非与程度",
+    "options": [
+      "truly",
+      "unfair",
+      "truth",
+      "true"
+    ],
+    "correctOption": "unfair",
+    "explanationZh": "unfair 意为“不公平的”，可在“好坏是非与程度”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-154-boss-2",
+    "unitId": "unit-154",
+    "targetWord": "truthful",
+    "meaningZh": "说真话的、诚实的、真实的、如实的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 好坏是非与程度",
+    "options": [
+      "worsened",
+      "good",
+      "truthful",
+      "better"
+    ],
+    "correctOption": "truthful",
+    "explanationZh": "truthful 意为“说真话的”，可在“好坏是非与程度”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-154-boss-3",
+    "unitId": "unit-154",
+    "targetWord": "worsened",
+    "meaningZh": "变得更坏、恶化",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 好坏是非与程度",
+    "options": [
+      "worsened",
+      "far",
+      "little",
+      "further"
+    ],
+    "correctOption": "worsened",
+    "explanationZh": "worsened 意为“变得更坏”，可在“好坏是非与程度”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-155-boss-1",
+    "unitId": "unit-155",
+    "targetWord": "northwest",
+    "meaningZh": "西北、西北方；西北的、在西北的、来自西北的；向西北",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 行走路线与导航",
+    "options": [
+      "west",
+      "left",
+      "northwest",
+      "western"
+    ],
+    "correctOption": "northwest",
+    "explanationZh": "northwest 意为“西北”，可在“行走路线与导航”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-155-boss-2",
+    "unitId": "unit-155",
+    "targetWord": "uphill",
+    "meaningZh": "上坡的、向上的；往上坡、向上地",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 行走路线与导航",
+    "options": [
+      "uphill",
+      "backward",
+      "somewhere",
+      "forward"
+    ],
+    "correctOption": "uphill",
+    "explanationZh": "uphill 意为“上坡的”，可在“行走路线与导航”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-155-boss-3",
+    "unitId": "unit-155",
+    "targetWord": "footpath",
+    "meaningZh": "步道、人行道、小路",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 行走路线与导航",
+    "options": [
+      "southeast",
+      "footpath",
+      "northeast",
+      "south"
+    ],
+    "correctOption": "footpath",
+    "explanationZh": "footpath 意为“步道”，可在“行走路线与导航”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-156-boss-1",
+    "unitId": "unit-156",
+    "targetWord": "undo",
+    "meaningZh": "解开、取消、破坏、毁灭、扰乱；松开",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 做成拆开与连接",
+    "options": [
+      "cut",
+      "carve",
+      "undo",
+      "carving"
+    ],
+    "correctOption": "undo",
+    "explanationZh": "undo 意为“解开”，可在“做成拆开与连接”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-156-boss-2",
+    "unitId": "unit-156",
+    "targetWord": "woodwork",
+    "meaningZh": "木制品、木制家具、木工手艺、木工活、房屋内的木建部分",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 做成拆开与连接",
+    "options": [
+      "untie",
+      "spin",
+      "thread",
+      "woodwork"
+    ],
+    "correctOption": "woodwork",
+    "explanationZh": "woodwork 意为“木制品”，可在“做成拆开与连接”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-156-boss-3",
+    "unitId": "unit-156",
+    "targetWord": "sawdust",
+    "meaningZh": "锯屑",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 做成拆开与连接",
+    "options": [
+      "spin",
+      "sawdust",
+      "thread",
+      "sew"
+    ],
+    "correctOption": "sawdust",
+    "explanationZh": "sawdust 意为“锯屑”，可在“做成拆开与连接”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-157-boss-1",
+    "unitId": "unit-157",
+    "targetWord": "sandstone",
+    "meaningZh": "沙岩",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 金石泥木与加工",
+    "options": [
+      "tough",
+      "sandstone",
+      "tight",
+      "thick"
+    ],
+    "correctOption": "sandstone",
+    "explanationZh": "sandstone 意为“沙岩”，可在“金石泥木与加工”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-157-boss-2",
+    "unitId": "unit-157",
+    "targetWord": "firewood",
+    "meaningZh": "木柴",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 金石泥木与加工",
+    "options": [
+      "firewood",
+      "soft",
+      "loose",
+      "tight"
+    ],
+    "correctOption": "firewood",
+    "explanationZh": "firewood 意为“木柴”，可在“金石泥木与加工”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-157-boss-3",
+    "unitId": "unit-157",
+    "targetWord": "charcoal",
+    "meaningZh": "木炭",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 金石泥木与加工",
+    "options": [
+      "charcoal",
+      "clean",
+      "muddy",
+      "dirty"
+    ],
+    "correctOption": "charcoal",
+    "explanationZh": "charcoal 意为“木炭”，可在“金石泥木与加工”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-158-boss-1",
+    "unitId": "unit-158",
+    "targetWord": "daylight",
+    "meaningZh": "白昼、日光；使沐浴于日光；享有日光",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 光线声响与变化",
+    "options": [
+      "twilight",
+      "daylight",
+      "still",
+      "silence"
+    ],
+    "correctOption": "daylight",
+    "explanationZh": "daylight 意为“白昼”，可在“光线声响与变化”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-158-boss-2",
+    "unitId": "unit-158",
+    "targetWord": "twilight",
+    "meaningZh": "暮光、曙光、黎明、黄昏、微光、朦胧状态；微明的",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 光线声响与变化",
+    "options": [
+      "shadow",
+      "twilight",
+      "shade",
+      "shine"
+    ],
+    "correctOption": "twilight",
+    "explanationZh": "twilight 意为“暮光”，可在“光线声响与变化”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-158-boss-3",
+    "unitId": "unit-158",
+    "targetWord": "sunbeam",
+    "meaningZh": "阳光",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 光线声响与变化",
+    "options": [
+      "sunbeam",
+      "darkness",
+      "dark",
+      "dawn"
+    ],
+    "correctOption": "sunbeam",
+    "explanationZh": "sunbeam 意为“阳光”，可在“光线声响与变化”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-159-boss-1",
+    "unitId": "unit-159",
+    "targetWord": "teacup",
+    "meaningZh": "茶杯、满茶杯",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 日常借词与原样记忆",
+    "options": [
+      "cocoa",
+      "tea",
+      "coffee",
+      "teacup"
+    ],
+    "correctOption": "teacup",
+    "explanationZh": "teacup 意为“茶杯”，可在“日常借词与原样记忆”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-159-boss-2",
+    "unitId": "unit-159",
+    "targetWord": "coffeehouse",
+    "meaningZh": "咖啡馆",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 日常借词与原样记忆",
+    "options": [
+      "cocoa",
+      "tea",
+      "coffeehouse",
+      "coffee"
+    ],
+    "correctOption": "coffeehouse",
+    "explanationZh": "coffeehouse 意为“咖啡馆”，可在“日常借词与原样记忆”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-159-boss-3",
+    "unitId": "unit-159",
+    "targetWord": "teatime",
+    "meaningZh": "下午茶时间",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 日常借词与原样记忆",
+    "options": [
+      "teatime",
+      "potato",
+      "tomato",
+      "banana"
+    ],
+    "correctOption": "teatime",
+    "explanationZh": "teatime 意为“下午茶时间”，可在“日常借词与原样记忆”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-160-boss-1",
+    "unitId": "unit-160",
+    "targetWord": "doorbell",
+    "meaningZh": "门铃",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 基础合成词与日常场景",
+    "options": [
+      "eyesight",
+      "doorbell",
+      "eyewitness",
+      "football"
+    ],
+    "correctOption": "doorbell",
+    "explanationZh": "doorbell 意为“门铃”，可在“基础合成词与日常场景”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-160-boss-2",
+    "unitId": "unit-160",
+    "targetWord": "footprint",
+    "meaningZh": "足迹",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 基础合成词与日常场景",
+    "options": [
+      "footprint",
+      "hometown",
+      "homeland",
+      "housewife"
+    ],
+    "correctOption": "footprint",
+    "explanationZh": "footprint 意为“足迹”，可在“基础合成词与日常场景”主题中结合场景记忆。"
+  },
+  {
+    "id": "unit-160-boss-3",
+    "unitId": "unit-160",
+    "targetWord": "toothbrush",
+    "meaningZh": "牙刷",
+    "coreRoot": "古英语基础词",
+    "rootMeaning": "基础词 · 基础合成词与日常场景",
+    "options": [
+      "toothbrush",
+      "good-bye",
+      "eyewitness",
+      "football"
+    ],
+    "correctOption": "toothbrush",
+    "explanationZh": "toothbrush 意为“牙刷”，可在“基础合成词与日常场景”主题中结合场景记忆。"
+  }
+]

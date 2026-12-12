@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+mobile/node_modules/
+
+# Build & Runtime outputs
+backend/dist/
+backend/runtime/
+mobile/dist/
+mobile/.expo/
+mobile/ios/
+mobile/android/
+mobile/src/data/bundle/
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+*.log
+*.ipa
+.env
+.env.*

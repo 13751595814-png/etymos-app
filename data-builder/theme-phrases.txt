@@ -1,0 +1,21 @@
+# unit|pattern|meaning|tip|example with cloze|translation
+food|for breakfast|作早餐|说早餐吃什么，用 have ... for breakfast。|I had eggs {for breakfast}.|我早餐吃了鸡蛋。
+family|on one's mother's side|在母亲那一边的家族里|说父系亲属时，将 mother's 换为 father's。|I have three cousins {on my mother's side}.|我母亲那边有三个表亲。
+home|under one roof|住在同一屋檐下|常与 live 搭配，指住在同一个住所里。|Three generations live {under one roof}.|三代人住在同一个屋檐下。
+farm|on a farm|在农场|表示在农场生活或工作时，通常用 on。|My grandparents live {on a farm}.|我的祖父母住在农场里。
+colors|in black and white|以黑白呈现|形容照片或影片为黑白时，用 in。|The old photo is {in black and white}.|那张老照片是黑白的。
+land|at the foot of|在……脚下|可接 hill 或 mountain，表示靠近山脚。|The village lies {at the foot of} a hill.|村庄坐落在一座小山脚下。
+animals|in the wild|在野外|the wild 指自然环境，wild 在这里作名词。|These birds live {in the wild}.|这些鸟生活在野外。
+plants|in bloom|盛开着|用于花朵或开花植物，bloom 前不加冠词。|The roses are {in bloom} now.|玫瑰现在正盛开。
+clothes|dressed in|穿着……|in 后接衣服或颜色。|She was {dressed in} a blue raincoat.|她穿着一件蓝色雨衣。
+kitchen|a teaspoon of|一茶匙……|teaspoon 常用于食谱，容量小于 tablespoon。|Add {a teaspoon of} salt to the soup.|在汤里加一茶匙盐。
+health|out of breath|上气不接下气|指呼吸急促，常用于跑步或爬楼后。|I was {out of breath} after climbing the stairs.|爬完楼梯后，我上气不接下气。
+sports|on the team|是队里的成员|美式英语常用 on the team 表示在队中。|He is the youngest player {on the team}.|他是队里最年轻的球员。
+gathering|on holiday|在度假|英式英语用 on holiday，美式英语常用 on vacation。|My cousins are {on holiday} this week.|我的表亲这周在度假。
+measurement|in length|在长度上|常接在数量和单位之后，说明测量的是长度。|The pool is twenty meters {in length}.|这个游泳池长二十米。
+workday|at bedtime|在睡觉的时候|指平常上床睡觉的时间，bedtime 前不用冠词。|Dad reads to us {at bedtime}.|睡觉前，爸爸读书给我们听。
+judgment|in the wrong|有过错|用于判断谁应为某件事负责，保留定冠词 the。|I was {in the wrong} for blaming her.|我不该责怪她，是我的错。
+directions|on your left|在你左边|指路时常用 on，左右以听者面对的方向为准。|You will see the bank {on your left}.|你会看到银行在你的左边。
+sounds|in broad daylight|在大白天|强调光线充足、看得清楚，daylight 前不用冠词。|We spotted an owl {in broad daylight}.|我们在大白天看到了一只猫头鹰。
+loanwords|by taxi|乘出租车|用 by 表示交通方式时，taxi 前不加冠词。|We went to the museum {by taxi}.|我们坐出租车去了博物馆。
+compounds|on the doorstep|在门阶上|doorstep 指门外的台阶，也可指紧邻门口的地方。|A small parcel was {on the doorstep}.|门阶上有个小包裹。

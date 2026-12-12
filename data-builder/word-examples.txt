@@ -1,0 +1,264 @@
+# Original headword examples. Optional last two columns supply a longer reading sentence.
+congress|Congress voted on the education bill.|国会对教育法案进行了表决。
+institution|The museum is a public institution.|这家博物馆是公共机构。
+consumer|Each consumer can choose a different plan.|每位消费者都可以选择不同的方案。
+tension|The silence added to the tension.|沉默加剧了紧张气氛。|Although there was tension between the teams before the match, the players shook hands as soon as the final whistle blew.|尽管两队赛前关系紧张，终场哨声一响，队员们还是握了手。
+evaluate|Students will evaluate each proposal on Friday.|学生们将在星期五评估每项提案。
+folk|This village has a long tradition of folk music.|这个村庄有悠久的民间音乐传统。
+dismiss|Do not dismiss her concerns too quickly.|不要匆忙忽视她的担忧。|Instead of dismissing the complaints as a temporary problem, the school asked its students to identify the points at which the new system broke down.|学校没有简单地把这些投诉视为暂时的问题，而是请学生找出新系统到底在哪些环节出了故障。
+chain|A thick chain held the gate shut.|一条粗链子把大门锁住了。
+commitment|This project requires a serious time commitment.|这个项目需要投入大量时间。|Her commitment to helping new students grew stronger after she saw how much a single friendly conversation could change someone's first week.|看到一次友好的交谈能怎样改变新生的第一周后，她更坚定了帮助新生的决心。
+conservation|The park runs a wildlife conservation program.|公园有一项野生动物保护计划。
+contribution|The judges recognized her contribution to the project.|评委肯定了她对项目的贡献。
+motivation|Working with friends gave me extra motivation.|和朋友一起做事让我更有动力。
+drag|Do not drag the chair across the floor.|别拖着椅子划过地板。
+slide|The box may slide off the shelf.|箱子可能会从架子上滑下来。
+curriculum|The curriculum includes practical science lessons.|课程设置包括科学实践课。
+boot|A stone got inside my boot.|一颗石子钻进了我的靴子。
+bean|We planted a bean beside the window.|我们在窗边种了一颗豆子。
+visual|The poster provides a visual guide to recycling.|这张海报用图示讲解回收利用。|Because some visitors struggled to follow the written directions, the museum created a visual guide that used simple symbols at every junction.|由于有些访客看不懂文字指引，博物馆制作了图示导览，在各路口用简单符号指路。
+anniversary|They planted a tree for their wedding anniversary.|他们为结婚纪念日种了一棵树。
+swing|Please close the gate before it starts to swing.|请先关好门，免得它来回摆动。
+restrict|The fence will restrict access to the pond.|围栏会限制人们进入池塘区域。
+onion|Please chop an onion for the soup.|请切一颗洋葱放进汤里。
+automatic|The store has an automatic door.|这家商店有一道自动门。
+heel|My heel hurts when I run.|我一跑步脚后跟就疼。
+distribute|Please distribute the worksheets before class.|请在上课前分发练习单。
+sex|The survey did not record each participant's sex.|这项调查没有记录参与者的性别。
+preference|Tell us your preference for the meeting time.|请告诉我们你偏好的开会时间。
+educate|The exhibit will educate visitors about local wildlife.|展览将帮助访客了解当地野生动物。
+restriction|The notice explained the new parking restriction.|告示解释了新的停车限制。
+fold|Can you fold the paper into a square?|你能把纸折成正方形吗？
+aggression|The coach will not tolerate aggression on the field.|教练不会容忍球场上的攻击行为。
+container|Keep the rice in a sealed container.|把米放在密封容器里。
+memorial|We left flowers at the war memorial.|我们在战争纪念碑前献上了花。
+southeast|The storm moved southeast during the night.|暴风雨夜间向东南移动。
+traveler|A traveler asked me for directions.|一名旅客向我问路。
+carve|We can carve a small bowl from this wood.|我们可以用这块木头刻一个小碗。
+wildlife|The new path keeps hikers away from sensitive wildlife.|新小路让徒步者远离容易受惊扰的野生动物。
+format|Please save the file in the correct format.|请以正确的格式保存文件。
+stair|There is a loose stair near the top.|顶端附近有一级台阶松了。
+excite|The new exhibit will excite young visitors.|新展览会让小参观者感到兴奋。
+flexible|We need a flexible schedule during the trip.|旅行期间我们需要可以灵活调整的日程。
+shark|The divers saw a shark beyond the reef.|潜水员在礁石外看到一条鲨鱼。
+instruct|The guide will instruct us before the climb.|向导会在攀登前给我们说明操作。
+gay|The law protects gay and lesbian employees.|法律保护男女同性恋雇员。
+acre|The school garden covers roughly one acre.|学校的花园约占地一英亩。
+collar|The dog wore a bright green collar.|这条狗戴着一个亮绿色项圈。
+substitute|You may substitute beans for meat in this recipe.|这份食谱可以用豆子代替肉。
+stem|Cut the flower's stem at an angle.|把花茎斜着剪断。
+vertical|The graph has a vertical line at zero.|图在零处有一条竖线。
+grandparent|Each child came with a parent or grandparent.|每个孩子都由父母或祖父母陪同前来。
+southwest|The lake lies southwest of the town.|湖在小镇的西南方。
+explicit|The instructions give explicit safety rules.|说明中列出了明确的安全规定。
+bang|A loud bang came from the kitchen.|厨房里传来一声巨响。
+multiply|First multiply the length by the width.|首先把长度乘以宽度。
+entertain|The performers will entertain younger children after lunch.|演员们会在午饭后逗小孩子开心。
+seal|Press here to seal the envelope.|按这里把信封封好。
+suspension|The suspension of service affected three train lines.|停运影响了三条铁路线。
+roar|We could hear the roar of the waterfall.|我们听得见瀑布的轰鸣。
+northeast|The bus crossed the northeast corner of town.|公交车穿过了城镇的东北角。
+grill|We plan to grill vegetables for dinner.|我们打算烤些蔬菜当晚饭。
+alongside|The path runs alongside the canal.|小路与运河并行。
+erupt|The volcano could erupt with little warning.|火山可能在几乎没有预警的情况下喷发。
+postpone|They decided to postpone the race until Saturday.|他们决定把比赛推迟到周六。
+unfold|Please unfold the map on the table.|请把地图在桌上展开。
+listener|A good listener asks thoughtful questions.|好的倾听者会提出经过思考的问题。
+carrot|She cut a carrot into thin slices.|她把一根胡萝卜切成薄片。
+contradict|Those figures contradict the earlier report.|那些数字与早先报告所述相矛盾。
+straw|The farmer spread straw on the floor.|农夫在地上铺了稻草。
+clay|The pot is made from local clay.|这只罐子用当地黏土做成。
+commercial|He wrote music for a television commercial.|他为一条电视广告写了音乐。
+relate|The article shows how these facts relate to each other.|这篇文章说明这些事实之间如何关联。
+conductor|The conductor lifted her hands to begin.|指挥抬起双手示意开始。
+publish|We hope to publish the results next month.|我们希望下个月公布结果。
+anchor|The crew dropped the anchor near the shore.|船员在近岸处下了锚。
+sailor|A sailor pointed to the distant lighthouse.|一名水手指向远处的灯塔。
+dive|Never dive into water of unknown depth.|不要跳入深浅不明的水中。
+encouragement|Her encouragement helped me finish the race.|她的鼓励帮助我跑完比赛。
+category|Put each animal in the correct category.|把每种动物分到正确的类别。
+dusty|We found an old map on a dusty shelf.|我们在积灰的架子上找到一张旧地图。
+ballet|My sister studies ballet once a week.|我妹妹每周学一次芭蕾舞。
+nod|Give me a nod when you are ready.|准备好就向我点个头。
+surround|Tall trees surround the playing field.|高高的树环绕着运动场。
+organise|The students will organise a book exchange.|学生们会组织一次图书交换活动。
+trend|The graph shows a clear downward trend.|这张图显示出明显的下降趋势。
+criterion|Accuracy is the most important criterion.|准确性是最重要的标准。
+administration|The school administration approved the plan.|校方批准了这个计划。
+bond|Shared experiences created a strong bond between them.|共同的经历让他们关系密切。
+expectation|The new coach set a clear expectation for attendance.|新教练对出勤提出了明确要求。
+catalogue|You can search the library catalogue online.|你可以在网上查询图书馆目录。
+creative|The team found a creative solution to the problem.|团队找到了富有创意的解决办法。
+sniff|The dog stopped to sniff the bag.|狗停下来闻了闻那个袋子。
+passenger|One passenger left an umbrella on the bus.|一名乘客把伞落在了公交车上。
+feast|The neighbors prepared a feast to celebrate the harvest.|邻居准备了一桌丰盛的饭菜庆祝丰收。
+selection|This shop has a good selection of used books.|这家店有很多二手书可供选购。
+primarily|The garden is used primarily for teaching.|这个花园主要用于教学。
+arrest|The police made an arrest after reviewing the footage.|警方查看录像后实施了逮捕。
+self|She is her usual cheerful self today.|她今天还是一贯地开朗。
+print|Please print a copy for each group.|请为每个小组打印一份。
+confidential|Names in the survey will remain confidential.|调查中的姓名将予以保密。
+symptom|A sore throat was her first symptom.|喉咙疼是她的第一个症状。
+elect|Students will elect a new class president tomorrow.|学生们明天将选出新班长。
+volunteer|A volunteer showed us around the museum.|一名志愿者领我们参观博物馆。
+troop|A troop of monkeys crossed the trail.|一群猴子穿过小径。
+researcher|The researcher collected samples every morning.|研究人员每天早晨采集样本。
+oral|The oral test lasts ten minutes.|口试持续十分钟。
+apparent|His relief was apparent as soon as he smiled.|他一笑，显然就松了一口气。
+greeting|She gave us a warm greeting at the door.|她在门口热情向我们问好。
+disability|The new route is accessible to visitors with a disability.|新路线为有残障的访客提供了便利。
+glare|The glare from the water hurt my eyes.|水面刺眼的反光让我眼睛疼。
+autonomous|The team is testing an autonomous bus.|团队正在测试一辆自动驾驶公交车。
+studio|She paints in a small studio upstairs.|她在楼上的一间小画室里画画。
+preview|The fans watched a preview of the film.|粉丝观看了电影的预览片段。
+carriage|We found two seats in the first carriage.|我们在第一节车厢找到两个座位。
+assessment|The teacher read out the results of the assessment.|老师宣读了测评结果。
+clap|The audience began to clap when the song ended.|歌曲结束时观众开始鼓掌。
+flee|Residents had to flee when the river rose.|河水上涨时，居民只得撤离。
+taxpayer|The taxpayer asked how the money was spent.|这名纳税人询问钱是怎么花掉的。
+operator|The machine operator checked the controls again.|机器操作员再次检查了控制装置。
+civilian|The building now serves as a civilian hospital.|这栋楼现用作民用医院。
+seize|We should seize this chance to learn.|我们应该抓住这次学习的机会。
+technical|The pilot reported a technical problem.|飞行员报告了一个技术故障。
+compete|Six teams will compete in the final round.|六支队伍将参加决赛。
+prayer|The family said a quiet prayer before dinner.|一家人在晚饭前轻声祈祷。
+consensus|The committee reached a consensus after a long discussion.|委员会经过长时间讨论后达成了共识。
+settlement|The excavation uncovered a very early settlement.|挖掘发现了一处非常早期的定居点。
+hay|The stable was filled with fresh hay.|马厩里堆满了新晒的干草。
+inventor|The inventor demonstrated the new device at school.|发明者在学校演示了新设备。
+missile|The documentary discussed the history of missile technology.|这部纪录片讨论了导弹技术的发展史。
+sideways|The crab moved sideways across the sand.|螃蟹在沙滩上横着爬。
+dimension|The map adds a new dimension to the story.|这张地图为故事增添了新的层面。
+peer|A peer checked my draft before I submitted it.|一位同学在我交稿前帮我检查了草稿。
+immigration|The exhibition explores the history of immigration.|展览探讨移民的历史。
+niece|My niece starts school next month.|我的侄女下个月上学。
+consultant|The school hired a consultant to improve its website.|学校请了一位顾问改进网站。
+enterprise|She founded a small recycling enterprise.|她创办了一家小型回收企业。
+sideway|We left by a narrow sideway behind the hall.|我们走礼堂后面一条窄窄的侧路离开。
+negotiate|The two groups will negotiate a new agreement.|两个小组将协商新协议。
+bounce|The ball will bounce higher on this surface.|球在这个表面上会弹得更高。
+shuttle|A shuttle connects the airport and the hotel.|有班车往返于机场和酒店。
+punish|Rules should teach students, not just punish them.|规则应该教育学生，而不仅是惩罚他们。
+abrupt|The bus came to an abrupt stop.|公交车突然停了下来。
+spokesman|A spokesman announced the change this morning.|一名发言人今天上午公布了这一变动。
+squeeze|Can you squeeze the lemon into this bowl?|你能把柠檬汁挤进这个碗里吗？
+centimetre|The second line is one centimetre longer.|第二条线长一厘米。
+merchant|A local merchant donated supplies to the school.|一位本地商人给学校捐了物资。
+ancestor|One ancestor in our family was a carpenter.|我们家有一位祖先是木匠。
+bless|The neighbors asked the priest to bless their home.|邻居请神父为他们的新家祝福。
+pigeon|A pigeon landed on the clock tower.|一只鸽子落在钟塔上。
+ministry|The education ministry published new guidelines.|教育部发布了新的指导意见。
+creativity|The open project gave students room for creativity.|开放式项目为学生发挥创造力留下了空间。
+insert|Please insert your card into the machine.|请把卡插进机器。
+adjustment|A small adjustment made the chair more comfortable.|稍微调整一下，椅子坐起来就舒服多了。
+appreciation|We wrote a note to show our appreciation.|我们写了张便条表达感谢。
+softball|Our class played softball on Friday afternoon.|星期五下午我们班打了垒球。
+grandchild|Every grandchild received a copy of the photo.|每个孙辈都拿到了一张照片。
+carving|A wooden carving stood near the door.|门旁放着一个木雕。
+ray|A single ray of sunlight reached the floor.|只有一束阳光照到地板上。
+pioneer|She was a pioneer in the study of birds.|她是鸟类研究的先驱。
+fierce|A fierce wind swept across the beach.|一阵猛烈的风刮过海滩。
+weekday|The shop opens at nine every weekday.|这家商店每个工作日上午九点开门。
+recording|This recording includes interviews with local farmers.|这段录音包含对当地农民的采访。
+gallery|The gallery opens free of charge on Sundays.|这家美术馆星期天免费开放。
+stocking|The child found a sweet in her Christmas stocking.|孩子在圣诞袜里发现了一颗糖。
+lap|The runner slowed down on the final lap.|跑步者在最后一圈放慢了速度。
+kilometre|The next campsite is only one kilometre away.|下一个营地只有一公里远。
+adolescent|The clinic offers advice to every adolescent patient.|这家诊所向每位青少年患者提供建议。
+pill|He took a pill before breakfast.|他早餐前吃了一片药。
+sculpture|The sculpture stands outside the library.|这座雕塑立在图书馆外。
+bishop|The bishop spoke at the opening ceremony.|主教在开幕式上致辞。
+pump|The farmer used a pump to move water uphill.|农夫用泵把水送到高处。
+peasant|The novel follows a peasant who leaves his village.|小说讲述一位农民离开家乡的经历。
+granddaughter|Her granddaughter drew a map of the garden.|她的孙女画了张花园地图。
+ape|An ape can learn to use simple tools.|类人猿能够学会使用简单的工具。
+plentiful|Clean drinking water is plentiful here.|这里有充足的清洁饮用水。
+housewife|The story follows a housewife who starts a business.|故事讲述一位家庭主妇创业的经历。
+questionnaire|Please complete the questionnaire before you leave.|请离开之前填写问卷。
+marble|The stairs were made of white marble.|楼梯是白色大理石做的。
+eyewitness|An eyewitness described the accident to police.|一名目击者向警方描述了事故。
+nationwide|A nationwide survey measured students' reading habits.|一项全国调查研究了学生的阅读习惯。
+astronomer|An astronomer helped us identify the bright object.|一名天文学家帮我们辨认那颗亮天体。
+dumpling|She dropped a dumpling into the boiling water.|她把一个饺子放进沸水中。
+shopkeeper|The shopkeeper returned the wallet to its owner.|店主把钱包还给了失主。
+clarify|Could you clarify the last point for us?|你能给我们解释清楚最后一点吗？
+acquisition|The course explores how language acquisition happens.|这门课探讨语言是如何习得的。
+casual|A casual chat led to a useful idea.|一次随意的交谈引出了一个有用的想法。
+dynamic|The club has a dynamic new leader.|俱乐部有了一位充满活力的新负责人。
+congratulation|She sent a letter of congratulation to the winners.|她给获奖者寄去了一封贺信。
+graph|The graph shows changes in average rainfall.|这张图展示了平均降雨量的变化。
+infect|A virus can infect plants as well as animals.|病毒可以感染植物，也能感染动物。
+labourer|A labourer helped unload the bricks.|一名工人帮着卸下砖块。
+multiplication|The game helps children practice multiplication.|这个游戏帮助孩子练习乘法。
+porter|A porter took our bags to the platform.|一名行李搬运工把我们的包送到了站台。
+recitation|His recitation of the poem moved the audience.|他朗诵这首诗打动了听众。
+circuit|The broken wire opened the circuit.|断开的电线使电路断开。
+scan|Scan the code to open the map.|扫描二维码打开地图。
+nursing|She decided to study nursing after graduation.|她决定毕业后学习护理。
+monument|The monument stands in the center of town.|纪念碑立在镇中心。
+output|We measured the solar panel's output at noon.|我们在中午测量了太阳能电池板的输出。
+caution|Please use caution when crossing the wet floor.|走过湿滑地面时请小心。
+breakthrough|The team reported a breakthrough in battery design.|团队报告电池设计取得了突破。
+equip|The grant will equip the lab with new microscopes.|这笔资助将使实验室配备新的显微镜。
+bonus|The staff received a bonus at the end of June.|员工在六月底领到了奖金。
+transplant|We will transplant the seedlings to larger pots.|我们会把幼苗移栽到大一点的盆里。
+willingness|The teacher praised her willingness to listen.|老师表扬她愿意倾听。
+settler|A settler built the first stone house here.|一名定居者在这里盖了第一栋石屋。
+patent|The inventor applied for a patent.|发明人申请了专利。
+frontier|The expedition crossed the frontier early in the morning.|考察队清早越过了边境。
+spray|Please spray a little water on the leaves.|请在叶子上喷一点水。
+cigar|He put the unlit cigar back into the box.|他把未点燃的雪茄放回了盒内。
+dip|Do not dip your fingers in the paint.|别把手指伸进颜料里蘸。
+recycle|Our school will recycle used printer paper.|我们学校会回收用过的打印纸。
+bacterium|A single bacterium can divide into two cells.|单个细菌可以分裂成两个细胞。
+recreation|The lake is open for recreation in summer.|这个湖夏季开放供休闲游玩。
+voluntary|Attendance at the extra session is voluntary.|参加加开的这场课是自愿的。
+suite|The hotel suite has a small sitting room.|这间酒店套房有一个小客厅。
+gallon|The bucket holds about one gallon of water.|这只桶大约能装一加仑水。
+swell|The cloth can swell when it gets wet.|这块布弄湿后会膨胀。
+slogan|Students wrote a slogan for the recycling campaign.|学生们给回收活动写了一条宣传语。
+decoration|We made a paper decoration for the window.|我们做了一件贴在窗上的纸饰。
+backache|Sitting all day gave him a backache.|坐了一整天让他背疼。
+breathless|We were breathless after running up the hill.|我们跑上山后气喘吁吁。
+cooker|The cooker is not heating evenly.|这台炉灶加热不均。
+kangaroo|A kangaroo hopped across the dry field.|一只袋鼠跳过干旱的田野。
+spade|Use the spade to dig a hole here.|用锹在这里挖一个坑。
+spoonful|Add a spoonful of honey to the cup.|往杯里加一勺蜂蜜。
+washroom|The washroom is at the end of the hall.|洗手间在走廊尽头。
+artwork|Her artwork was displayed in the school hall.|她的艺术作品陈列在学校大厅。
+cowboy|A cowboy led the horses into the yard.|一名牛仔把马牵进院子。
+ninth|The meeting is on the ninth of May.|会议是五月九日。
+ward|The new ward has six beds.|新病房有六张床。
+rob|The police caught someone trying to rob the store.|警察抓住一名企图抢劫商店的人。
+accumulate|Dust can accumulate behind the shelves.|灰尘会在架子后面堆积。
+goodness|Her quiet goodness made a deep impression on us.|她不张扬的善良给我们留下了深刻印象。
+competence|Completing the course shows basic competence in first aid.|完成课程表明学员具备基本的急救能力。
+adaptation|The thick fur is an adaptation to cold weather.|浓密的皮毛是适应寒冷天气的一种特征。
+wrestle|Two students learned to wrestle at the sports club.|两名学生在体育俱乐部学习摔跤。
+choke|Young children can choke on whole grapes.|小孩子可能会被整颗葡萄噎住。
+chorus|Everyone joined in the final chorus.|所有人都加入了最后一段合唱。
+abbreviation|This abbreviation stands for the school library.|这个缩写代表学校图书馆。
+biological|The class will study biological processes in plants.|全班将研究植物体内的生物过程。
+chronological|Put the five pictures in chronological order.|把五张图片按时间顺序排列。
+coordinate|Can you coordinate the schedule with the volunteers?|你能和志愿者协调一下日程吗？
+dinosaur|The museum has a complete dinosaur skeleton.|博物馆有一具完整的恐龙骨架。
+fluency|Daily conversations helped improve her fluency.|日常对话帮助她提高了流利度。
+friction|The oil reduces friction between the moving parts.|油能减少活动部件之间的摩擦。
+heighten|The music helped heighten the feeling of suspense.|音乐加重了悬念。
+intensity|The intensity of the light changed throughout the day.|光线的强度一整天都在变化。
+judicial|The case is still under judicial review.|案件仍在接受司法审查。
+memorable|It was a memorable day for our class.|那是我们班难忘的一天。
+ownership|The contract transfers ownership of the land.|这份合同转让了这块土地的所有权。
+population|The town has a growing student population.|这座城镇的学生人口正在增加。
+readable|Choose a large, readable font for the notice.|告示请用大一点、易辨认的字体。
+relevant|Only include details relevant to the question.|只写与问题相关的细节。
+renewable|Wind is a source of renewable energy.|风是一种可再生能源。
+reservation|We made a reservation for Friday evening.|我们预订了星期五晚上。
+restrictive|The new rules are less restrictive than before.|新规则的限制比从前少。
+shortage|The drought caused a shortage of clean water.|旱灾造成清洁用水短缺。
+suburban|She works at a suburban school.|她在一所郊区学校工作。
+terrestrial|The film compares marine and terrestrial animals.|影片比较海洋动物和陆生动物。
+transmission|The station stopped transmission at midnight.|电台午夜停止播送。
+underground|The city built an underground train line.|城市修建了一条地下铁路线。
+unemployment|The report examines youth unemployment in the region.|报告研究该地区的青年失业情况。
+variation|There was little variation in temperature that week.|那一周的气温变化很小。

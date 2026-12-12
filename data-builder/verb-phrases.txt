@@ -1,0 +1,223 @@
+# Each header gives the verb and its theme. Braces identify the tested span.
+@take|hand
+take off|起飞|飞机起飞时不及物；脱掉衣物时可接宾语。|The plane will {take off} at dawn.|飞机将在黎明起飞。
+take up|开始从事|可接新爱好，或表示某物占用时间与空间。|I want to {take up} swimming this summer.|我想今年夏天开始游泳。
+take after|长得像|after 后通常接相像的家庭成员。|You {take after} your grandfather when you smile.|你笑起来像你祖父。
+take over|接管|接管某项工作用 take over the work。|A new manager will {take over} next week.|新经理将于下周接手。
+take in|理解吸收|信息作宾语时可表示理解；另有收留义。|Give me a minute to {take in} the news.|给我一点时间消化这个消息。
+take on|承担|任务、责任或角色都可作宾语。|Can you {take on} one more task?|你能再承担一项任务吗？
+take apart|拆开|代词放在 take 和 apart 中间。|We had to {take} the lamp apart to fix it.|我们得把灯拆开才能修。
+take back|收回|可表示收回言论，也可把物品送回去。|I {take back} what I said about your idea.|我收回刚才对你那个点子的评价。
+take out|取出|宾语为代词时用 take it out。|Please {take out} your notebook.|请拿出笔记本。
+take down|记下|可用来记下姓名、号码或具体信息。|Could you {take down} my phone number?|你能记一下我的电话号码吗？
+take ... into account|考虑|可用 take into account the cost；代词放在 take 后。|We should {take} travel costs into account.|我们应该把交通费考虑进去。
+take part in|参加|in 后接活动；part 通常不用冠词。|She wants to {take part in} the debate.|她想参加辩论。
+@make|craft
+make up|编造|代词放中间；也可表示组成或和好。|Please do not {make up} an excuse.|请不要编造借口。
+make up for|弥补|for 后接需弥补的损失或不足。|The extra lesson will {make up for} lost time.|补课会弥补失去的时间。
+make out|辨认|表示费力看清或听清时常与 can 连用。|Can you {make out} the name on the label?|你能看清标签上的姓名吗？
+make for|朝……走去|可接目的地；也可表示有助于某结果。|When the bell rings, {make for} the nearest exit.|铃响时朝最近的出口走。
+make do with|将就着用|固定用 with，后接手边有限的东西。|We will {make do with} the chairs we have.|我们只能将就用现有的椅子。
+make sense|有道理|说明本身有道理用 make sense；理解某物再加 of。|Your explanation does {make sense}.|你的解释确实有道理。
+make use of|利用|use 前可加 good、full 等形容词。|Try to {make use of} the daylight.|尽量利用白天的光线。
+make room for|给……腾地方|此处 room 表空间，通常不可数。|Please {make room for} the stroller.|请给婴儿车腾个地方。
+make it|及时赶到|后面可加 to 和目的地，或 by 和时间。|Do you think we can {make it} by six?|你觉得我们能在六点前赶到吗？
+make a difference|产生影响|to 后可接受影响的人或事。|Small changes can {make a difference}.|小改变也能产生影响。
+@put|hand
+put on|穿上|强调穿戴动作；wear 表状态。|It is cold, so {put on} a jacket.|天冷，穿件夹克吧。
+put off|推迟|表示推迟做事时用 put off doing。|We had to {put off} the match because of rain.|由于下雨，我们不得不推迟比赛。
+put up with|忍受|三个词连用，宾语置于 with 后。|The neighbors should not have to {put up with} the noise.|邻居不该被迫忍受这种噪声。
+put away|收好|代词置于两词之间。|Please {put away} the scissors.|请把剪刀收好。
+put out|扑灭|灭火和熄灯都可用；代词放中间。|The firefighters rushed to {put out} the fire.|消防员赶去灭火。
+put forward|提出|常接建议、计划或理论。|Maya will {put forward} a new proposal.|玛雅将提出新方案。
+put back|放回原处|可用 where 从句指明放回何处。|Please {put back} the maps after class.|课后把地图放回去。
+put aside|把……留出|可指暂放一边或特意存钱。|I try to {put aside} a little money each month.|我尽量每月存一点钱。
+put down|放下|有贬低等其他义项，需看宾语。|Please {put down} the box before you open it.|打开箱子前请先把它放下。
+put up|张贴；搭建|张贴告示和搭帐篷都可用。|The class will {put up} posters in the hall.|全班会在大厅张贴海报。
+@turn|motion
+turn on|打开设备|代词放在 turn 和 on 中间。|Could you {turn on} the heater?|能打开暖气吗？
+turn off|关掉设备|表示关闭开关，代词放中间。|Remember to {turn off} the lights.|记得关灯。
+turn up|出现；调大|出现时不及物；调大音量时及物。|Did your lost key ever {turn up}?|你丢的钥匙后来找到了吗？
+turn down|拒绝；调低|接 offer 表谢绝，接 volume 表调低。|She decided to {turn down} the offer.|她决定谢绝这个提议。
+turn into|变成|可用 A turns into B 或 turn A into B。|At night the square can {turn into} a busy market.|晚上这个广场可以变成一处热闹的集市。
+turn out|结果是|常接 to be 或 that 从句。|The rumor may {turn out} to be false.|这条传言结果可能是假的。
+turn over|翻转|操作物品时，代词放在中间。|Please {turn over} the page.|请翻页。
+turn around|转身；好转|人可转身，经营状况也可好转。|If you {turn around}, you can see the bridge.|你转身就能看见那座桥。
+turn to|向……求助|to 后接人或可提供帮助的机构。|Many students {turn to} their teachers for advice.|许多学生向老师征求建议。
+turn back|折返|可独立使用，也可在宾语后说明使谁返回。|We should {turn back} before dark.|我们应该在天黑前折返。
+@give|hand
+give up|放弃|接动作要用动名词形式。|Do not {give up} trying after one mistake.|别因为一次失误就放弃尝试。
+give in|屈服|对某人或压力让步用 give in to。|The team refused to {give in} to pressure.|团队拒绝向压力屈服。
+give away|赠送；泄露|宾语是物件时可表示赠送。|They plan to {give away} their old books.|他们打算把旧书送给别人。
+give out|分发；耗尽|分发时及物，耗尽时可不及物。|Volunteers will {give out} water at the finish line.|志愿者会在终点分发饮用水。
+give off|散发|常接气味、气体、热或光。|These flowers {give off} a sweet smell.|这些花散发出甜香。
+give back|归还|用 give it back；to 可引出归还对象。|Please {give back} my ruler.|请把尺子还给我。
+give way to|退让；被取代|也可用于前一种事物让位给后一种。|Snow will {give way to} rain by evening.|到了傍晚降雪会转为降雨。
+give rise to|引起|to 后接结果，语气较正式。|The new rule may {give rise to} further debate.|新规定可能引起进一步讨论。
+give ... a hand|帮忙|区别于 give someone a big hand 的鼓掌义。|Can you {give} me a hand with these bags?|你能帮我拿这些袋子吗？
+give ... a try|试一下|代词位置在 give 与 a try 之间。|Even if it looks hard, {give} it a try.|就算看着难，也试一试吧。
+@break|change
+break down|发生故障|机器故障时不及物；也可指分解或细分。|Cars can {break down} in cold weather.|汽车在寒冷天气里可能出故障。
+break out|突然爆发|常用于火灾、战争或疫情，不接直接宾语。|A fire could {break out} if the wires overheat.|电线过热可能引发火灾。
+break in|闯入|接进入地点时通常改用 break into。|Someone tried to {break in} last night.|昨晚有人试图闯进来。
+break into|闯入某处|into 后直接接被闯入的地方。|The thieves tried to {break into} the shop.|小偷企图闯进商店。
+break up|拆散；分手|可指关系结束，也可把事物分成几小块。|Use a spoon to {break up} the larger pieces.|用勺把大块弄碎。
+break off|折断；中止|接 talks 时指中断会谈。|Be careful not to {break off} a branch.|留心别把树枝折断。
+break through|冲破|through 可接屏障；名词 breakthrough 写作一个词。|The crowd tried to {break through} the barrier.|人群试图冲破障碍。
+break away from|脱离|from 后接要摆脱的群体或习惯。|She wants to {break away from} her old routine.|她想摆脱以前的生活习惯。
+break the ice|打破冷场|常用于第一次见面或谈话开头。|A short game can {break the ice}.|一个小游戏可以打破冷场。
+break a habit|改掉习惯|习惯作宾语，可用 the habit of doing。|It takes effort to {break a habit}.|改掉习惯需要努力。
+@look|body
+look at|看着|at 后接具体注视的对象。|Please {look at} the diagram on the board.|请看黑板上的图。
+look for|寻找|for 后接寻找中的目标；找到用 find。|Can you help me {look for} my glasses?|你能帮我找眼镜吗？
+look after|照看|after 后接被照看的对象。|Could you {look after} my cat this weekend?|这个周末你能照看我的猫吗？
+look up|查阅|代词置于两词之间。|You can {look up} the word in a dictionary.|你可以在词典里查这个词。
+look up to|敬佩|to 后接敬佩的人。|Many young players {look up to} her.|许多年轻队员很崇拜她。
+look down on|看不起|on 后接被轻视的人或事。|Never {look down on} someone for asking questions.|别因为别人提问就看不起他们。
+look through|浏览|through 强调把材料从头翻过。|Take a minute to {look through} the leaflet.|花一分钟浏览一下传单。
+look into|调查|into 后接问题或投诉。|The school will {look into} the complaint.|学校将调查这项投诉。
+look out for|留意|for 后加要注意的人、物或危险。|Please {look out for} cyclists as you cross.|过马路时请留意骑车的人。
+look forward to|期待|to 是介词，接名词或动名词。|We {look forward to} seeing you again.|我们期待再次见到你。
+@come|motion
+come across|偶然遇见|可接人或物；come across as 另有给人印象之义。|You may {come across} old letters in the drawer.|你可能在抽屉里偶然发现旧信。
+come up with|想出|with 后接方案或主意。|Can you {come up with} a better title?|你能想出一个更好的标题吗？
+come out|出版；出来|书刊发行时不及物。|The new book will {come out} in May.|新书将于五月出版。
+come about|发生|常在提问中询问事情怎样出现。|How did the change {come about}?|这次变化是怎么发生的？
+come along|一起来；进展|主语为项目时可指进展。|Would you like to {come along} with us?|你想和我们一起来吗？
+come back|回来|可用 to 接回到的地点。|Can you {come back} tomorrow morning?|你明早能回来吗？
+come in|进来|只说进来可独用；进入具体地方常用 come into。|Please knock before you {come in}.|进来前请敲门。
+come to|苏醒；总计|账单作主语常表示总计。|The total will {come to} about twenty dollars.|总额大约是二十美元。
+come true|实现|愿望、梦想作主语。|I hope your dream will {come true}.|我希望你的梦想能实现。
+come up|出现；被提及|无直接宾语，区别于后接点子的 come up with。|The issue may {come up} at the meeting.|这个问题可能在会上被提起。
+@set|hand
+set up|设立；搭起|代词放在 set 与 up 之间。|We will {set up} the tent before lunch.|午饭前我们会搭好帐篷。
+set out|出发；着手|表示着手做事可接 to do。|The hikers will {set out} at sunrise.|徒步者将于日出时出发。
+set off|动身；引发|动身可单独用；引发时可接 alarm。|We should {set off} before rush hour.|我们应在交通高峰前动身。
+set aside|留出|可为特定目的预留时间或钱。|Please {set aside} ten minutes for questions.|请留十分钟给提问。
+set down|写下；放下|接规则、想法时可表示明确写下。|The document will {set down} the rules in writing.|文件将以文字列出规则。
+set back|使延误|作动词分写；名词 setback 连写。|More rain could {set back} the building work.|更多降雨可能延误施工。
+set about|着手做|about 是介词，后接动名词或名词。|We must {set about} organizing the event today.|我们必须今天就着手组织活动。
+set an example|树立榜样|for 后可接效仿的人。|Older students can {set an example} for younger ones.|高年级学生可以为低年级学生树立榜样。
+set a goal|设定目标|for yourself 表示给自己立目标。|Try to {set a goal} for the next month.|试着为下个月设定一个目标。
+set fire to|点燃|to 是固定介词，后接被点燃的物。|A spark could {set fire to} the dry grass.|一粒火星可能点燃枯草。
+@get|hand
+get up|起床|通常无直接宾语；叫醒某人另有 wake up。|I have to {get up} at six tomorrow.|我明天得六点起床。
+get on|上车；相处|上大型交通工具用 get on；相处常加 with。|We can {get on} the train now.|我们现在可以上火车了。
+get off|下车|可直接接 bus 或 train。|We should {get off} at the next stop.|我们该在下一站下车。
+get over|克服；恢复|接 fear 指克服恐惧，接 illness 指病后恢复。|It took months to {get over} the injury.|伤势过了几个月才恢复。
+get through|完成；接通|可指完成工作，也可表示打通电话。|Can we {get through} all this work today?|我们今天能做完这些工作吗？
+get along with|与……相处|with 后接相处的对象。|Do you {get along with} your new neighbors?|你和新邻居相处得好吗？
+get away with|做错事未受罚|with 后接被放过的行为。|You cannot {get away with} cheating.|作弊不会不受惩罚。
+get across|讲清楚|用 get the point across 表示把要点说清。|The diagram helps {get across} the main idea.|这张图有助于把主要观点讲清楚。
+get by|勉强过活|on 后可说明赖以过活的钱。|We can {get by} on very little money this month.|这个月我们靠一点钱也能过。
+get into|进入；开始喜欢|进小汽车常用 get into；接活动也可表开始感兴趣。|Please {get into} the car through the front door.|请从前面的车门上车。
+@go|motion
+go on|继续|go on doing 继续同一件事；go on to do 转做下一件事。|Please {go on} reading after the bell.|铃响后请继续读。
+go over|复习；检查|可接笔记、计划、细节等。|Let's {go over} our notes before the test.|我们考前过一遍笔记吧。
+go through|经历；逐项检查|看材料时强调逐个检查。|We need to {go through} each application.|我们需要逐份查看申请。
+go out|熄灭；外出|灯和火作主语时表示熄灭。|The lights may {go out} during the storm.|暴风雨期间灯可能熄灭。
+go off|响起；变质|闹钟响常用 go off；食品变坏也可用。|The alarm will {go off} at seven.|闹钟会在七点响。
+go by|时间过去；经过|时间作主语时通常不及物。|Time seems to {go by} quickly on vacation.|假期里时间似乎过得特别快。
+go ahead|开始；可以做|可独立回应许可，也常与 with 连用。|You can {go ahead} with the experiment now.|你现在可以开始实验了。
+go against|违反；反对|直接接规则、意愿或趋势。|This would {go against} school rules.|这会违反校规。
+go without|没有……也应付|without 后接缺少的东西。|We had to {go without} breakfast that morning.|那天早上我们只好不吃早餐。
+go back to|回到；追溯至|后面可接地点，也可接年代。|These records {go back to} the 1800s.|这些记录可追溯到十九世纪。
+@keep|hand
+keep up|保持|常接速度、水平或一贯做法。|It was hard to {keep up} the pace.|要保持这个速度很难。
+keep up with|跟上|with 后接比较的对象或变化。|She reads widely to {keep up with} the news.|她广泛阅读以跟上时事。
+keep away from|远离|from 后接危险物或区域。|Please {keep away from} the cliff edge.|请远离悬崖边缘。
+keep on|不断继续|后面通常接动名词。|Do not {keep on} asking the same question.|别不停地问同一个问题。
+keep ... from doing|阻止……做|from 后接动名词。|These covers {keep} birds from eating the seeds.|这些罩子能防止鸟吃种子。
+keep out|不进入；挡在外面|告示可独用 Keep out；及物时也可分开。|Closing the gate will {keep out} stray dogs.|关上大门能挡住流浪狗。
+keep back|抑制；隐瞒|常与 tears、details 等搭配。|She could hardly {keep back} her tears.|她几乎忍不住眼泪。
+keep in touch|保持联系|说明对象时加 with。|Let's {keep in touch} after graduation.|我们毕业后保持联系吧。
+keep track of|持续掌握|of 后接需要跟踪的事项。|Use a notebook to {keep track of} your expenses.|用本子记录你的开销。
+keep an eye on|留意照看|固定用单数 an eye。|Please {keep an eye on} my bag.|请帮我照看一下包。
+@bring|hand
+bring up|提及；养育|接话题时指提起，接孩子时可指养育。|She plans to {bring up} the issue on Monday.|她打算星期一提这个问题。
+bring about|导致|后接变化、结果等名词。|The new bus route may {bring about} a change in traffic.|新公交线路可能改变交通状况。
+bring back|带回；唤起|接 memories 表唤起回忆。|Old songs often {bring back} memories.|老歌常常唤起回忆。
+bring in|引入；赚取|可接新规则，也可接收入。|The library will {bring in} a new booking system.|图书馆将引入新的预约系统。
+bring out|显出；推出|可指使特征突出或推出新产品。|A little salt can {bring out} the flavor.|一点盐可以衬出味道。
+bring down|降低；使倒下|价格、费用常作宾语。|Buying in bulk can {bring down} the cost.|批量购买可以降低成本。
+bring along|随身带来|宾语是代词时用 bring it along。|Feel free to {bring along} a friend.|欢迎带一位朋友来。
+bring together|汇聚|常接有共同目标的人。|The event will {bring together} students from five schools.|活动将汇集五所学校的学生。
+bring ... to life|使生动；使苏醒|life 前通常不加冠词。|The actors {bring} the old story to life.|演员们把这个老故事演活了。
+bring ... to an end|让……结束|固定用 an end。|The rain may {bring} the match to an end.|下雨可能会让比赛结束。
+@call|speech
+call for|需要；呼吁|可接所需条件，也可接公开要求的行动。|This problem will {call for} a new approach.|这个问题需要新的解决方法。
+call off|取消|代词置于两词之间。|They might {call off} the game if it snows.|如果下雪，他们可能取消比赛。
+call on|拜访；号召|call on someone to do 指号召某人做。|The leader will {call on} people to save water.|负责人将呼吁大家节约用水。
+call up|打电话给……|接代词时用 call her up。|I will {call up} the bookstore this afternoon.|我下午会给书店打电话。
+call back|回电话|也可表示把某人叫回去。|Could you {call back} in ten minutes?|你能十分钟后回电话吗？
+call in|请来；打电话到某处|接医生或专家时表示请来处理问题。|We may need to {call in} an electrician.|我们可能得请电工来。
+call out|大声喊|可接名字、警告或话语。|He tried to {call out} for help.|他试图大声呼救。
+call ... to mind|使想起|常以触发回忆的事物为主语。|That smell can {call} my childhood to mind.|那气味会让我想起童年。
+call ... into question|使受到质疑|宾语常为结论、说法或有效性。|The new evidence may {call} the result into question.|新证据可能让这个结果受到质疑。
+call it a day|今天到此为止|用来建议停止当前工作。|We've finished the first draft, so let's {call it a day}.|初稿完成了，今天就到这里吧。
+@hold|hand
+hold on|等一会儿；抓紧|单独用可请人稍候；接物体加 to。|Could you {hold on} while I check?|我查一下，请稍等好吗？
+hold on to|紧紧抓住|to 后接抓着的人、物或保有的东西。|Please {hold on to} the rail.|请抓紧栏杆。
+hold back|抑制；阻挡|可接 tears，也可指阻碍进步。|He tried to {hold back} a laugh.|他努力忍住笑。
+hold out|伸出；坚持|手作宾语时表示伸出。|Please {hold out} your hand.|请伸出手来。
+hold up|举起；耽搁|交通场景常指耽搁，区别于 hold on。|Roadworks may {hold up} traffic.|修路可能会耽误交通。
+hold together|保持为一个整体|也用于维持团队团结。|These pins {hold together} the two pieces of fabric.|这些别针把两片布固定在一起。
+hold ... in place|使固定|in place 在这里指处在应有的位置。|These clips {hold} the poster in place.|这些夹子把海报固定住。
+hold one's breath|屏住呼吸|人称物主代词随主语改变。|I had to {hold} my breath underwater.|我在水下不得不屏住呼吸。
+hold a meeting|召开会议|hold 的过去式是 held。|We will {hold a meeting} on Thursday.|我们将在周四开会。
+hold the line|请别挂电话|常用于电话里请对方等候。|Please {hold the line} while I transfer your call.|我给您转接，请别挂电话。
+@run|motion
+run out|耗尽|事物作主语可说 supplies run out。|Our supplies may {run out} by Friday.|我们的物资可能在周五前耗尽。
+run out of|用光某物|人或组织作主语，of 后接用掉的东西。|We have {run out of} milk.|我们把牛奶喝完了。
+run into|偶遇；撞上|接熟人时多表示意外遇见。|You might {run into} an old friend there.|你在那里可能偶遇一位老朋友。
+run across|偶然发现|也可表示偶然遇见人。|You may {run across} the photo while sorting papers.|整理文件时你可能偶然翻到那张照片。
+run away|逃跑|说明从哪里逃离时加 from。|The rabbit tried to {run away}.|兔子试图逃跑。
+run after|追赶|after 后接追赶对象。|Please do not {run after} the bus.|请不要追公交车。
+run over|碾过；超时|车辆后可接被撞物；活动超时常不及物。|The talk may {run over} by ten minutes.|演讲可能超时十分钟。
+run through|简要过一遍|也可表示快速练习或核对。|Let's {run through} the steps once more.|我们再快速过一遍步骤吧。
+run for|竞选|for 后接竞选的职务。|She plans to {run for} class president.|她打算竞选班长。
+run the risk of|冒……的风险|of 后接名词或动名词。|You {run the risk of} missing the train if you wait.|如果再等，你就有误车的风险。
+@stand|motion
+stand up|站起来|可以独立用；支持某人常用 stand up for。|Please {stand up} when your name is called.|叫到你的名字时请站起来。
+stand for|代表；容忍|缩写作主语时，for 后接其全称。|What does this letter {stand for}?|这个字母代表什么？
+stand out|引人注目|可用 from 引出所处群体。|The red sign will {stand out} against the white wall.|红色标志在白墙前会格外醒目。
+stand by|袖手旁观；支持|可独用表示旁观或待命；接人时可表示支持。|We cannot just {stand by} and watch.|我们不能只站在一旁看着。
+stand up for|为……辩护|for 后接受维护的人或原则。|It is important to {stand up for} yourself.|替自己据理力争很重要。
+stand back|退到后面|也可表示拉开距离来审视局势。|Please {stand back} from the doors.|请退到离门远一点的位置。
+stand aside|让到一边|常用于让出通道或退出职责。|Could everyone {stand aside} to let them pass?|大家能让到一边让他们过去吗？
+stand still|站着不动|still 在此说明保持不动的状态。|Please {stand still} while I check your height.|量身高时请站着别动。
+stand in line|排队|常见于美式英语；也可说 wait in line。|Visitors must {stand in line} at the gate.|访客必须在大门口排队。
+stand a chance|有希望|说明希望做成的事情可加 of doing。|With practice, you {stand a chance} of winning.|只要练习，你就有希望获胜。
+@carry|hand
+carry out|执行|常接 plan、survey、experiment。|The class will {carry out} a survey next week.|全班下周将开展一次调查。
+carry on|继续|可接动名词，也可用 with 后接名词。|Please {carry on} reading while I get the keys.|我去拿钥匙，请继续看书。
+carry away|冲走；使激动|get carried away 表示兴奋得忘乎所以。|The flood could {carry away} the footbridge.|洪水可能把人行桥冲走。
+carry off|夺得|常接 prize，也可表示成功完成难事。|Our team hopes to {carry off} the top prize.|我们队希望夺得最高奖。
+carry over|延续到下一期|通常说明数量、效果或做法延续到之后。|Unused points will {carry over} to next month.|未用积分会转到下个月。
+carry ... through|使渡过难关|through 后可接困难时期。|Her confidence will {carry} her through the interview.|自信会帮助她顺利完成面试。
+carry ... forward|使继续发展|可用于计划、研究或未用完的款项。|We need a partner to {carry} the project forward.|我们需要伙伴继续推进项目。
+carry weight|有分量|意见、话语或证据作主语很常见。|Her opinion will {carry weight} with the judges.|她的意见对评委会很有分量。
+carry a message|传达消息|也可用于文章或艺术作品传递主题。|Even a simple poster can {carry a message}.|一张简单的海报也能传达信息。
+carry the load|承担重任|字面可指承重，抽象可指承担主要工作。|It is unfair to let one person {carry the load}.|让一个人承担重任并不公平。
+@cut|craft
+cut down on|减少|on 后接需要少用、少做的事。|We should {cut down on} food waste.|我们应当减少食物浪费。
+cut down|砍倒|接树木时指砍倒，接消耗可表示削减。|Workers will {cut down} the dead tree.|工人会砍掉那棵死树。
+cut off|切断；隔绝|供应作宾语时表示中断。|The storm may {cut off} the power supply.|暴风雨可能切断电力供应。
+cut out|剪下；戒除|from 可说明剪下物的原来位置。|Please {cut out} the shape along the line.|请沿线把这个形状剪下来。
+cut up|切碎|宾语是代词时用 cut it up。|First {cut up} the potatoes.|先把土豆切成小块。
+cut in|插话；突然插入|表示插话时通常不接直接宾语。|Please do not {cut in} while she is speaking.|她说话时请不要插嘴。
+cut back on|削减|常接支出、产量或消费。|We need to {cut back on} unnecessary spending.|我们得削减不必要的开支。
+cut through|抄近路穿过；切穿|through 后接穿过的区域或介质。|We can {cut through} the park to save time.|我们可以抄近路穿过公园来省时间。
+cut ... short|提前结束|short 在此表把某项活动缩短的结果。|The injury may {cut} her season short.|伤势可能使她提前结束本赛季。
+cut ... in half|把……切成两半|half 前通常不用冠词。|Please {cut} the apple in half.|请把苹果切成两半。
+@fall|motion
+fall down|跌倒；倒下|不说明从某物上掉落时可独用。|The wall could {fall down} in a strong wind.|大风中这堵墙可能倒塌。
+fall off|从……掉下来|off 后可接原来所在的物体。|Be careful not to {fall off} your bike.|小心别从自行车上摔下来。
+fall apart|散架；崩溃|具体物件和抽象计划都可作主语。|The old chair may {fall apart} if you sit on it.|那把旧椅子一坐可能就散架了。
+fall behind|落后|with 可接未跟上的任务；in 可接学科。|You may {fall behind} if you miss another lesson.|如果再缺一节课，你可能会落后。
+fall for|受骗；爱上|宾语是 trick 时表示上当。|Do not {fall for} that old trick.|别上那个老把戏的当。
+fall through|落空|计划或交易作主语，表示未能实现。|The deal may {fall through} at the last minute.|这笔交易可能在最后一刻告吹。
+fall over|绊倒；倒向一边|接具体绊倒物时，over 后可直接跟宾语。|People may {fall over} if the cord stays there.|电线留在那里可能会绊倒人。
+fall into place|变得井然有序|可指各部分终于衔接或变得容易理解。|After the last clue, everything began to {fall into place}.|得到最后一条线索后，一切逐渐说得通了。
+fall asleep|入睡|asleep 是表语形容词。|It is hard to {fall asleep} in a noisy room.|房间太吵，很难入睡。
+fall ill|生病|ill 是形容词，说明进入生病状态。|Some travelers may {fall ill} in extreme heat.|极端高温下，有些旅客可能会病倒。
