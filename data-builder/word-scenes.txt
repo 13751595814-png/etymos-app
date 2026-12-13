@@ -1,4 +1,6 @@
 # word | original memory scene | standalone example | translation
+sock|下雨那天，校车上坐着一个刚踩过水坑的孩子。他把湿透的袜子脱下来，跟同桌借了一双干的。脚趾终于暖和起来，他把湿袜子挂在座位边晾干。|I found a sock under my bed.|我在床下找到了一只袜子。
+hydrogen|化学展示课上，老师指出氢气燃烧时会与氧气结合，生成水。学生看着玻璃壁上凝结的小水珠，再读氢气的英文名字，发现前半截正好就是水的意思。|Hydrogen is the lightest element.|氢是最轻的元素。
 attract|科学节上同学摆了满桌模型，却没人驻足。他把一块磁铁塞到桌布下面，回形针忽然排成一列，路过的孩子都停下脚步往这边看。磁铁拉住铁，人也被节目吸引。|Bright posters attract visitors to the school fair.|亮眼的海报吸引游客来到学校义卖会。
 distract|晚自习快做完最后一道题，窗外一只飞蛾撞得灯罩叮叮响。你忍不住抬头，忘了算到哪一步。那只飞蛾像一根小绳，把注意力从算式旁拖走了。|The noise may distract students during the test.|噪声可能在考试时让学生分心。
 extract|地质课上老师把一小块琥珀夹到灯前，学生看见里面卡着一粒沙。另一个同学用镊子从岩块缝里取出闪光的碎片，他用这个拉出来的动作记住提取。|We can extract oil from these seeds.|我们可以从这些种子中提取油。

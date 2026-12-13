@@ -1,0 +1,441 @@
+# Headword|attested spelling or inflection|paper|section
+# Past-paper archive https://github.com/ZhangYixuan-in-BUPT/gaokao-english-exam-database/blob/cb3f2bcb6612e5467a87ae26aae2892b2362ca93/structured/database.json
+abbreviation|abbreviations|2009年高考英语上海（秋考）|Reading D question 80
+acceptable|acceptable|2020年高考英语试卷（新课标Ⅱ卷）|Reading C
+acceptance|acceptance|2014年高考英语试卷（陕西卷）|Reading C
+accidental|accidental|2022年高考英语试卷（新高考Ⅱ卷）|Grammar
+accidentally|accidentally|2023年高考英语试卷（全国乙卷）|Reading D
+accord|according|2026年高考英语试卷（全国Ⅰ卷）|Reading C
+accordance|accordance|2022年高考英语试卷（全国乙卷）|Grammar
+actually|actually|2026年高考英语试卷（全国Ⅰ卷）|Reading C
+adherence|adherence|2021年高考英语试卷（上海春考）|Gapped reading
+adjective|adjectives|2014年高考英语试卷（上海卷）|Reading C
+adventurous|adventurous|2023年高考英语试卷（全国乙卷）|Reading C
+annually|annually|2021年高考英语试卷（新高考Ⅰ卷）|Reading C
+anticipate|anticipate|2024年高考英语浙江（1月）|Cloze options 30
+applause|applause|2014年高考英语试卷（北京卷）|Cloze
+aspire|aspiring|2022年高考英语试卷（上海秋考）|Grammar
+assign|assign|2025年高考英语试卷（浙江1月）|Reading D
+assignment|assignment|2013年高考英语试卷（浙江卷）|Gapped reading
+attribute|attributed|2020年高考英语试卷（上海春考）|Reading B
+audio|audio|2024年高考英语试卷（新课标Ⅰ卷）|Reading C
+audition|audition|2024年高考英语浙江（1月）|Reading B question 5
+autobiography|autobiography|2013年高考英语试卷（江苏卷）|Reading D
+automation|automation|2019年高考英语北京（机考 无听力）|Reading C
+automobile|automobile|2008年高考英语试卷（湖南）|Reading B
+autonomy|autonomy|2020年高考英语浙江（1月）|Reading C
+availability|availability|2022年高考英语试卷（新高考Ⅱ卷）|Reading A
+bankrupt|bankrupt|2008年高考英语山东|Writing prompt
+beneficiary|beneficiary|2010年高考英语试卷（江苏）|Cloze
+biodegradable|biodegradable|2012年高考英语试卷（湖南卷）|Reading C
+biodiversity|biodiversity|2025年高考英语试卷（浙江1月）|Reading C
+biological|biological|2022年高考英语试卷（新高考Ⅰ卷）|Reading D
+biotechnology|biotechnology|2013年高考英语试卷（浙江卷）|Gapped reading
+briefly|briefly|2017年高考英语试卷（天津）|Reading A
+capable|capable|2025年高考英语试卷（北京）|Gapped reading
+capacity|capacity|2024年高考英语试卷（北京卷）|Reading D
+capture|capture|2021年高考英语试卷（上海春考）|Reading B
+centimeter|centimeters|2026年高考英语试卷（全国Ⅱ卷）|Reading C
+certainty|certainty|2012年高考英语试卷（湖北卷）|Reading B
+certification|certification|2013年高考英语试卷（湖南卷）|Reading B
+certify|certified|2010年高考英语试卷（江苏）|Reading C
+citation|citations|2021年高考英语试卷（新高考Ⅱ卷）|Cloze
+cognition|cognition|2022年高考英语天津（第二次）|Reading C
+cognitive|cognitive|2024年高考英语北京（机考 无听力）|Reading C
+coherent|coherent|2023年高考英语上海（秋考）|Grammar
+collaborate|collaborating|2024年高考英语北京（机考 无听力）|Writing prompt
+collaboration|collaboration|2023年高考英语上海（秋考）|Grammar
+commemorate|commemorating|2024年高考英语试卷（新课标Ⅱ卷）|Grammar
+compassion|compassion|2017年高考英语试卷（新课标Ⅱ卷）|Cloze
+compel|compelling|2021年高考英语试卷（上海春考）|Reading C
+compensation|compensation|2011年高考英语试卷（浙江卷）|Reading C
+completion|completion|2024年高考英语试卷（北京卷）|Reading A
+complexity|complexity|2024年高考英语试卷（天津卷第一次）|Reading Passage 1
+complicate|complicated|2024年高考英语试卷（新课标Ⅱ卷）|Reading D
+complicated|complicated|2024年高考英语试卷（新课标Ⅱ卷）|Reading D
+compose|compose|2013年高考英语试卷（山东卷）|Reading B
+composer|composer|2015年高考英语广东|Writing prompt
+compound|compound|2020年高考英语浙江（1月）|Reading B
+compulsive|compulsive|2008年高考英语山东|Writing prompt
+concede|concede|2021年高考英语试卷（全国乙卷）|Reading B
+concise|concise|2024年高考英语试卷（新课标Ⅰ卷）|Gapped reading
+confidence|confidence|2025年高考英语试卷（全国Ⅱ卷）|Gapped reading
+confine|confined|2013年高考英语试卷（天津卷）|Reading C question 46
+congratulations|congratulations|2018年高考英语试卷（新课标Ⅲ卷）|Cloze
+consequently|consequently|2022年高考英语天津（第二次）|Reading D
+conserve|conserve|2025年高考英语试卷（浙江1月）|Reading C question 29
+consumption|consumption|2024年高考英语浙江（1月）|Reading D
+contagious|contagious|2025年高考英语试卷（全国Ⅰ卷）|Gapped reading
+contest|contest|2024年高考英语试卷（新课标Ⅱ卷）|Reading B
+context|context|2025年高考英语试卷（全国Ⅰ卷）|Grammar
+continual|continual|2015年高考英语试卷（福建）|Reading B
+continuous|continuous|2023年高考英语试卷（全国甲卷）|Reading D
+contract|contract|2016年高考英语试卷（新课标Ⅱ卷）|Reading A
+contraction|contraction|2015年高考英语试卷（新课标Ⅰ卷）|Reading C
+contributor|contributor|2011年高考英语试卷（北京卷）|Reading B question 60
+convention|conventions|2023年高考英语浙江（1月）|Reading C
+converse|converse|2022年高考英语试卷（浙江）|Reading A
+conversion|conversions|2011年高考英语试卷（北京卷）|Reading C
+convert|converted|2012年高考英语试卷（湖北卷）|Cloze options 45
+convict|convicted|2013年高考英语试卷（四川卷）|Reading C
+coordinate|coordinate|2019年高考英语试卷（北京）|Gapped reading
+coordination|coordination|2010年高考英语试卷（天津）|Reading B
+corporate|corporate|2020年高考英语试卷（浙江）|Reading C
+corruption|corruption|2015年高考英语试卷（江苏）|Reading D question 70
+courageous|courageous|2014年高考英语试卷（山东卷）|Cloze
+courier|courier|2016年高考英语新课标Ⅰ卷|Reading C
+credibility|credibility|2024年高考英语试卷（北京卷）|Gapped reading
+credible|credible|2024年高考英语试卷（北京卷）|Gapped reading
+cultivate|cultivate|2023年高考英语试卷（新课标Ⅰ卷）|Reading C
+cultural|cultural|2025年高考英语试卷（浙江1月）|Reading C
+curiosity|curiosity|2026年高考英语试卷（全国Ⅰ卷）|Reading B
+curiously|curiously|2014年高考英语试卷（天津卷）|Cloze options 21
+current|current|2025年高考英语试卷（浙江1月）|Reading A
+currently|currently|2024年高考英语试卷（新课标Ⅱ卷）|Reading D
+decay|decayed|2013年高考英语试卷（浙江卷）|Reading B
+deceive|deceive|2008年高考英语试卷（全国Ⅱ卷）|Reading C
+decisive|decisive|2023年高考英语试卷（全国乙卷）|Reading B
+defect|defects|2018年高考英语试卷（浙江（11月））|Grammar
+defective|defective|2013年高考英语试卷（上海卷）|Reading A
+define|define|2024年高考英语试卷（新课标Ⅰ卷）|Grammar
+definite|definite|2016年高考英语试卷（天津）|Reading C question 49
+definitely|definitely|2023年高考英语试卷（天津卷第一次）|Reading B
+definition|definition|2024年高考英语试卷（新课标Ⅰ卷）|Gapped reading
+dementia|dementia|2022年高考英语试卷（新高考Ⅰ卷）|Reading C
+democratic|democratic|2009年高考英语上海（秋考）|Reading D
+demographic|demographic|2021年高考英语试卷（上海春考）|Gapped reading
+dependent|dependent|2021年高考英语试卷（浙江）|Reading B
+depress|depressing|2016年高考英语试卷（天津）|Reading D
+depression|depression|2020年高考英语试卷（上海春考）|Reading A
+descriptive|descriptive|2010年高考英语试卷（天津）|Reading A
+designate|designated|2013年高考英语试卷（江苏卷）|Reading A
+designer|designer|2025年高考英语试卷（浙江1月）|Reading C
+destruction|destruction|2025年高考英语试卷（全国Ⅰ卷）|Reading C
+destructive|destructive|2011年高考英语试卷（上海卷）|Reading C question 72
+determined|determined|2026年高考英语试卷（全国Ⅱ卷）|Reading C
+dismissal|dismissal|2023年高考英语试卷（北京卷）|Reading D
+disorder|disorder|2022年高考英语天津（第二次）|Reading B
+dispose|disposing|2020年高考英语浙江（1月）|Reading B
+disrespect|disrespect|2015年高考英语试卷（湖南）|Reading A question 58
+disrupt|disrupting|2013年高考英语试卷（陕西卷）|Reading D
+distract|distracting|2021年高考英语北京（机考 无听力）|Gapped reading
+distraction|distraction|2021年高考英语试卷（全国乙卷）|Reading D
+distribution|distribution|2018年高考英语试卷（新课标Ⅰ卷）|Reading C
+diversity|diversity|2022年高考英语试卷（新高考Ⅰ卷）|Grammar
+divert|diverting|2019年高考英语试卷（上海（春考））|Cloze
+earphone|earphones|2014年高考英语试卷（辽宁卷）|Reading B
+educated|educated|2021年高考英语新课标Ⅰ|Grammar
+efficiency|efficiency|2026年高考英语试卷（全国Ⅱ卷）|Reading D
+efficient|efficient|2024年高考英语试卷（北京卷）|Reading D
+emission|emission|2018年高考英语试卷（新课标Ⅱ卷）|Grammar
+emit|emitted|2026年高考英语试卷（全国Ⅰ卷）|Reading C
+emotional|emotional|2025年高考英语试卷（北京）|Reading A
+epidemic|epidemic|2020年高考英语试卷（江苏）|Reading A
+equally|equally|2024年高考英语试卷（新课标Ⅰ卷）|Reading C
+equate|equate|2019年高考英语试卷（天津）|Reading D
+equivalent|equivalent|2020年高考英语试卷（江苏）|Reading A
+err|err|2023年高考英语试卷（新课标Ⅰ卷）|Gapped reading
+evaluation|evaluation|2019年高考英语试卷（上海（春考））|Reading B
+eventual|eventual|2022年高考英语试卷（新高考Ⅰ卷）|Grammar
+evoke|evoke|2009年高考英语试卷（天津）|Reading B
+evolutionary|evolutionary|2021年高考英语试卷（浙江）|Reading C
+evolve|evolve|2023年高考英语试卷（北京卷）|Reading D
+exceed|exceed|2023年高考英语试卷（天津卷第一次）|Reading A
+excessive|excessive|2021年高考英语试卷（上海春考）|Gapped reading
+exclude|exclude|2024年高考英语北京（机考 无听力）|Gapped reading
+exclusion|exclusion|2013年高考英语试卷（上海卷）|Reading B
+exclusive|exclusive|2009年高考英语试卷（湖南）|Reading C
+excursion|excursion|2009年高考英语上海（秋考）|Reading B
+expedition|expedition|2024年高考英语试卷（全国甲卷）|Grammar
+explosion|explosion|2025年高考英语试卷（全国Ⅱ卷）|Reading C
+explosive|explosive|2019年高考英语试卷（江苏）|Reading B
+exposure|exposure|2025年高考英语试卷（全国Ⅰ卷）|Reading D
+expressive|expressive|2010年高考英语湖南|Reading C
+extend|extend|2022年高考英语试卷（新高考Ⅰ卷）|Grammar
+extensive|extensive|2013年高考英语试卷（江西卷）|Reading B
+extract|extract|2022年高考英语试卷（上海秋考）|Gapped reading
+facility|facility|2023年高考英语试卷（新课标Ⅰ卷）|Reading B
+finally|finally|2024年高考英语北京（机考 无听力）|Reading B
+flexibility|flexibility|2022年高考英语试卷（新高考Ⅰ卷）|Gapped reading
+fluently|fluently|2017年高考英语试卷（浙江（6月））|Reading C
+formal|formal|2025年高考英语试卷（浙江1月）|Gapped reading
+formation|formation|2023年高考英语北京（机考 无听力）|Writing prompt
+fort|fort|2024年高考英语浙江（1月）|Reading A
+fortitude|fortitude|2020年高考英语试卷（新课标Ⅰ卷）|Reading A
+foundation|foundation|2022年高考英语试卷（全国甲卷）|Reading D
+fraction|fraction|2019年高考英语试卷（新课标Ⅲ卷）|Reading D
+fragment|fragment|2016年高考英语新课标Ⅲ卷|Reading B
+fund|fund|2025年高考英语试卷（北京）|Grammar
+funding|funding|2023年高考英语试卷（北京卷）|Reading A
+gender|gender|2025年高考英语试卷（浙江1月）|Reading D
+generally|generally|2025年高考英语试卷（全国Ⅱ卷）|Reading B
+generate|generate|2023年高考英语上海（秋考）|Grammar
+generator|generator|2016年高考英语浙江（10月）|Reading B
+generosity|generosity|2019年高考英语试卷（浙江（6月））|Reading B
+genetic|genetic|2022年高考英语天津（第二次）|Reading B
+genetics|genetics|2020年高考英语试卷（新课标Ⅲ卷）|Reading D
+genius|genius|2021年高考英语试卷（全国甲卷）|Reading D
+genre|genre|2025年高考英语试卷（全国Ⅰ卷）|Reading B
+geographer|geographer|2016年高考英语试卷（四川）|Reading C question 29
+geographic|geographic|2022年高考英语试卷（上海秋考）|Gapped reading
+geographical|geographical|2023年高考英语试卷（全国乙卷）|Reading B
+geometric|geometric|2022年高考英语试卷（全国甲卷）|Reading B
+grace|grace|2013年高考英语试卷（北京卷）|Reading B
+graphic|graphics|2020年高考英语试卷（新课标Ⅲ卷）|Reading B
+graphics|graphics|2020年高考英语试卷（新课标Ⅲ卷）|Reading B
+gratefully|gratefully|2014年高考英语试卷（安徽卷）|Cloze
+gratification|gratification|2023年高考英语试卷（全国甲卷）|Gapped reading
+gratitude|gratitude|2025年高考英语试卷（北京）|Reading C
+habitat|habitat|2026年高考英语试卷（全国Ⅰ卷）|Reading C
+habitation|habitation|2013年高考英语试卷（陕西卷）|Gapped reading
+habitual|habitual|2024年高考英语试卷（北京卷）|Reading B
+headphone|headphones|2019年高考英语北京（机考 无听力）|Cloze
+hesitation|hesitation|2022年高考英语试卷（上海秋考）|Cloze
+humanitarian|humanitarian|2016年高考英语试卷（浙江）|Reading B
+humanity|humanity|2023年高考英语试卷（全国乙卷）|Reading D
+humble|humble|2022年高考英语北京（机考 无听力）|Writing prompt
+humus|humus|2009年高考英语江苏|Reading D
+hypothermia|hypothermia|2020年高考英语试卷（上海秋考）|Reading A
+illogical|illogical|2020年高考英语试卷（上海春考）|Reading A
+impatience|impatience|2013年高考英语试卷（江苏卷）|Reading B
+implication|implication|2020年高考英语试卷（江苏）|Reading C
+implicit|implicit|2014年高考英语试卷（上海卷）|Reading C
+impose|impose|2014年高考英语试卷（上海卷）|Gapped reading
+impressive|impressive|2025年高考英语试卷（全国Ⅱ卷）|Reading A
+impulsive|impulsive|2013年高考英语试卷（北京卷）|Reading D
+inclusion|inclusion|2021年高考英语试卷（新高考Ⅰ卷）|Reading C
+inclusive|inclusive|2012年高考英语试卷（上海卷）|Reading B
+incomplete|incomplete|2012年高考英语试卷（湖北卷）|Cloze options 47
+incorporation|incorporation|2016年高考英语试卷（江苏）|Cloze
+incredible|incredible|2009年高考英语试卷（浙江）|Reading A
+incredibly|incredibly|2021年高考英语试卷（上海春考）|Cloze
+incurable|incurable|2013年高考英语试卷（湖北卷）|Reading D
+indifferent|indifferent|2013年高考英语试卷（福建卷）|Reading D
+induce|induced|2017年高考英语试卷（北京）|Reading D
+infer|infer|2016年高考英语试卷（江苏）|Reading B
+infinity|infinity|2015年高考英语试卷（新课标Ⅰ卷）|Reading C
+inflexible|inflexible|2016年高考英语试卷（浙江）|Cloze options 23
+influential|influential|2024年高考英语试卷（新课标Ⅰ卷）|Gapped reading
+informal|informal|2025年高考英语试卷（浙江1月）|Gapped reading
+inhabit|inhabited|2021年高考英语试卷（浙江）|Cloze
+inhabitant|inhabitants|2014年高考英语试卷（陕西卷）|Gapped reading
+inject|inject|2010年高考英语试卷（山东）|Reading A
+injection|injection|2020年高考英语试卷（上海春考）|Reading C
+injustice|injustice|2013年高考英语试卷（江苏卷）|Reading D
+innovate|innovate|2022年高考英语北京（机考 无听力）|Writing prompt
+innovation|innovation|2022年高考英语试卷（上海秋考）|Reading C
+innovative|innovative|2026年高考英语试卷（全国Ⅱ卷）|Reading D
+insecure|insecure|2022年高考英语试卷（浙江）|Cloze
+inspection|inspection|2015年高考英语试卷（湖南）|Reading C
+inspector|inspector|2015年高考英语试卷（湖南）|Reading C
+inspiration|inspiration|2023年高考英语试卷（新课标Ⅱ卷）|Gapped reading
+inspired|inspired|2026年高考英语试卷（全国Ⅰ卷）|Reading D
+instance|instance|2026年高考英语试卷（全国Ⅰ卷）|Gapped reading
+instructor|instructor|2025年高考英语试卷（浙江1月）|Gapped reading
+intense|intense|2024年高考英语北京（机考 无听力）|Reading D
+intensify|intensified|2025年高考英语试卷（北京）|Cloze
+intensive|intensive|2016年高考英语试卷（天津）|Reading A
+interact|interact|2026年高考英语试卷（全国Ⅰ卷）|Reading C
+interaction|interaction|2023年高考英语试卷（新课标Ⅱ卷）|Reading D
+interruption|interruption|2021年高考英语试卷（浙江）|Gapped reading
+invaluable|invaluable|2026年高考英语试卷（全国Ⅰ卷）|Cloze
+invisible|invisible|2015年高考英语试卷（湖北）|Reading D
+involvement|involvement|2016年高考英语试卷（四川）|Cloze
+judgment|judgment|2023年高考英语上海（秋考）|Grammar
+jurisdiction|jurisdictions|2021年高考英语试卷（上海春考）|Cloze
+justify|justify|2024年高考英语试卷（北京卷）|Reading C question 28
+laborer|laborers|2023年高考英语浙江（1月）|Grammar
+laborious|laborious|2009年高考英语上海（秋考）|Reading D
+locally|locally|2022年高考英语试卷（浙江）|Reading B
+logic|logic|2021年高考英语试卷（上海春考）|Gapped reading
+logical|logical|2025年高考英语试卷（全国Ⅱ卷）|Reading D
+maintain|maintain|2024年高考英语试卷（新课标Ⅱ卷）|Reading C
+maintenance|maintenance|2025年高考英语试卷（浙江1月）|Reading C
+management|management|2025年高考英语试卷（全国Ⅱ卷）|Reading B
+manipulate|manipulating|2025年高考英语试卷（北京）|Gapped reading
+manual|manual|2018年高考英语试卷（天津）|Reading A
+manually|manually|2020年高考英语试卷（上海春考）|Reading B
+manufacture|manufacture|2021年高考英语试卷（上海春考）|Reading C
+manufacturer|manufacturers|2022年高考英语试卷（全国乙卷）|Reading D
+manuscript|manuscript|2024年高考英语试卷（新课标Ⅰ卷）|Gapped reading
+marine|marine|2019年高考英语北京（机考 无听力）|Reading D
+memorable|memorable|2019年高考英语试卷（江苏）|Reading A
+mentality|mentality|2015年高考英语试卷（新课标Ⅰ卷）|Gapped reading
+microbe|microbes|2018年高考英语北京（机考 无听力）|Reading C
+microorganism|microorganisms|2019年高考英语北京（机考 无听力）|Reading D
+minimal|minimal|2025年高考英语试卷（浙江1月）|Reading C
+minimize|minimize|2024年高考英语试卷（新课标Ⅱ卷）|Gapped reading
+minor|minor|2015年高考英语试卷（陕西）|Reading B
+mission|mission|2026年高考英语试卷（全国Ⅱ卷）|Gapped reading
+mobility|mobility|2025年高考英语试卷（全国Ⅰ卷）|Reading C
+motion|motion|2021年高考英语试卷（天津）|Writing prompt
+motivate|motivate|2024年高考英语北京（机考 无听力）|Reading D
+motive|motives|2023年高考英语上海（秋考）|Reading B
+multicultural|multicultural|2022年高考英语试卷（浙江）|Reading A
+multiple|multiple|2024年高考英语试卷（天津卷第一次）|Reading Passage 1
+nonsense|nonsense|2013年高考英语试卷（福建卷）|Reading D
+novelty|novelty|2023年高考英语试卷（北京卷）|Reading D
+objection|objection|2011年高考英语试卷（江苏卷）|Reading C
+observation|observation|2024年高考英语试卷（新课标Ⅰ卷）|Reading D
+observer|observer|2013年高考英语试卷（福建卷）|Reading E
+obviously|obviously|2023年高考英语试卷（全国甲卷）|Reading D
+occasion|occasion|2026年高考英语试卷（全国Ⅰ卷）|Grammar
+occasional|occasional|2022年高考英语天津（第二次）|Reading B
+occasionally|occasionally|2025年高考英语试卷（浙江1月）|Reading B
+occurrence|occurrence|2023年高考英语上海（秋考）|Reading C
+opposition|opposition|2023年高考英语试卷（全国甲卷）|Reading D question 14
+orderly|orderly|2023年高考英语浙江（1月）|Grammar
+participant|participant|2021年高考英语试卷（上海春考）|Reading A
+passion|passion|2025年高考英语试卷（北京）|Reading A
+passionate|passionate|2023年高考英语试卷（北京卷）|Reading A
+pedal|pedal|2021年高考英语试卷（上海春考）|Cloze
+perceive|perceive|2025年高考英语试卷（北京）|Reading D
+perfection|perfection|2026年高考英语试卷（全国Ⅱ卷）|Gapped reading
+phonetic|phonetics|2008年高考英语试卷（全国Ⅱ卷）|Reading B
+phonetics|phonetics|2008年高考英语试卷（全国Ⅱ卷）|Reading B
+photocopy|photocopies|2010年高考英语试卷（北京）|Reading B
+photographic|photographic|2024年高考英语试卷（新课标Ⅱ卷）|Reading A
+photography|photography|2024年高考英语试卷（新课标Ⅱ卷）|Reading A
+photosynthesis|photosynthesis|2012年高考英语试卷（四川卷）|Reading E
+pose|poses|2019年高考英语试卷（天津）|Reading D
+precisely|precisely|2022年高考英语试卷（全国乙卷）|Reading C
+precision|precision|2023年高考英语上海（秋考）|Reading C
+predictable|predictable|2012年高考英语试卷（北京卷）|Reading C
+prediction|prediction|2022年高考英语试卷（上海秋考）|Reading B
+prejudiced|prejudiced|2015年高考英语广东|Reading D question 43
+prescribe|prescribed|2010年高考英语湖南|Reading A
+preservation|preservation|2026年高考英语试卷（全国Ⅰ卷）|Gapped reading
+prevention|prevention|2021年高考英语北京（机考 无听力）|Grammar
+previously|previously|2025年高考英语试卷（全国Ⅰ卷）|Reading D
+proceed|proceed|2024年高考英语浙江（1月）|Reading C
+producer|producer|2022年高考英语试卷（新高考Ⅰ卷）|Reading B
+productive|productive|2022年高考英语试卷（浙江）|Gapped reading
+progressive|progressive|2023年高考英语试卷（全国甲卷）|Reading A
+promotion|promotion|2023年高考英语北京（机考 无听力）|Grammar
+propeller|propeller|2010年高考英语试卷（新课标Ⅱ卷）|Reading D
+proposal|proposal|2025年高考英语试卷（北京）|Writing prompt
+propose|propose|2022年高考英语试卷（北京）|Reading C
+prospect|prospect|2026年高考英语试卷（全国Ⅱ卷）|Gapped reading
+prospective|prospective|2022年高考英语试卷（上海秋考）|Grammar
+protest|protests|2014年高考英语试卷（安徽卷）|Cloze
+provoke|provoking|2026年高考英语试卷（全国Ⅰ卷）|Cloze
+pursue|pursue|2024年高考英语北京（机考 无听力）|Writing prompt
+pursuit|pursuit|2020年高考英语试卷（北京）|Reading D
+qualify|qualify|2015年高考英语试卷（上海）|Cloze
+reclaim|reclaimed|2026年高考英语试卷（全国Ⅱ卷）|Reading D question 35
+recognition|recognition|2025年高考英语试卷（北京）|Cloze
+recognizable|recognizable|2010年高考英语湖南|Reading C
+reconstruct|reconstructing|2020年高考英语试卷（北京）|Reading C
+reconstruction|reconstruction|2016年高考英语试卷（江苏）|Reading C
+reduction|reduction|2024年高考英语试卷（新课标Ⅱ卷）|Reading C
+refine|refining|2023年高考英语上海（秋考）|Reading C
+reflection|reflection|2024年高考英语试卷（新课标Ⅰ卷）|Reading C
+reflective|reflective|2019年高考英语试卷（新课标Ⅲ卷）|Cloze
+refund|refund|2023年高考英语浙江（1月）|Reading A
+rejection|rejection|2023年高考英语试卷（北京卷）|Reading B
+relocate|relocate|2022年高考英语天津（第二次）|Reading B
+remembrance|remembrance|2008年高考英语试卷（北京）|Reading C
+removal|removal|2024年高考英语试卷（新课标Ⅰ卷）|Reading A
+replenish|replenishing|2013年高考英语试卷（湖南卷）|Reading C
+resent|resent|2015年高考英语试卷（浙江）|Reading D
+resistance|resistance|2017年高考英语试卷（北京）|Reading C
+respectful|respectful|2017年高考英语试卷（新课标Ⅱ卷）|Reading B
+respiratory|respiratory|2026年高考英语试卷（全国Ⅰ卷）|Reading C
+restrictive|restrictive|2025年高考英语试卷（浙江1月）|Reading B
+resume|resume|2016年高考英语新课标Ⅰ卷|Writing prompt
+retain|retain|2024年高考英语试卷（新课标Ⅰ卷）|Reading C
+reverse|reverse|2015年高考英语上海（秋考）|Grammar
+revise|revise|2022年高考英语试卷（新高考Ⅱ卷）|Gapped reading
+revive|revive|2020年高考英语试卷（上海春考）|Reading C question 66
+revolutionary|revolutionary|2019年高考英语试卷（江苏）|Reading C
+revolve|revolves|2026年高考英语试卷（全国Ⅰ卷）|Cloze
+script|script|2019年高考英语试卷（天津）|Reading A
+secondary|secondary|2024年高考英语试卷（北京卷）|Reading B
+sensation|sensation|2013年高考英语试卷（北京卷）|Reading D
+sensible|sensible|2013年高考英语试卷（湖北卷）|Cloze options 38
+sensitivity|sensitivity|2013年高考英语试卷（安徽卷）|Cloze
+sensory|sensory|2024年高考英语北京（机考 无听力）|Reading C
+sentiment|sentiment|2011年高考英语试卷（山东卷）|Reading A
+sequence|sequence|2023年高考英语上海（秋考）|Reading B
+signboard|signboard|2013年高考英语试卷（湖南卷）|Reading C
+significant|significant|2025年高考英语试卷（全国Ⅱ卷）|Reading A
+signpost|signposted|2015年高考英语试卷（江苏）|Reading A
+similarity|similarity|2024年高考英语试卷（北京卷）|Reading D
+similarly|similarly|2025年高考英语试卷（浙江1月）|Reading D
+simplicity|simplicity|2023年高考英语试卷（全国甲卷）|Reading C
+simulate|simulated|2018年高考英语北京（机考 无听力）|Reading B
+simulation|simulation|2024年高考英语试卷（北京卷）|Reading C
+simultaneous|simultaneous|2021年高考英语试卷（上海春考）|Reading B
+simultaneously|simultaneously|2021年高考英语试卷（上海春考）|Reading B
+solely|solely|2020年高考英语试卷（上海春考）|Cloze
+solitude|solitude|2023年高考英语试卷（新课标Ⅰ卷）|Reading C
+solo|solo|2024年高考英语浙江（1月）|Grammar
+specialize|specialize|2013年高考英语试卷（浙江卷）|Reading A
+specially|specially|2022年高考英语试卷（北京）|Reading A
+species|species|2026年高考英语试卷（全国Ⅰ卷）|Reading C
+specifically|specifically|2024年高考英语试卷（新课标Ⅱ卷）|Reading C
+specification|specifications|2025年高考英语试卷（全国Ⅰ卷）|Reading B
+specify|specify|2023年高考英语浙江（1月）|Reading C
+specimen|specimen|2013年高考英语试卷（江苏卷）|Reading C
+stability|stability|2023年高考英语试卷（北京卷）|Reading C
+stationary|stationary|2010年高考英语上海（秋考）|Cloze
+strictly|strictly|2017年高考英语试卷（天津）|Reading D
+structure|structure|2024年高考英语试卷（新课标Ⅰ卷）|Grammar
+submission|submission|2011年高考英语试卷（北京卷）|Reading B
+subordinate|subordinate|2009年高考英语试卷（湖南）|Reading C
+subscriber|subscribers|2020年高考英语试卷（北京）|Reading A
+subscription|subscription|2020年高考英语试卷（北京）|Reading A
+subsequent|subsequent|2022年高考英语试卷（上海秋考）|Reading A
+supplement|supplement|2023年高考英语上海（秋考）|Reading C question 66
+supporter|supporter|2021年高考英语试卷（新高考Ⅱ卷）|Reading C
+supposed|supposed|2018年高考英语试卷（新课标Ⅱ卷）|Cloze
+survivor|survivors|2016年高考英语北京|Reading B
+suspend|suspending|2026年高考英语试卷（全国Ⅰ卷）|Reading C question 29
+suspicion|suspicion|2025年高考英语试卷（北京）|Cloze
+suspicious|suspicious|2019年高考英语北京（机考 无听力）|Grammar
+sustain|sustain|2025年高考英语试卷（全国Ⅱ卷）|Reading C
+sustainable|sustainable|2025年高考英语试卷（北京）|Grammar
+tactile|tactile|2022年高考英语试卷（浙江）|Grammar
+tangible|tangible|2014年高考英语试卷（安徽卷）|Reading C
+telecom|telecom|2019年高考英语北京（机考 无听力）|Reading C
+telecommunication|telecommunication|2008年高考英语山东|Reading B
+telecommunications|telecommunications|2010年高考英语上海（秋考）|Reading C
+tempo|tempo|2021年高考英语北京（机考 无听力）|Gapped reading
+temporal|temporal|2015年高考英语试卷（福建）|Reading E question 73
+temporarily|temporarily|2016年高考英语北京|Reading B
+terrain|terrains|2023年高考英语上海（秋考）|Reading A
+territory|territory|2016年高考英语试卷（江苏）|Reading B
+textile|textile|2015年高考英语试卷（湖北）|Reading C
+texture|texture|2021年高考英语试卷（新高考Ⅱ卷）|Reading D
+thermostat|thermostat|2014年高考英语试卷（湖南卷）|Reading C
+torture|torture|2021年高考英语试卷（上海春考）|Reading A question 4
+transfer|transfer|2017年高考英语试卷（新课标Ⅲ卷）|Cloze
+transformation|transformation|2021年高考英语试卷（上海春考）|Reading C
+transmission|transmission|2020年高考英语试卷（新课标Ⅰ卷）|Reading D
+transmit|transmit|2020年高考英语试卷（新课标Ⅰ卷）|Reading D question 34
+transportation|transportation|2026年高考英语试卷（全国Ⅰ卷）|Reading A
+tribute|tribute|2022年高考英语试卷（全国甲卷）|Grammar
+uncertainty|uncertainty|2026年高考英语试卷（全国Ⅱ卷）|Reading C
+undergraduate|undergraduate|2026年高考英语试卷（全国Ⅱ卷）|Cloze
+unequal|unequal|2014年高考英语试卷（湖北卷）|Reading B
+unpredictable|unpredictable|2024年高考英语试卷（全国甲卷）|Reading D
+urbanization|urbanization|2013年高考英语试卷（北京卷）|Gapped reading
+vacancy|vacancy|2023年高考英语试卷（天津卷第二次）|Reading A question 36
+vacuum|vacuum|2022年高考英语试卷（上海秋考）|Reading C
+validity|validity|2021年高考英语北京（机考 无听力）|Gapped reading
+vanish|vanished|2023年高考英语上海（秋考）|Reading A
+variable|variables|2023年高考英语上海（秋考）|Reading C
+variation|variation|2023年高考英语试卷（全国乙卷）|Reading B
+varied|varied|2014年高考英语试卷（重庆卷）|Reading B
+vary|vary|2026年高考英语试卷（全国Ⅰ卷）|Grammar
+venue|venue|2026年高考英语试卷（全国Ⅰ卷）|Reading A
+verse|versed|2010年高考英语试卷（山东）|Reading C
+victor|victor|2015年高考英语上海（秋考）|Reading B
+victorious|victorious|2013年高考英语试卷（浙江卷）|Reading D
+viewpoint|viewpoint|2024年高考英语北京（机考 无听力）|Gapped reading
+visible|visible|2026年高考英语试卷（全国Ⅰ卷）|Gapped reading
+vision|vision|2023年高考英语北京（机考 无听力）|Reading C
+vitality|vitality|2019年高考英语试卷（天津）|Reading D
+vividly|vividly|2022年高考英语试卷（上海秋考）|Writing prompt
+vocal|vocal|2014年高考英语试卷（上海卷）|Cloze
+volume|volume|2024年高考英语试卷（新课标Ⅰ卷）|Gapped reading

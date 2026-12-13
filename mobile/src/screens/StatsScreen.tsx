@@ -383,7 +383,18 @@ export function StatsScreen({
       <View style={styles.twoColRow}>
         <ObsidianCard palette={palette} style={styles.halfCard}>
           <Text style={[styles.cardTitle, { color: palette.textPrimary }]}>五维能力雷达</Text>
-          <View style={{ alignItems: 'center' }}>
+          {stats.radar.vocabulary === 0 &&
+          stats.radar.phrases === 0 &&
+          stats.radar.confusables === 0 &&
+          stats.radar.snapMastery === 0 &&
+          stats.radar.responseSpeed === 0 ? (
+            <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center', paddingVertical: 28 }}>
+              <Text style={{ color: palette.textMuted, fontSize: 12.5, textAlign: 'center', lineHeight: 19 }}>
+                暂无数据{'\n'}完成首次学习后自动生成能力画像
+              </Text>
+            </View>
+          ) : (
+            <View style={{ alignItems: 'center' }}>
             <Svg width={140} height={140}>
               {[0.35, 0.68, 1].map((ratio, rIdx) => {
                 const pts = radarAxes
@@ -428,7 +439,8 @@ export function StatsScreen({
                 );
               })}
             </Svg>
-          </View>
+            </View>
+          )}
         </ObsidianCard>
 
         <ObsidianCard palette={palette} style={[styles.halfCard, { justifyContent: 'space-between' }]}>

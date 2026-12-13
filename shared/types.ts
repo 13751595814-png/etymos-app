@@ -405,6 +405,8 @@ export interface VaultSnapshot {
   dailyHistory: Record<string, Partial<DailyReviewSession>>;
   aiCache: Record<string, { value: string; updatedAt: string }>;
   tokenUsage: AITokenUsage;
+  customWords?: WordEntry[];
+  confusableMistakes?: Record<string, number>;
 }
 
 export interface DiffSegment {

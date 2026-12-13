@@ -267,7 +267,7 @@ test('review API persists denominator and queue across requests, then counts bon
 });
 
 test('snap CRUD, redo and vault restore validate before committing and mask preferences', async t => {
-  const { call, statePath } = await api(t);
+  const { call, dataDir, statePath } = await api(t);
   const created = await call<{ snap: ErrorSnapRecord }>('/snaps', 'POST', {
     questionType: 'grammar', ocrText: 'I ___ there yesterday.', analysisMarkdown: 'Check the past tense.',
     extractedVocab: [{ term: 'yesterday', posOrType: 'adv.', meaning: '昨天' }], tags: ['tense'], imageUri: 'snap/one.jpg',
@@ -305,6 +305,11 @@ test('snap CRUD, redo and vault restore validate before committing and mask pref
   const state = JSON.parse(await readFile(statePath, 'utf8'));
   assert.equal(state.snaps.length, 1);
   assert.deepEqual(await call('/vault/export'), vault);
+  const customWords = [{ ...createCurriculum(dataDir).read().words[0], id: 'custom-test-word', source: 'custom' as const }];
+  const confusableMistakes = { 'confusable-001': 2 };
+  await call('/vault/import', 'POST', { ...vault, customWords, confusableMistakes });
+  assert.deepEqual(await call('/vault/export'), { ...vault, customWords, confusableMistakes });
+  await call('/vault/import', 'POST', { ...vault, confusableMistakes: { 'confusable-001': -1 } }, 400);
 });
 
 test('sensitive routes enforce the API token configuration', async t => {

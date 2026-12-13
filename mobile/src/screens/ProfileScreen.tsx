@@ -66,6 +66,7 @@ export function ProfileScreen({ topInset }: { topInset: number }) {
     testAIConnection,
     exportVaultSnapshot,
     importVaultSnapshot,
+    resetAllProgress,
   } = useApp();
 
   const [revealKey, setRevealKey] = useState(false);
@@ -284,6 +285,26 @@ export function ProfileScreen({ topInset }: { topInset: number }) {
             />
           )}
         </ObsidianCard>
+
+        <Pressable
+          onPress={() => {
+            triggerLight();
+            resetAllProgress();
+            setVaultStatus('已清空所有闯关进度、复习记录与错题（保留 AI 与主题配置）');
+          }}
+          style={[
+            styles.vaultBtn,
+            {
+              backgroundColor: 'rgba(244, 63, 94, 0.10)',
+              borderWidth: 1,
+              borderColor: 'rgba(244, 63, 94, 0.35)',
+            },
+          ]}
+        >
+          <Text style={{ color: palette.danger, fontSize: 12.5, fontWeight: '600' }}>
+            清空学习进度（重新开始）
+          </Text>
+        </Pressable>
 
         {storageError && (
           <Text style={{ color: palette.danger, fontSize: 12, fontWeight: '600' }}>

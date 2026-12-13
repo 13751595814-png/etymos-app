@@ -14,7 +14,8 @@ import Animated, {
   withSpring,
   withTiming,
 } from 'react-native-reanimated';
-import { Gesture, GestureDetector } from 'react-native-gesture-handler';
+import { Gesture, GestureDetector, GestureHandlerRootView } from 'react-native-gesture-handler';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import {
   ArrowLeft,
   ArrowRight,
@@ -69,6 +70,7 @@ export function DailyReviewModal({
   const [storyTooltipWord, setStoryTooltipWord] = useState<WordEntry | null>(null);
   const [ambientPlaying, setAmbientPlaying] = useState(false);
 
+  const insets = useSafeAreaInsets();
   const cardShownAtRef = useRef<number>(Date.now());
   const ambientTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const clearRippleScale = useSharedValue(0.6);
@@ -155,27 +157,38 @@ export function DailyReviewModal({
 
   const cardPanGesture = Gesture.Pan()
     .onUpdate((e) => {
+      'worklet';
       panX.value = e.translationX;
       panY.value = Math.min(20, e.translationY);
     })
     .onEnd((e) => {
+      'worklet';
       if (e.translationX > 95) {
-        panX.value = withTiming(360, { duration: 160 }, () => {
-          panX.value = 0;
-          panY.value = 0;
-          runOnJS(handleGrade)('good');
+        panX.value = withTiming(360, { duration: 160 }, (done) => {
+          'worklet';
+          if (done) {
+            panX.value = 0;
+            panY.value = 0;
+            runOnJS(handleGrade)('good');
+          }
         });
       } else if (e.translationX < -95) {
-        panX.value = withTiming(-360, { duration: 160 }, () => {
-          panX.value = 0;
-          panY.value = 0;
-          runOnJS(handleGrade)('again');
+        panX.value = withTiming(-360, { duration: 160 }, (done) => {
+          'worklet';
+          if (done) {
+            panX.value = 0;
+            panY.value = 0;
+            runOnJS(handleGrade)('again');
+          }
         });
       } else if (e.translationY < -85) {
-        panY.value = withTiming(-320, { duration: 160 }, () => {
-          panX.value = 0;
-          panY.value = 0;
-          runOnJS(handleGrade)('hard');
+        panY.value = withTiming(-320, { duration: 160 }, (done) => {
+          'worklet';
+          if (done) {
+            panX.value = 0;
+            panY.value = 0;
+            runOnJS(handleGrade)('hard');
+          }
         });
       } else {
         panX.value = withSpring(0, SPRING.standard);
@@ -262,7 +275,8 @@ export function DailyReviewModal({
 
   return (
     <Modal visible={visible} animationType="slide" presentationStyle="fullScreen" onRequestClose={handleClose}>
-      <View style={[styles.root, { backgroundColor: palette.bgCanvas }]}>
+      <GestureHandlerRootView style={{ flex: 1, backgroundColor: palette.bgCanvas }}>
+      <View style={[styles.root, { backgroundColor: palette.bgCanvas, paddingTop: Math.max(insets.top + 8, 52) }]}>
         {/* Top 3pt Luminous Progress Bar directly below Dynamic Island */}
         <View style={[styles.topProgressTrack, { backgroundColor: palette.trackLocked }]}>
           <View style={[styles.topProgressFill, { width: `${pct}%`, backgroundColor: palette.accentSecondary }]} />
@@ -303,7 +317,7 @@ export function DailyReviewModal({
               已巩固 {dailySession.passedCount}
             </Text>
             <Text style={[styles.segLegend, { color: palette.warning }]}>
-              回炉中 {dailySession.relearningCount}
+              需要再练 {dailySession.relearningCount}
             </Text>
             <Text style={[styles.segLegend, { color: palette.textMuted }]}>
               待复习 {dailySession.remainingCount}
@@ -311,7 +325,23 @@ export function DailyReviewModal({
           </View>
         </View>
 
-        {isDailyClear ? (
+        {dailySession.lockedTotal === 0 && dailySession.queue.length === 0 ? (
+          <View style={{ flex: 1, padding: 20, justifyContent: 'center', alignItems: 'center' }}>
+            <ObsidianCard palette={palette} active style={{ width: '100%', alignItems: 'center', gap: 14, paddingVertical: 28 }}>
+              <CheckCircle2 size={36} color={palette.accentPrimary} strokeWidth={1.8} />
+              <Text style={[styles.clearHeading, { color: palette.textPrimary }]}>今日暂无待复习词条</Text>
+              <Text style={[styles.clearSub, { color: palette.textSecondary, textAlign: 'center', lineHeight: 20 }]}>
+                你还没有积累到期旧词。先回「闯关」完成 Unit 01 词根星轨学习，系统将按智能间隔复习自动安排每日复习。
+              </Text>
+              <Pressable
+                onPress={handleClose}
+                style={[styles.primaryBtn, { backgroundColor: palette.accentPrimary, width: '100%' }]}
+              >
+                <Text style={[styles.primaryBtnText, { color: palette.onAccentPrimary }]}>返回词根星轨开始学习</Text>
+              </Pressable>
+            </ObsidianCard>
+          </View>
+        ) : isDailyClear ? (
           /* 100% DAILY CLEAR CONVERGENCE + AI CONTEXT STORY */
           <ScrollView contentContainerStyle={styles.clearContainer} showsVerticalScrollIndicator={false}>
             <View style={styles.rippleStage}>
@@ -437,7 +467,7 @@ export function DailyReviewModal({
               ]}
             >
               <Text style={{ color: palette.textPrimary, fontWeight: '600', fontSize: 14 }}>
-                100% 后强化薄弱词（+额外巩固）
+                再练薄弱词（+额外巩固）
               </Text>
             </Pressable>
           </ScrollView>
@@ -615,6 +645,7 @@ export function DailyReviewModal({
           </View>
         )}
       </View>
+      </GestureHandlerRootView>
     </Modal>
   );
 }

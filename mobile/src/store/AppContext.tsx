@@ -43,7 +43,27 @@ import { loadLocalCurriculum } from '@/data/curriculumLoader';
 import { getPalette, type ThemePalette } from '@/theme/tokens';
 import { setHapticsEnabled } from '@/utils/haptics';
 
-const STORAGE_KEY = '@etymos/state/v2';
+const STORAGE_KEY = '@etymos/state/v3';
+const EXTRAS_STORAGE_KEY = '@etymos/extras/v3';
+
+interface LocalExtras {
+  customWords: WordEntry[];
+  nodeCheckpoints: Record<string, number>;
+  confusableMistakes: Record<string, number>;
+  confusableAttempts: { total: number; correct: number };
+  learnedTodayDate: string;
+  learnedTodayIds: string[];
+  dailySnapshots: Record<string, { mastered: number; fading: number }>;
+}
+
+function isWordMastered(state: ReviewCardState, today: string): boolean {
+  return (
+    state.todayStatus === 'passed' &&
+    state.dueDate > today &&
+    state.reps > 0 &&
+    state.stability >= 1.5
+  );
+}
 
 export const BUILTIN_AI_PROMPTS: Record<AIPromptKey, string> = DEFAULT_AI_PROMPTS;
 
@@ -124,39 +144,7 @@ function defaultPreferences(): UserPreferences {
   };
 }
 
-function seedInitialReviewStates(words: WordEntry[]): ReviewCardState[] {
-  const today = todayKey();
-  const sample = words.slice(0, 24);
-  return sample.map((w, i) => {
-    const dueOffset = i < 12 ? 0 : i < 16 ? 1 : i < 20 ? 2 : 4;
-    return {
-      wordId: w.id,
-      stability: Number((1.5 + (i % 6) * 1.2).toFixed(2)),
-      difficulty: Number((4.6 + (i % 4) * 0.6).toFixed(2)),
-      reps: 1 + (i % 4),
-      lapses: i % 5 === 0 ? 2 : 0,
-      dueDate: fsrsAddDays(today, dueOffset),
-      lastReviewedAt: `${fsrsAddDays(today, -(1 + (i % 5)))}T08:00:00.000Z`,
-      lastIntervalDays: 1 + (i % 5),
-      todayStatus: dueOffset === 0 ? 'pending' : undefined,
-    };
-  });
-}
-
-function seedInitialUnitProgress(units: RootUnit[]): UnitProgressSummary[] {
-  if (units.length === 0) return [];
-  const u0 = units[0];
-  return [
-    {
-      unitId: u0.id,
-      completedNodes: ['intro', 'core'],
-      masteredWords: Math.min(u0.wordIds.length, 8),
-      totalWords: u0.wordIds.length,
-      dueWordsCount: 0,
-      isDecayWarning: false,
-    },
-  ];
-}
+// Fresh accounts start completely clean (0 passed nodes, 0 review records)
 
 function validateAndMergePreferences(raw: unknown): { ok: true; value: UserPreferences } | { ok: false; error: string } {
   if (!raw || typeof raw !== 'object') {
@@ -515,9 +503,15 @@ export interface AppContextValue {
   aiCache: Record<string, { value: string; updatedAt: string }>;
   tokenUsage: AITokenUsage;
   backendOnline: boolean;
+  nodeCheckpoints: Record<string, number>;
+  confusableMistakes: Record<string, number>;
+  remainingNewQuota: number;
 
   submitReviewCard: (wordId: string, grade: ReviewGrade, responseMs: number) => void;
   recordStudyGrade: (wordId: string, grade: ReviewGrade) => void;
+  saveNodeCheckpoint: (unitId: string, node: NodeType, index: number) => void;
+  clearNodeCheckpoint: (unitId: string, node: NodeType) => void;
+  recordConfusableAttempt: (groupId: string, correct: boolean) => void;
   startBonusConsolidation: () => void;
   completeUnitNode: (unitId: string, node: NodeType) => void;
   enqueueWordForReview: (wordId: string, snapId?: string) => void;
@@ -559,6 +553,7 @@ export interface AppContextValue {
   toggleThemeWithReveal: () => void;
   exportVaultSnapshot: () => VaultSnapshot;
   importVaultSnapshot: (rawJson: string) => { ok: boolean; message: string };
+  resetAllProgress: () => void;
 }
 
 const AppContext = createContext<AppContextValue | null>(null);
@@ -593,6 +588,18 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   });
   const [backendOnline, setBackendOnline] = useState(false);
   const [revealThemeFlash, setRevealThemeFlash] = useState({ active: false, color: '#F4F4F5' });
+  const [nodeCheckpoints, setNodeCheckpoints] = useState<Record<string, number>>({});
+  const [confusableMistakes, setConfusableMistakes] = useState<Record<string, number>>({});
+  const [confusableAttempts, setConfusableAttempts] = useState<{ total: number; correct: number }>({
+    total: 0,
+    correct: 0,
+  });
+  const [learnedTodayIds, setLearnedTodayIds] = useState<string[]>([]);
+  const [dailySnapshots, setDailySnapshots] = useState<
+    Record<string, { mastered: number; fading: number }>
+  >({});
+
+  const remainingNewQuota = Math.max(0, preferences.dailyNewTarget - learnedTodayIds.length);
 
   const allWords = useMemo(() => [...words, ...customWords], [words, customWords]);
 
@@ -618,12 +625,12 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         isDecayWarning: false,
       };
       const masteredReal = reviewStates.filter(
-        (s) => u.wordIds.includes(s.wordId) && s.reps > 0 && s.dueDate > today
+        (s) => u.wordIds.includes(s.wordId) && isWordMastered(s, today)
       ).length;
       map[u.id] = {
         ...base,
         totalWords: u.wordIds.length,
-        masteredWords: Math.max(base.masteredWords, masteredReal),
+        masteredWords: masteredReal,
         dueWordsCount: decay.dueCount,
         isDecayWarning: base.completedNodes.length > 0 && decay.isDecayWarning,
       };
@@ -652,11 +659,19 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       let loadedBoss = bundle.bossQuizzes;
 
       let restored: VaultSnapshot | null = null;
+      let restoredExtras: Partial<LocalExtras> | null = null;
       try {
-        const raw = await AsyncStorage.getItem(STORAGE_KEY);
+        const [raw, rawExtras] = await Promise.all([
+          AsyncStorage.getItem(STORAGE_KEY),
+          AsyncStorage.getItem(EXTRAS_STORAGE_KEY),
+        ]);
         if (raw) {
           const check = validateVaultSnapshot(JSON.parse(raw));
           if (check.ok) restored = check.snapshot;
+        }
+        if (rawExtras) {
+          const parsedEx = JSON.parse(rawExtras);
+          if (parsedEx && typeof parsedEx === 'object') restoredExtras = parsedEx;
         }
       } catch {
         if (active) setStorageError('读取本地持久化数据失败，已回退到安全默认状态');
@@ -707,10 +722,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       setBossQuizzes(loadedBoss);
       setPreferences(mergedPrefs);
 
-      const initialStates =
-        restored && restored.reviewStates.length > 0
-          ? restored.reviewStates
-          : seedInitialReviewStates(loadedWords);
+      const initialStates = restored?.reviewStates ?? [];
       setReviewStates(initialStates);
 
       const today = todayKey();
@@ -724,14 +736,36 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       setDailySession(session);
 
       if (restored?.dailyHistory) setDailyHistory(restored.dailyHistory);
-      setUnitProgressList(
-        restored && restored.unitProgress.length > 0
-          ? restored.unitProgress
-          : seedInitialUnitProgress(loadedUnits)
-      );
+      setUnitProgressList(restored?.unitProgress ?? []);
       if (restored?.snaps) setSnaps(restored.snaps);
       if (restored?.aiCache) setAiCache(restored.aiCache);
       if (restored?.tokenUsage) setTokenUsage(restored.tokenUsage);
+
+      const snapCustom = (restored as (VaultSnapshot & { customWords?: WordEntry[] }) | null)?.customWords;
+      if (Array.isArray(restoredExtras?.customWords)) setCustomWords(restoredExtras.customWords);
+      else if (Array.isArray(snapCustom)) setCustomWords(snapCustom);
+
+      if (restoredExtras?.nodeCheckpoints && typeof restoredExtras.nodeCheckpoints === 'object') {
+        setNodeCheckpoints(restoredExtras.nodeCheckpoints);
+      }
+      if (restoredExtras?.confusableMistakes && typeof restoredExtras.confusableMistakes === 'object') {
+        setConfusableMistakes(restoredExtras.confusableMistakes);
+      }
+      if (
+        restoredExtras?.confusableAttempts &&
+        typeof restoredExtras.confusableAttempts.total === 'number'
+      ) {
+        setConfusableAttempts(restoredExtras.confusableAttempts);
+      }
+      if (
+        restoredExtras?.learnedTodayDate === today &&
+        Array.isArray(restoredExtras.learnedTodayIds)
+      ) {
+        setLearnedTodayIds(restoredExtras.learnedTodayIds);
+      }
+      if (restoredExtras?.dailySnapshots && typeof restoredExtras.dailySnapshots === 'object') {
+        setDailySnapshots(restoredExtras.dailySnapshots);
+      }
 
       setReady(true);
     })();
@@ -740,11 +774,22 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
-  // Persist local state (preserving full multi-day dailyHistory)
+  // Persist local state (preserving multi-day history + customWords + checkpoints + confusable stats)
   useEffect(() => {
     if (!ready) return;
+    const today = todayKey();
+    const masteredNow = reviewStates.filter((s) => isWordMastered(s, today)).length;
+    const fadingNow = reviewStates.filter((s) => s.dueDate <= today || s.todayStatus === 'relearning').length;
+    const nextSnapshots =
+      masteredNow > 0 || fadingNow > 0 || dailySession.passedCount > 0 || dailySession.newLearnedToday > 0
+        ? { ...dailySnapshots, [today]: { mastered: masteredNow, fading: fadingNow } }
+        : dailySnapshots;
+
     const nextHistory = { ...dailyHistory, [dailySession.dateKey]: dailySession };
-    const payload: VaultSnapshot = {
+    const payload: VaultSnapshot & {
+      customWords?: WordEntry[];
+      confusableMistakes?: Record<string, number>;
+    } = {
       version: '1.0.0',
       exportedAt: new Date().toISOString(),
       app: 'etymos-ios',
@@ -755,11 +800,41 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       dailyHistory: nextHistory,
       aiCache,
       tokenUsage,
+      customWords,
+      confusableMistakes,
     };
-    AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(payload))
+    const extras: LocalExtras = {
+      customWords,
+      nodeCheckpoints,
+      confusableMistakes,
+      confusableAttempts,
+      learnedTodayDate: today,
+      learnedTodayIds,
+      dailySnapshots: nextSnapshots,
+    };
+    Promise.all([
+      AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(payload)),
+      AsyncStorage.setItem(EXTRAS_STORAGE_KEY, JSON.stringify(extras)),
+    ])
       .then(() => setStorageError(null))
       .catch(() => setStorageError('本地保存失败：存储空间可能已满，请立即导出数据快照'));
-  }, [ready, preferences, reviewStates, unitProgressList, snaps, dailySession, dailyHistory, aiCache, tokenUsage]);
+  }, [
+    ready,
+    preferences,
+    reviewStates,
+    unitProgressList,
+    snaps,
+    dailySession,
+    dailyHistory,
+    aiCache,
+    tokenUsage,
+    customWords,
+    nodeCheckpoints,
+    confusableMistakes,
+    confusableAttempts,
+    learnedTodayIds,
+    dailySnapshots,
+  ]);
 
   // Submit review card using exact shared/fsrs.ts implementation
   const submitReviewCard = useCallback(
@@ -788,22 +863,60 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     [reviewStates, dailySession]
   );
 
-  // Persist individual study grades during flashcard unit learning (P1 #7)
+  // Persist individual study grades during flashcard unit learning — NEVER mark 'again'/'hard' as mastered, deduplicate newLearnedToday
   const recordStudyGrade = useCallback((wordId: string, grade: ReviewGrade) => {
     const today = todayKey();
     setReviewStates((prev) => {
       const idx = prev.findIndex((s) => s.wordId === wordId);
       const base = idx >= 0 ? prev[idx] : createReviewCard(wordId, today);
       const nextCard = scheduleReview(base, grade, today);
-      // Newly learned words enter tomorrow's pool so today's locked denominator never inflates
-      if (idx < 0 && grade === 'good') {
-        nextCard.dueDate = fsrsAddDays(today, Math.max(1, nextCard.lastIntervalDays));
-      } else if (idx < 0) {
-        nextCard.dueDate = fsrsAddDays(today, 1);
+      // Newly learned words enter tomorrow's pool so today's locked denominator never inflates,
+      // while 'again'/'hard' stay todayStatus='relearning' (never counted as mastered!)
+      if (idx < 0) {
+        if (grade === 'good') {
+          nextCard.dueDate = fsrsAddDays(today, Math.max(1, nextCard.lastIntervalDays));
+          nextCard.todayStatus = 'passed';
+        } else {
+          nextCard.dueDate = fsrsAddDays(today, 1);
+          nextCard.stability = Math.min(nextCard.stability, 1.0);
+          nextCard.todayStatus = 'relearning';
+        }
       }
       if (idx >= 0) return prev.map((s, i) => (i === idx ? nextCard : s));
       return [...prev, nextCard];
     });
+
+    setLearnedTodayIds((prev) => {
+      if (prev.includes(wordId)) return prev;
+      const next = [...prev, wordId];
+      setDailySession((sess) => ({ ...sess, newLearnedToday: next.length }));
+      return next;
+    });
+  }, []);
+
+  const saveNodeCheckpoint = useCallback((unitId: string, node: NodeType, idx: number) => {
+    setNodeCheckpoints((prev) => ({ ...prev, [`${unitId}:${node}`]: Math.max(0, idx) }));
+  }, []);
+
+  const clearNodeCheckpoint = useCallback((unitId: string, node: NodeType) => {
+    setNodeCheckpoints((prev) => {
+      const copy = { ...prev };
+      delete copy[`${unitId}:${node}`];
+      return copy;
+    });
+  }, []);
+
+  const recordConfusableAttempt = useCallback((groupId: string, correct: boolean) => {
+    setConfusableAttempts((prev) => ({
+      total: prev.total + 1,
+      correct: prev.correct + (correct ? 1 : 0),
+    }));
+    if (!correct) {
+      setConfusableMistakes((prev) => ({
+        ...prev,
+        [groupId]: (prev[groupId] ?? 0) + 1,
+      }));
+    }
   }, []);
 
   const startBonusConsolidation = useCallback(() => {
@@ -842,37 +955,14 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         return idx >= 0 ? prev.map((u, i) => (i === idx ? updated : u)) : [...prev, updated];
       });
 
-      if ((node === 'core' || node === 'deep') && unit) {
-        const tomorrow = fsrsAddDays(todayKey(), 1);
-        const unitWords = unit.wordIds
-          .map((id) => wordsMap[id])
-          .filter(Boolean)
-          .filter((w) =>
-            node === 'core' ? w.difficulty === '基础高频' : w.difficulty === '进阶引申'
-          );
-        setReviewStates((prev) => {
-          const existingIds = new Set(prev.map((s) => s.wordId));
-          const added: ReviewCardState[] = [];
-          for (const w of unitWords) {
-            if (!existingIds.has(w.id)) {
-              added.push({
-                ...createReviewCard(w.id, tomorrow),
-                stability: 1.5,
-                reps: 1,
-                lastReviewedAt: new Date().toISOString(),
-                lastIntervalDays: 1,
-              });
-            }
-          }
-          return added.length > 0 ? [...prev, ...added] : prev;
-        });
-        setDailySession((prev) => ({
-          ...prev,
-          newLearnedToday: prev.newLearnedToday + unitWords.length,
-        }));
-      }
+      // Clear resume checkpoint when node finishes; individual grades were already recorded per card
+      setNodeCheckpoints((prev) => {
+        const copy = { ...prev };
+        delete copy[`${unitId}:${node}`];
+        return copy;
+      });
     },
-    [units, wordsMap]
+    [units]
   );
 
   const enqueueWordForReview = useCallback((wordId: string, snapId?: string) => {
@@ -1460,8 +1550,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       dailyHistory: { ...dailyHistory, [dailySession.dateKey]: dailySession },
       aiCache,
       tokenUsage,
-    };
-  }, [preferences, reviewStates, unitProgressList, snaps, dailyHistory, dailySession, aiCache, tokenUsage]);
+      customWords,
+      confusableMistakes,
+    } as VaultSnapshot;
+  }, [preferences, reviewStates, unitProgressList, snaps, dailyHistory, dailySession, aiCache, tokenUsage, customWords, confusableMistakes]);
 
   // P0 #4: Strict full schema validation & rollback-safe snapshot restore
   const importVaultSnapshot = useCallback((rawJson: string) => {
@@ -1503,6 +1595,17 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       setDailyHistory(snap.dailyHistory);
       setAiCache(snap.aiCache);
       setTokenUsage(snap.tokenUsage);
+      const rawExtra = parsed as Record<string, unknown>;
+      if (Array.isArray(rawExtra.customWords)) {
+        const validCustom = rawExtra.customWords.filter(
+          (w): w is WordEntry =>
+            Boolean(w && typeof w === 'object' && typeof (w as WordEntry).id === 'string' && typeof (w as WordEntry).spelling === 'string')
+        );
+        setCustomWords(validCustom);
+      }
+      if (rawExtra.confusableMistakes && typeof rawExtra.confusableMistakes === 'object' && !Array.isArray(rawExtra.confusableMistakes)) {
+        setConfusableMistakes(rawExtra.confusableMistakes as Record<string, number>);
+      }
 
       const today = todayKey();
       const due = snap.reviewStates
@@ -1538,15 +1641,19 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       heatmap.push({ date, count, minutes, level });
     }
 
-    const totalMastered = reviewStates.filter((s) => s.reps > 0 && s.dueDate > today).length;
-    const fadingNow = reviewStates.filter((s) => s.dueDate <= today).length;
+    const totalMastered = reviewStates.filter((s) => isWordMastered(s, today)).length;
+    const fadingNow = reviewStates.filter(
+      (s) => s.dueDate <= today || s.todayStatus === 'relearning'
+    ).length;
 
+    // 100% real historical snapshots — NEVER backward-extrapolate past days
     const retentionCurve: RetentionPoint[] = [];
     for (let i = 13; i >= 0; i--) {
       const date = fsrsAddDays(today, -i);
       const rec = historyMap[date];
-      const mastered = i === 0 ? totalMastered : Math.max(0, totalMastered - i);
-      const fading = i === 0 ? fadingNow : Math.max(0, Math.round(fadingNow * 0.8));
+      const snapPoint = i === 0 ? { mastered: totalMastered, fading: fadingNow } : dailySnapshots[date];
+      const mastered = snapPoint?.mastered ?? 0;
+      const fading = snapPoint?.fading ?? 0;
       const newLearned = rec?.newLearnedToday ?? 0;
       const denom = mastered + fading;
       retentionCurve.push({
@@ -1554,7 +1661,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         mastered,
         fading,
         newLearned,
-        retentionRate: denom === 0 ? 100 : Math.round((mastered / denom) * 100),
+        retentionRate: denom === 0 ? 0 : Math.round((mastered / denom) * 100),
       });
     }
 
@@ -1599,9 +1706,13 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     }
 
     const masteredSnaps = snaps.filter((s) => s.status === 'mastered').length;
-    const completedUnits = Object.values(unitProgressMap).filter(
-      (u) => u.completedNodes.length > 0
+    const completedPhraseNodes = Object.values(unitProgressMap).filter((u) =>
+      u.completedNodes.includes('phrase')
     ).length;
+    const confusableScore =
+      confusableAttempts.total > 0
+        ? Math.round((confusableAttempts.correct / confusableAttempts.total) * 100)
+        : 0;
 
     return {
       heatmap,
@@ -1617,13 +1728,13 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       last7DaysRates,
       radar: {
         vocabulary: Math.min(100, Math.round((totalMastered / 100) * 100)),
-        phrases: Math.min(100, completedUnits * 15),
-        confusables: Math.min(100, Math.max(20, dailySession.firstPassRate)),
-        snapMastery: snaps.length > 0 ? Math.round((masteredSnaps / snaps.length) * 100) : 100,
+        phrases: Math.min(100, completedPhraseNodes * 15),
+        confusables: confusableScore,
+        snapMastery: snaps.length > 0 ? Math.round((masteredSnaps / snaps.length) * 100) : 0,
         responseSpeed:
           dailySession.avgResponseMs > 0
-            ? Math.max(30, Math.min(100, Math.round(100 - dailySession.avgResponseMs / 65)))
-            : 80,
+            ? Math.max(20, Math.min(100, Math.round(100 - dailySession.avgResponseMs / 65)))
+            : 0,
       },
       forecast7Days,
       blacklist,
@@ -1633,13 +1744,30 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   }, [
     dailyHistory,
     dailySession,
+    dailySnapshots,
     reviewStates,
     wordsMap,
     snaps,
     unitProgressMap,
+    confusableAttempts,
     preferences.dailyNewTarget,
     preferences.dailyReviewTarget,
   ]);
+
+  const resetAllProgress = useCallback(() => {
+    const today = todayKey();
+    setReviewStates([]);
+    setUnitProgressList([]);
+    setSnaps([]);
+    setCustomWords([]);
+    setDailyHistory({});
+    setNodeCheckpoints({});
+    setConfusableMistakes({});
+    setConfusableAttempts({ total: 0, correct: 0 });
+    setLearnedTodayIds([]);
+    setDailySnapshots({});
+    setDailySession(initDailySession(today, []));
+  }, []);
 
   const value: AppContextValue = {
     ready,
@@ -1662,8 +1790,14 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     aiCache,
     tokenUsage,
     backendOnline,
+    nodeCheckpoints,
+    confusableMistakes,
+    remainingNewQuota,
     submitReviewCard,
     recordStudyGrade,
+    saveNodeCheckpoint,
+    clearNodeCheckpoint,
+    recordConfusableAttempt,
     startBonusConsolidation,
     completeUnitNode,
     enqueueWordForReview,
@@ -1682,6 +1816,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     toggleThemeWithReveal,
     exportVaultSnapshot,
     importVaultSnapshot,
+    resetAllProgress,
   };
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

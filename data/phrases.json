@@ -5411,14 +5411,14 @@
     "id": "phrase-417",
     "unitId": "unit-065",
     "category": "root_derived",
-    "pattern": "solar energy",
-    "shortMeaning": "太阳能",
-    "pitfallTip": "可说 solar power；energy 一般不可数。",
-    "clozeEn": "The new lights are powered by ___.",
-    "clozeAnswer": "solar energy",
-    "clozeZh": "新灯由太阳能供电。",
-    "exampleEn": "The new lights are powered by solar energy.",
-    "exampleZh": "新灯由太阳能供电。"
+    "pattern": "solo performance",
+    "shortMeaning": "独奏表演",
+    "pitfallTip": "solo performance 指由一人完成的表演。",
+    "clozeEn": "She gave a ___ at the school concert.",
+    "clozeAnswer": "solo performance",
+    "clozeZh": "她在学校音乐会上作了独奏表演。",
+    "exampleEn": "She gave a solo performance at the school concert.",
+    "exampleZh": "她在学校音乐会上作了独奏表演。"
   },
   {
     "id": "phrase-418",

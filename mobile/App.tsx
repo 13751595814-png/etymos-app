@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import {
   ActivityIndicator,
   Platform,
+  Pressable,
   StyleSheet,
   Text,
   useWindowDimensions,
@@ -204,13 +205,65 @@ function EtymosShell() {
   return innerContent;
 }
 
+class AppErrorBoundary extends React.Component<
+  { children: React.ReactNode },
+  { hasError: boolean; message: string }
+> {
+  constructor(props: { children: React.ReactNode }) {
+    super(props);
+    this.state = { hasError: false, message: '' };
+  }
+
+  static getDerivedStateFromError(error: Error) {
+    return { hasError: true, message: error?.message || '未知界面异常' };
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return (
+        <View
+          style={{
+            flex: 1,
+            backgroundColor: '#09090B',
+            alignItems: 'center',
+            justifyContent: 'center',
+            padding: 24,
+            gap: 14,
+          }}
+        >
+          <Text style={{ color: '#FAFAFA', fontSize: 18, fontWeight: '700' }}>
+            界面发生异常已自动拦截
+          </Text>
+          <Text style={{ color: '#A1A1AA', fontSize: 13, textAlign: 'center', lineHeight: 20 }}>
+            {this.state.message}
+          </Text>
+          <Pressable
+            onPress={() => this.setState({ hasError: false, message: '' })}
+            style={{
+              backgroundColor: '#6366F1',
+              paddingHorizontal: 20,
+              paddingVertical: 11,
+              borderRadius: 14,
+            }}
+          >
+            <Text style={{ color: '#FAFAFA', fontSize: 14, fontWeight: '600' }}>恢复界面</Text>
+          </Pressable>
+        </View>
+      );
+    }
+    return this.props.children;
+  }
+}
+
 export default function App() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <SafeAreaProvider>
-        <AppProvider>
-          <EtymosShell />
-        </AppProvider>
+        <AppErrorBoundary>
+          <AppProvider>
+            <EtymosShell />
+          </AppProvider>
+        </AppErrorBoundary>
       </SafeAreaProvider>
     </GestureHandlerRootView>
   );

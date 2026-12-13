@@ -1,0 +1,6 @@
+# Reading extensions absent from the imported dictionary snapshot.
+# Headword|part of speech|meaning|US IPA|Latin etymon
+dementia|noun|失智症|dɪˈmɛnʃə|dēmentia
+demented|adj|精神错乱的、疯狂的|dɪˈmɛntɪd|dēmentāre
+effervescent|adj|冒泡的、热情洋溢的|ˌɛfɚˈvɛsənt|effervēscere
+effervescence|noun|冒泡、活力四射|ˌɛfɚˈvɛsəns|effervēscere

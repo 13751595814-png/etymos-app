@@ -15,7 +15,8 @@ import Animated, {
   withSpring,
   withTiming,
 } from 'react-native-reanimated';
-import { Gesture, GestureDetector } from 'react-native-gesture-handler';
+import { Gesture, GestureDetector, GestureHandlerRootView } from 'react-native-gesture-handler';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle, Line, Text as SvgText } from 'react-native-svg';
 import {
   ArrowLeft,
@@ -42,6 +43,7 @@ import type {
 import { useApp } from '@/store/AppContext';
 import { FONTS, LAYOUT, SPRING } from '@/theme/tokens';
 import { AudioWaveform, ObsidianCard, PillBadge } from '@/components/ObsidianPrimitives';
+import { EtymologyVisualCard } from '@/components/EtymologyVisualCard';
 import { speakEnglish } from '@/utils/speech';
 import { triggerError, triggerLight, triggerMedium, triggerSuccess } from '@/utils/haptics';
 
@@ -73,12 +75,17 @@ export function UnitNodeSessionModal({
     preferences,
     completeUnitNode,
     recordStudyGrade,
+    saveNodeCheckpoint,
+    nodeCheckpoints,
+    remainingNewQuota,
     enqueueWordForReview,
     rewriteWordStory,
     reviewStates,
   } = useApp();
 
   const [index, setIndex] = useState(0);
+  const [phraseRevealed, setPhraseRevealed] = useState(false);
+  const [quotaBypassed, setQuotaBypassed] = useState(false);
   const [flipped, setFlipped] = useState(false);
   const [selectedMorpheme, setSelectedMorpheme] = useState<MorphemePart | null>(null);
   const [speaking, setSpeaking] = useState(false);
@@ -95,6 +102,7 @@ export function UnitNodeSessionModal({
   const [finished, setFinished] = useState(false);
   const [dragMood, setDragMood] = useState<'none' | 'again' | 'hard' | 'good'>('none');
 
+  const insets = useSafeAreaInsets();
   const flipVal = useSharedValue(0);
   const panX = useSharedValue(0);
   const panY = useSharedValue(0);
@@ -127,6 +135,7 @@ export function UnitNodeSessionModal({
 
   const resetCardUi = () => {
     setFlipped(false);
+    setPhraseRevealed(false);
     flipVal.value = withSpring(0, SPRING.standard);
     setSelectedMorpheme(null);
     setRevealedDailyZh(false);
@@ -136,13 +145,31 @@ export function UnitNodeSessionModal({
     setDragMood('none');
   };
 
+  // Restore saved resume checkpoint or jump to requested initialWordId when modal opens
   useEffect(() => {
-    if (!visible || !initialWordId) return;
-    const found = unitWords.findIndex((w) => w.id === initialWordId);
-    if (found >= 0) setIndex(found);
-  }, [visible, initialWordId, unitWords]);
+    if (!visible || !unit) return;
+    setQuotaBypassed(false);
+    if (initialWordId) {
+      const found = unitWords.findIndex((w) => w.id === initialWordId);
+      if (found >= 0) {
+        setIndex(found);
+        return;
+      }
+    }
+    const savedIdx = nodeCheckpoints[`${unit.id}:${nodeType}`] ?? 0;
+    const maxLen =
+      nodeType === 'phrase'
+        ? unitPhrases.length
+        : nodeType === 'boss'
+        ? unitBossQuizzes.length
+        : unitWords.length;
+    setIndex(maxLen > 0 ? Math.min(savedIdx, maxLen - 1) : 0);
+  }, [visible, unit?.id, nodeType, initialWordId]);
 
   const handleClose = () => {
+    if (unit && !finished && index > 0 && (nodeType === 'core' || nodeType === 'deep' || nodeType === 'phrase')) {
+      saveNodeCheckpoint(unit.id, nodeType, index);
+    }
     setIndex(0);
     setFinished(false);
     setBossFailed(false);
@@ -185,6 +212,14 @@ export function UnitNodeSessionModal({
     opacity: interpolate(flipVal.value, [0, 0.5, 0.51, 1], [0, 0, 1, 1]),
   }));
 
+  const panTiltStyle = useAnimatedStyle(() => ({
+    transform: [
+      { translateX: panX.value },
+      { translateY: panY.value },
+      { rotate: `${Math.max(-12, Math.min(12, panX.value / 24))}deg` },
+    ],
+  }));
+
   if (!visible || !unit) return null;
 
   const currentWord: WordEntry | undefined = unitWords[index];
@@ -208,7 +243,9 @@ export function UnitNodeSessionModal({
       if (index + 1 >= unitWords.length) {
         finishNode();
       } else {
-        setIndex((i) => i + 1);
+        const nextIdx = index + 1;
+        setIndex(nextIdx);
+        if (unit) saveNodeCheckpoint(unit.id, nodeType, nextIdx);
         resetCardUi();
       }
     }, 180);
@@ -217,41 +254,44 @@ export function UnitNodeSessionModal({
   const flashcardPan = Gesture.Pan()
     .enabled(!flipped)
     .onUpdate((e) => {
+      'worklet';
       panX.value = e.translationX;
       panY.value = Math.min(20, e.translationY);
     })
     .onEnd((e) => {
+      'worklet';
       if (e.translationX > 95) {
-        panX.value = withTiming(360, { duration: 160 }, () => {
-          panX.value = 0;
-          panY.value = 0;
-          runOnJS(handleWordGrade)('good');
+        panX.value = withTiming(360, { duration: 160 }, (done) => {
+          'worklet';
+          if (done) {
+            panX.value = 0;
+            panY.value = 0;
+            runOnJS(handleWordGrade)('good');
+          }
         });
       } else if (e.translationX < -95) {
-        panX.value = withTiming(-360, { duration: 160 }, () => {
-          panX.value = 0;
-          panY.value = 0;
-          runOnJS(handleWordGrade)('again');
+        panX.value = withTiming(-360, { duration: 160 }, (done) => {
+          'worklet';
+          if (done) {
+            panX.value = 0;
+            panY.value = 0;
+            runOnJS(handleWordGrade)('again');
+          }
         });
       } else if (e.translationY < -85) {
-        panY.value = withTiming(-320, { duration: 160 }, () => {
-          panX.value = 0;
-          panY.value = 0;
-          runOnJS(handleWordGrade)('hard');
+        panY.value = withTiming(-320, { duration: 160 }, (done) => {
+          'worklet';
+          if (done) {
+            panX.value = 0;
+            panY.value = 0;
+            runOnJS(handleWordGrade)('hard');
+          }
         });
       } else {
         panX.value = withSpring(0, SPRING.standard);
         panY.value = withSpring(0, SPRING.standard);
       }
     });
-
-  const panTiltStyle = useAnimatedStyle(() => ({
-    transform: [
-      { translateX: panX.value },
-      { translateY: panY.value },
-      { rotate: `${Math.max(-12, Math.min(12, panX.value / 24))}deg` },
-    ],
-  }));
 
   const handleRewriteStory = async (word: WordEntry) => {
     if (rewriting) return;
@@ -281,7 +321,8 @@ export function UnitNodeSessionModal({
 
   return (
     <Modal visible={visible} animationType="slide" presentationStyle="fullScreen" onRequestClose={handleClose}>
-      <View style={[styles.root, { backgroundColor: palette.bgCanvas }]}>
+      <GestureHandlerRootView style={{ flex: 1, backgroundColor: palette.bgCanvas }}>
+        <View style={[styles.root, { backgroundColor: palette.bgCanvas, paddingTop: Math.max(insets.top + 8, 52) }]}>
         {/* Ambient swipe glow */}
         {dragMood !== 'none' && (
           <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: moodTint }]} />
@@ -384,6 +425,18 @@ export function UnitNodeSessionModal({
                 <Text style={[styles.storyText, { color: palette.textPrimary }]}>{unit.originStory}</Text>
               </ObsidianCard>
 
+              {/* Visual Diagram Preview in Unit Origin Card (e.g. hydrogen for -hydr-) */}
+              {siblingWords.length > 0 && (
+                <EtymologyVisualCard
+                  word={
+                    siblingWords.find((w) => w.spelling.toLowerCase() === 'hydrogen') ??
+                    siblingWords[0]
+                  }
+                  unit={unit}
+                  palette={palette}
+                />
+              )}
+
               <View style={{ gap: 8 }}>
                 <Text style={[styles.subLabel, { color: palette.textSecondary }]}>
                   本单元词族预览（{unit.wordIds.length} 词）
@@ -399,13 +452,13 @@ export function UnitNodeSessionModal({
               </View>
 
               <Pressable onPress={finishNode} style={[styles.primaryCta, { backgroundColor: palette.accentPrimary }]}>
-                <Sparkles size={16} color="#FAFAFA" strokeWidth={2} />
-                <Text style={styles.primaryCtaText}>建立心理锚点 · 解锁高频词族</Text>
+                <Sparkles size={16} color={palette.onAccentPrimary} strokeWidth={2} />
+                <Text style={[styles.primaryCtaText, { color: palette.onAccentPrimary }]}>开始学习本组单词</Text>
               </Pressable>
             </ObsidianCard>
           </ScrollView>
         ) : nodeType === 'phrase' && currentPhrase ? (
-          /* 4. PHRASE NODE */
+          /* 4. PHRASE NODE — Blind-First Active Recall (Cloze First -> Tap to Reveal Pattern & Explanation) */
           <ScrollView contentContainerStyle={styles.scrollBody}>
             <ObsidianCard palette={palette} active style={{ gap: 14, padding: 20 }}>
               <View style={styles.rowBetween}>
@@ -422,53 +475,80 @@ export function UnitNodeSessionModal({
                   color={palette.accentSecondary}
                   bgColor="rgba(45, 212, 191, 0.14)"
                 />
-                <Pressable onPress={() => playWordAudio(currentPhrase.pattern)}>
-                  <Volume2 size={18} color={palette.accentSecondary} />
-                </Pressable>
+                {phraseRevealed && (
+                  <Pressable onPress={() => playWordAudio(currentPhrase.pattern)}>
+                    <Volume2 size={18} color={palette.accentSecondary} />
+                  </Pressable>
+                )}
               </View>
 
-              <Text style={[styles.phrasePattern, { color: palette.textPrimary }]}>{currentPhrase.pattern}</Text>
-              <Text style={[styles.phraseShort, { color: palette.accentPrimary }]}>{currentPhrase.shortMeaning}</Text>
-
-              <ObsidianCard palette={palette} sub style={{ borderLeftWidth: 2, borderLeftColor: palette.warning }}>
-                <Text style={[styles.subLabel, { color: palette.warning }]}>易错用法提醒</Text>
-                <Text style={[styles.bodyText, { color: palette.textPrimary }]}>{currentPhrase.pitfallTip}</Text>
+              {/* Step 1: Always present the cloze sentence FIRST without spoiling the phrase */}
+              <ObsidianCard palette={palette} sub style={{ gap: 8 }}>
+                <Text style={[styles.subLabel, { color: palette.accentSecondary }]}>
+                  语境填空自测 · 先想出空格里的固定搭配
+                </Text>
+                <Text style={[styles.exampleEn, { color: palette.textPrimary }]}>
+                  {currentPhrase.clozeEn}
+                </Text>
+                <Text style={[styles.exampleZh, { color: palette.textSecondary }]}>
+                  提示句意：{currentPhrase.clozeZh}
+                </Text>
               </ObsidianCard>
 
-              <ObsidianCard palette={palette} sub onPress={() => setRevealedClozeZh((v) => !v)}>
-                <Text style={[styles.subLabel, { color: palette.accentSecondary }]}>挖空自测（轻点显答案）</Text>
-                <Text style={[styles.exampleEn, { color: palette.textPrimary }]}>{currentPhrase.clozeEn}</Text>
-                <Text
-                  style={[
-                    styles.exampleZh,
-                    { color: palette.textSecondary, opacity: revealedClozeZh ? 1 : 0.16 },
-                  ]}
+              {!phraseRevealed ? (
+                <Pressable
+                  onPress={() => {
+                    triggerLight();
+                    setPhraseRevealed(true);
+                    playWordAudio(currentPhrase.pattern);
+                  }}
+                  style={[styles.primaryCta, { backgroundColor: palette.accentPrimary }]}
                 >
-                  答案：{currentPhrase.clozeAnswer} · {currentPhrase.clozeZh}
-                </Text>
-              </ObsidianCard>
+                  <Text style={[styles.primaryCtaText, { color: palette.onAccentPrimary }]}>
+                    点击揭晓短语与解析
+                  </Text>
+                </Pressable>
+              ) : (
+                <>
+                  <View style={{ gap: 4 }}>
+                    <Text style={[styles.phrasePattern, { color: palette.textPrimary }]}>
+                      {currentPhrase.pattern}
+                    </Text>
+                    <Text style={[styles.phraseShort, { color: palette.accentSecondary }]}>
+                      {currentPhrase.shortMeaning}（空格答案：{currentPhrase.clozeAnswer}）
+                    </Text>
+                  </View>
 
-              <ObsidianCard palette={palette} sub>
-                <Text style={[styles.subLabel, { color: palette.textMuted }]}>完整地道例句</Text>
-                <Text style={[styles.exampleEn, { color: palette.textPrimary }]}>{currentPhrase.exampleEn}</Text>
-                <Text style={[styles.exampleZh, { color: palette.textSecondary }]}>{currentPhrase.exampleZh}</Text>
-              </ObsidianCard>
+                  <ObsidianCard palette={palette} sub style={{ borderLeftWidth: 2, borderLeftColor: palette.warning }}>
+                    <Text style={[styles.subLabel, { color: palette.warning }]}>易错用法提醒</Text>
+                    <Text style={[styles.bodyText, { color: palette.textPrimary }]}>{currentPhrase.pitfallTip}</Text>
+                  </ObsidianCard>
 
-              <Pressable
-                onPress={() => {
-                  triggerLight();
-                  if (index + 1 >= unitPhrases.length) finishNode();
-                  else {
-                    setIndex((i) => i + 1);
-                    setRevealedClozeZh(false);
-                  }
-                }}
-                style={[styles.primaryCta, { backgroundColor: palette.accentPrimary }]}
-              >
-                <Text style={styles.primaryCtaText}>
-                  {index + 1 >= unitPhrases.length ? '完成本组高频短语' : '下一条短语'}
-                </Text>
-              </Pressable>
+                  <ObsidianCard palette={palette} sub style={{ gap: 4 }}>
+                    <Text style={[styles.subLabel, { color: palette.textMuted }]}>完整地道例句</Text>
+                    <Text style={[styles.exampleEn, { color: palette.textPrimary }]}>{currentPhrase.exampleEn}</Text>
+                    <Text style={[styles.exampleZh, { color: palette.textSecondary }]}>{currentPhrase.exampleZh}</Text>
+                  </ObsidianCard>
+
+                  <Pressable
+                    onPress={() => {
+                      triggerLight();
+                      if (index + 1 >= unitPhrases.length) finishNode();
+                      else {
+                        const nextIdx = index + 1;
+                        setIndex(nextIdx);
+                        saveNodeCheckpoint(unit.id, 'phrase', nextIdx);
+                        setPhraseRevealed(false);
+                      }
+                    }}
+                    style={[styles.primaryCta, { backgroundColor: palette.accentPrimary }]}
+                  >
+                    <Text style={[styles.primaryCtaText, { color: palette.onAccentPrimary }]}>
+                      {index + 1 >= unitPhrases.length ? '完成本组高频短语' : '下一条短语'}
+                    </Text>
+                  </Pressable>
+                </>
+              )}
             </ObsidianCard>
           </ScrollView>
         ) : nodeType === 'boss' && currentBoss ? (
@@ -584,6 +664,30 @@ export function UnitNodeSessionModal({
               )}
             </ObsidianCard>
           </ScrollView>
+        ) : (nodeType === 'core' || nodeType === 'deep') && remainingNewQuota <= 0 && !quotaBypassed && !initialWordId ? (
+          /* Daily New Word Target Reached Gate (enforces preferences.dailyNewTarget cleanly with optional continue) */
+          <View style={styles.centerBox}>
+            <ObsidianCard palette={palette} active style={{ width: '100%', alignItems: 'center', gap: 14, paddingVertical: 28 }}>
+              <Text style={[styles.doneTitle, { color: palette.accentSecondary }]}>今日新词目标已达成</Text>
+              <Text style={[styles.doneDesc, { color: palette.textSecondary }]}>
+                今天已学满 {preferences.dailyNewTarget} 个新词（可在「配置」中调整上限）。当前卡片进度已自动保存，随时可续学。
+              </Text>
+              <Pressable
+                onPress={handleClose}
+                style={[styles.primaryCta, { backgroundColor: palette.accentPrimary, width: '100%' }]}
+              >
+                <Text style={[styles.primaryCtaText, { color: palette.onAccentPrimary }]}>先休息 · 返回星轨</Text>
+              </Pressable>
+              <Pressable
+                onPress={() => setQuotaBypassed(true)}
+                style={[styles.flipHintBtn, { backgroundColor: palette.bgSurface2, width: '100%' }]}
+              >
+                <Text style={{ color: palette.textSecondary, fontSize: 13, fontWeight: '600' }}>
+                  状态不错 · 额外加练这一组
+                </Text>
+              </Pressable>
+            </ObsidianCard>
+          </View>
         ) : currentWord ? (
           /* 2 & 3. FOUR-DIMENSION ROOT FLASHCARD DECK */
           <View style={{ flex: 1, paddingHorizontal: 16, paddingBottom: 24 }}>
@@ -654,7 +758,16 @@ export function UnitNodeSessionModal({
                   </View>
 
                   <View style={styles.frontHero}>
-                    {/* Color-coded interactive morpheme breakdown */}
+                    {/* Line 1: Full intact spelling */}
+                    <Text
+                      style={[styles.fullWordHero, { color: palette.textPrimary }]}
+                      numberOfLines={1}
+                      adjustsFontSizeToFit
+                    >
+                      {currentWord.spelling}
+                    </Text>
+
+                    {/* Line 2: Color-coded interactive morpheme breakdown */}
                     <View style={styles.morphemeRow}>
                       {currentWord.morphemes.map((part, pIdx) => {
                         const color =
@@ -664,25 +777,45 @@ export function UnitNodeSessionModal({
                             ? palette.morphemeRoot
                             : part.role === 'suffix'
                             ? palette.morphemeSuffix
-                            : palette.textPrimary;
+                            : palette.warning;
+                        const isBaseOnly =
+                          currentWord.morphemes.length === 1 && part.role === 'base';
                         return (
-                          <Pressable
-                            key={`${part.text}-${pIdx}`}
-                            onPress={() => {
-                              triggerLight();
-                              setSelectedMorpheme((prev) => (prev === part ? null : part));
-                            }}
-                            style={[
-                              styles.morphemeChip,
-                              part.role === 'root' && {
-                                backgroundColor: 'rgba(45, 212, 191, 0.12)',
-                                borderColor: 'rgba(45, 212, 191, 0.35)',
-                                borderWidth: 1,
-                              },
-                            ]}
-                          >
-                            <Text style={[styles.morphemeText, { color }]}>{part.text}</Text>
-                          </Pressable>
+                          <React.Fragment key={`${part.text}-${pIdx}`}>
+                            {pIdx > 0 && (
+                              <Text style={[styles.morphemePlus, { color: palette.textMuted }]}>
+                                +
+                              </Text>
+                            )}
+                            <Pressable
+                              onPress={() => {
+                                triggerLight();
+                                setSelectedMorpheme((prev) => (prev === part ? null : part));
+                              }}
+                              style={[
+                                styles.morphemeChip,
+                                {
+                                  backgroundColor:
+                                    part.role === 'root'
+                                      ? 'rgba(45, 212, 191, 0.14)'
+                                      : isBaseOnly
+                                      ? 'rgba(245, 158, 11, 0.12)'
+                                      : palette.bgSurface2,
+                                  borderColor:
+                                    part.role === 'root'
+                                      ? 'rgba(45, 212, 191, 0.42)'
+                                      : isBaseOnly
+                                      ? 'rgba(245, 158, 11, 0.35)'
+                                      : palette.borderSubtle,
+                                  borderWidth: 1,
+                                },
+                              ]}
+                            >
+                              <Text style={[styles.morphemeText, { color }]}>
+                                {isBaseOnly ? '古英语基础词' : part.text}
+                              </Text>
+                            </Pressable>
+                          </React.Fragment>
                         );
                       })}
                     </View>
@@ -742,7 +875,7 @@ export function UnitNodeSessionModal({
                   <Pressable onPress={toggleFlip} style={[styles.flipHintBtn, { backgroundColor: palette.bgSurface2 }]}>
                     <RotateCcw size={14} color={palette.accentPrimary} />
                     <Text style={[styles.flipHintText, { color: palette.textPrimary }]}>
-                      翻转查看四维词根详情（演化链 · 词源 · 微故事 · 真题句）
+                      点击查看解析（图解 · 演化 · 词源 · 例句）
                     </Text>
                   </Pressable>
                 </Animated.View>
@@ -774,6 +907,9 @@ export function UnitNodeSessionModal({
                   </View>
 
                   <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ gap: 10, paddingBottom: 12 }}>
+                    {/* Sub-card 0: Visual Etymology Diagram (Pure Vector SVG, Zero AI Image Gen) */}
+                    <EtymologyVisualCard word={currentWord} unit={unit} palette={palette} />
+
                     {/* Sub-card 1: Evolution Chain & Definitions */}
                     <ObsidianCard palette={palette} sub style={{ gap: 6 }}>
                       <Text style={[styles.subLabel, { color: palette.accentSecondary }]}>
@@ -1023,7 +1159,8 @@ export function UnitNodeSessionModal({
             </View>
           </View>
         ) : null}
-      </View>
+        </View>
+      </GestureHandlerRootView>
     </Modal>
   );
 }
@@ -1053,8 +1190,8 @@ const styles = StyleSheet.create({
   heroMeaning: { fontSize: 20, fontWeight: '600' },
   heroOriginLang: { fontSize: 12, fontFamily: FONTS.mono },
   subLabel: { fontSize: 11, fontWeight: '600', letterSpacing: 0.4 },
-  storyText: { fontSize: 14, lineHeight: 22 },
-  bodyText: { fontSize: 13.5, lineHeight: 20 },
+  storyText: { fontSize: 15, lineHeight: 23 },
+  bodyText: { fontSize: 14.5, lineHeight: 22 },
   chipWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   previewPill: {
     flexDirection: 'row',
@@ -1104,9 +1241,31 @@ const styles = StyleSheet.create({
     backfaceVisibility: 'hidden',
   },
   frontHero: { alignItems: 'center', gap: 12, paddingVertical: 14 },
-  morphemeRow: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 4 },
-  morphemeChip: { paddingHorizontal: 8, paddingVertical: 4, borderRadius: 10 },
-  morphemeText: { fontSize: 34, fontWeight: '700', letterSpacing: -0.5 },
+  fullWordHero: {
+    fontSize: 36,
+    fontWeight: '700',
+    letterSpacing: -0.6,
+    textAlign: 'center',
+  },
+  morphemeRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 6,
+  },
+  morphemePlus: {
+    fontFamily: FONTS.mono,
+    fontSize: 13,
+    fontWeight: '600',
+  },
+  morphemeChip: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 9 },
+  morphemeText: {
+    fontFamily: FONTS.mono,
+    fontSize: 14,
+    fontWeight: '600',
+    letterSpacing: 0.2,
+  },
   tooltipGlass: {
     paddingHorizontal: 12,
     paddingVertical: 6,
@@ -1126,8 +1285,8 @@ const styles = StyleSheet.create({
   },
   ipaText: { fontFamily: FONTS.mono, fontSize: 13 },
   ipaSmall: { fontFamily: FONTS.mono, fontSize: 12 },
-  exampleEn: { fontSize: 14.5, lineHeight: 21, fontWeight: '500' },
-  exampleZh: { fontSize: 13, lineHeight: 19 },
+  exampleEn: { fontSize: 16.5, lineHeight: 24, fontWeight: '500' },
+  exampleZh: { fontSize: 14, lineHeight: 21 },
   exampleTag: { fontSize: 11, fontWeight: '600' },
   flipHintBtn: {
     flexDirection: 'row',

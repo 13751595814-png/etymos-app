@@ -1,6 +1,8 @@
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { readDataset, workspace } from './dataset-files.mjs';
+import { hasReviewedRoot, minimumRootWords } from '../../data-builder/root-members.mjs';
+import { hanLength, isTemplatedExam, maxOpeningShare, topStoryOpening } from '../../data-builder/quality.mjs';
 
 const { values } = parseArgs({ options: { data: { type: 'string' } } });
 const files = await readDataset(values.data ?? join(workspace, 'data'));
@@ -15,7 +17,6 @@ const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 const fields = (row, ...keys) => keys.every(key => nonempty(row?.[key]));
 const length = value => nonempty(value) ? Array.from(value.trim()).length : 0;
 const hasHan = value => typeof value === 'string' && /\p{Script=Han}/u.test(value);
-const hanLength = value => typeof value === 'string' ? (value.match(/\p{Script=Han}/gu)?.length ?? 0) : 0;
 const within = (value, min, max) => value >= min && value <= max;
 const oneBlank = value => nonempty(value) && value.split('___').length === 2;
 const wordCount = value => typeof value === 'string' ? (value.match(/[\p{L}\p{N}]+(?:['’‐-][\p{L}\p{N}]+)*|___/gu)?.length ?? 0) : 0;
@@ -63,7 +64,7 @@ report('160 units (120 root, 40 Old English) with 80–120-character origin stor
   }
 });
 
-report('Old English themes mark basic words with no fabricated root split', assert => {
+report('Every root word has a reviewed cognate split and thematic words remain whole', assert => {
   if (units.error || words.error) {
     assert(false, 'Both units.json and words.json are required.');
     return;
@@ -72,14 +73,22 @@ report('Old English themes mark basic words with no fabricated root split', asse
     const origin = [unit.coreMeaning, unit.originLanguage, unit.originStory].join(' ');
     assert(/古英语|Old English|盎格鲁|Anglo[- ]Saxon/iu.test(origin), unit.id + ' has no Old English or Anglo-Saxon origin note.');
   }
+  for (const unit of rootUnits) {
+    const owned = byUnit(words.rows, unit.id);
+    assert(owned.length >= minimumRootWords, unit.id + ' must contain at least ' + minimumRootWords + ' cognates.');
+    for (const word of owned) {
+      assert(Array.isArray(word.morphemes) && word.morphemes.some(part => part?.role === 'root') &&
+        hasReviewedRoot(word), word.id + ' has no reviewed root breakdown for ' + unit.code + '.');
+    }
+  }
   for (const word of words.rows.filter(word => oldIds.has(word.unitId))) {
     const part = Array.isArray(word.morphemes) && word.morphemes.length === 1 ? word.morphemes[0] : undefined;
-    assert(part?.role === 'base' && part.text === word.spelling && /古英语基础词/u.test(part.meaning ?? ''),
-      word.id + ' must be marked as an unsplit 古英语基础词 (base).');
+    assert(part?.role === 'base' && part.text === word.spelling && ['古英语基础词', '专题基础词（整词）'].includes(part.meaning),
+      word.id + ' must be marked as a whole thematic base word.');
   }
 });
 
-report('3,500 curriculum words with all required learning fields', assert => {
+report('3,500 distinct words with varied 50–80-character stories and zero templated exam sentences', assert => {
   if (!checkFile(words, 'Words', assert)) return;
   assert(words.rows.length === 3500, 'Found ' + words.rows.length + ' words.');
   assert(new Set(words.rows.map(word => String(word.spelling).toLowerCase())).size === words.rows.length, 'Duplicate curriculum spellings.');
@@ -91,12 +100,16 @@ report('3,500 curriculum words with all required learning fields', assert => {
       fields(part, 'text', 'meaning') && ['root', 'prefix', 'suffix', 'base'].includes(part.role)), word.id + ' has invalid morphemes.');
     assert(within(hanLength(word.shortMeaning), 2, 5) && length(word.shortMeaning) === hanLength(word.shortMeaning),
       word.id + ' shortMeaning must contain 2–5 Han characters.');
-    assert(hasHan(word.memoryStory) && within(length(word.memoryStory), 50, 80), word.id + ' memory story is outside 50–80 characters.');
+    assert(hanLength(word.memoryStory) >= 50 && length(word.memoryStory) <= 80,
+      word.id + ' memory story needs at least 50 Han characters and at most 80 characters total.');
     assert(fields(word.examples, 'clozeEn', 'clozeZh', 'dailyEn', 'dailyZh', 'examEn', 'examZh') &&
       oneBlank(word.examples.clozeEn) && wordCount(word.examples.clozeEn) <= 12, word.id + ' has invalid examples or a long cloze.');
+    assert(!isTemplatedExam(word.examples?.examEn), word.id + ' uses the templated exam opening.');
     assert(Array.isArray(word.distractors) && word.distractors.length === 3 && word.distractors.every(nonempty) &&
       new Set([word.spelling, ...word.distractors].map(value => String(value).toLowerCase())).size === 4, word.id + ' must have 3 distinct distractors.');
   }
+  const topOpening = topStoryOpening(words.rows);
+  assert(topOpening.share < maxOpeningShare, 'Story opening “' + topOpening.opening + '” appears ' + topOpening.count + ' times.');
   for (const unit of units.rows) assert(validLinks(unit.wordIds, byUnit(words.rows, unit.id)), unit.id + ' word IDs do not match words.json.');
 });
 
@@ -161,4 +174,12 @@ report('500+ Boss quizzes with 3–5 per unit and whole words in Old English the
 });
 
 console.log((7 - failed) + '/7 curriculum checks passed.');
+if (!failed) {
+  const rootIds = new Set(rootUnits.map(unit => unit.id));
+  const rootWords = words.rows.filter(word => rootIds.has(word.unitId));
+  const opening = topStoryOpening(words.rows);
+  console.log(rootWords.filter(hasReviewedRoot).length + '/' + rootWords.length + ' reviewed root words across ' +
+    rootUnits.length + ' units. Zero templated exam sentences. Most common story opening “' + opening.opening +
+    '” (' + opening.count + '/' + words.rows.length + ', ' + (opening.share * 100).toFixed(2) + '%).');
+}
 process.exitCode = failed ? 1 : 0;

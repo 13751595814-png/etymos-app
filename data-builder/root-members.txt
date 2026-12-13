@@ -1,0 +1,123 @@
+# Reviewed headwords by family. Brackets mark the historical stem as it
+# surfaces in English. A trailing hyphen marks a prefix, a leading hyphen
+# marks a suffix, and an unmarked component is a compound base.
+tract|at-+[tract] at-+[tract]+-ion at-+[tract]+-ive dis-+[tract] dis-+[tract]+-ion ex-+[tract] con-+[tract] con-+[tract]+-ion
+vid|[vis]+-ible in-+[vis]+-ible [vis]+-ion [vis]+-ual [vid]+-eo [vis]+-it [vis]+-it+-or re-+[vise] re-+[vis]+-ion super-+[vise] pro-+[vide] pro-+[vis]+-ion e-+[vid]+-ence e-+[vid]+-ent tele-+[vis]+-ion inter-+[view] pre-+[view] re-+[view] [view] [view]+point
+port|[port]+-able [port]+-er trans-+[port] trans-+[port]+-ation im-+[port] ex-+[port] sup-+[port] sup-+[port]+-er re-+[port] re-+[port]+-er
+duc|intro-+[duce] intro-+[duct]+-ion pro-+[duce] pro-+[duc]+-er pro-+[duct] pro-+[duct]+-ion pro-+[duct]+-ive re-+[duce] re-+[duct]+-ion con-+[duct] con-+[duct]+-or e-+[duc]+-ate e-+[duc]+-ation e-+[duc]+-at+-ed e-+[duc]+-at+-or de-+[duce] in-+[duce]
+spect|in-+[spect] in-+[spect]+-ion in-+[spect]+-or pro-+[spect] pro-+[spect]+-ive re-+[spect] re-+[spect]+-ful dis-+re-+[spect] su-+[spect] su-+[spic]+-ion su-+[spic]+-ious [spect]+-ator [spect]+-acle a-+[spect] retro-+[spect]
+dict|[dict]+-ate [dict]+-ation [dict]+-ator [dict]+-ion+-ary pre-+[dict] pre-+[dict]+-ion pre-+[dict]+-able un-+pre-+[dict]+-able contra-+[dict] contra-+[dict]+-ion ver+[dict]
+press|[press] [press]+-ure com-+[press] de-+[press] de-+[press]+-ed de-+[press]+-ion ex-+[press] ex-+[press]+-ion ex-+[press]+-ive im-+[press] im-+[press]+-ion im-+[press]+-ive sup-+[press]
+ject|in-+[ject] in-+[ject]+-ion re-+[ject] re-+[ject]+-ion pro-+[ject] pro-+[ject]+-ion ob-+[ject] ob-+[ject]+-ion sub-+[ject] sub-+[ject]+-ive ad-+[ject]+-ive
+mit|ad-+[mit] ad-+[miss]+-ion per-+[mit] per-+[miss]+-ion com-+[mit] com-+[mit]+-ment com-+[mit]+-tee sub-+[mit] sub-+[miss]+-ion trans-+[mit] trans-+[miss]+-ion dis-+[miss] dis-+[miss]+-al e-+[mit] e-+[miss]+-ion [miss]+-ion pro-+[mise] com-+pro-+[mise]
+fer|of-+[fer] pre-+[fer] pre-+[fer]+-ence re-+[fer] re-+[fer]+-ence re-+[fer]+-ee trans-+[fer] dif-+[fer] dif-+[fer]+-ence dif-+[fer]+-ent in-+dif-+[fer]+-ent suf-+[fer] suf-+[fer]+-ing in-+[fer] con-+[fer]+-ence
+pon|[pose] [pos]+-ition [pos]+-itive com-+[pose] com-+[pos]+-ition com-+[pos]+-er com-+[pound] pro-+[pose] pro-+[pos]+-al sup-+[pose] sup-+[pos]+-ed op-+[pose] op-+[pos]+-ition op-+[pos]+-ite de-+[pos]+-it ex-+[pose] ex-+[pos]+-ure im-+[pose] post-+[pone] dis-+[pose]
+struct|[struct]+-ure [struct]+-ur+-al con-+[struct] con-+[struct]+-ion re-+con-+[struct] re-+con-+[struct]+-ion in-+[struct] in-+[struct]+-ion in-+[struct]+-or in-+[stru]+-ment de-+[stroy] de-+[struct]+-ion de-+[struct]+-ive
+form|[form] [form]+-al in-+[form]+-al [form]+-at [form]+-ation re-+[form] trans-+[form] trans-+[form]+-ation uni-+[form] con-+[form] in-+[form] in-+[form]+-ation
+vert|con-+[vert] con-+[vers]+-ion re-+[verse] re-+[vers]+-al di-+[verse] di-+[vers]+-ity di-+[vert] di-+[vers]+-ion [verse] [vers]+-ion con-+[vers]+-ation con-+[verse] contro-+[vers]+-y uni-+[verse] uni-+[vers]+-al [vertic]+-al ad-+[vert]+-ise ad-+[vert]+-ise+-ment
+ced|ac-+[cess] ac-+[cess]+-ible pro-+[ceed] pro-+[cess] pro-+[cess]+-ion pre-+[cede] pre-+[ced]+-ent suc-+[ceed] suc-+[cess] suc-+[cess]+-ful suc-+[cess]+-ive ex-+[cess] ex-+[cess]+-ive ex-+[ceed] con-+[cede]
+pel|com-+[pel] com-+[puls]+-ive com-+[puls]+-ory im-+[pulse] im-+[puls]+-ive ex-+[pel] re-+[pel] [pulse] pro-+[pel]+-ler pro-+[pel]
+tend|[tend] [tend]+-ency [tense] [tens]+-ion in-+[tense] in-+[tens]+-ive in-+[tens]+-ify in-+[tend] in-+[tent]+-ion ex-+[tend] ex-+[tens]+-ion ex-+[tens]+-ive at-+[tend] at-+[tent]+-ion at-+[tent]+-ive pre-+[tend] con-+[tend]
+tain|con-+[tain] con-+[tain]+-er re-+[tain] ob-+[tain] main+[tain] main+[ten]+-ance sus-+[tain] sus-+[tain]+-able enter+[tain] enter+[tain]+-ment con-+[tin]+-ue con-+[tin]+-u+-ous con-+[tin]+-u+-al con-+[tent] con-+[tin]+-ent [ten]+-ure [ten]+-ant
+scrib|de-+[scribe] de-+[script]+-ion de-+[script]+-ive pre-+[scribe] pre-+[script]+-ion sub-+[scribe] sub-+[script]+-ion sub-+[scrib]+-er [script] manu+[script] tran-+[script] in-+[scribe] in-+[script]+-ion
+cur-run|[curr]+-ent [curr]+-ent+-ly [course] oc-+[cur] oc-+[curr]+-ence re-+[cur] re-+[curr]+-ent ex-+[curs]+-ion [curr]+-iculum [curs]+-or [curr]+-ency dis-+[course] [cour]+-ier
+act|[act] [act]+-ion [act]+-or [act]+-ress [act]+-ive [act]+-iv+-ity [act]+-ual [act]+-ual+-ly re-+[act] re-+[act]+-ion inter-+[act] inter-+[act]+-ion ex-+[act] [ag]+-ent [ag]+-ency [ag]+-enda
+cap|ac-+[cept] ac-+[cept]+-ance ac-+[cept]+-able ex-+[cept] ex-+[cept]+-ion re-+[ceive] re-+[ceiv]+-er re-+[ceipt] re-+[cept]+-ion per-+[ceive] de-+[ceive] con-+[ceive] con-+[cept] [cap]+-able [cap]+-acity [capt]+-ure [capt]+-ive parti+[cip]+-ate parti+[cip]+-ant anti-+[cip]+-ate oc-+[cup]+-y oc-+[cup]+-ation
+fac|[fact] [fact]+-or [fact]+-ory manu+[fact]+-ure af-+[fect] ef-+[fect] ef-+[fect]+-ive ef-+[fic]+-ient ef-+[fic]+-iency per-+[fect] per-+[fect]+-ion de-+[fect] de-+[fect]+-ive dif-+[fic]+-ult dif-+[fic]+-ulty bene-+[fit] arti+[fic]+-ial [fac]+-ility satis+[fy] satis+[fact]+-ion quali+[fy] simpli+[fy]
+mov|[move] [move]+-ment [mob]+-ile [mob]+-il+-ity auto-+[mob]+-ile [mot]+-ion [mot]+-ive [mot]+-iv+-ation [mot]+-iv+-ate pro-+[mote] pro-+[mot]+-ion e-+[mot]+-ion e-+[mot]+-ion+-al re-+[move] re-+[mov]+-al re-+[mote]
+sta|[state] [state]+-ment [stat]+-ion [stat]+-ion+-ary [stat]+-ue [stat]+-us [sta]+-ble [sta]+-bil+-ity con-+[stant] in-+[stan]+-ce in-+[stant] in-+[sist] re-+[sist] re-+[sist]+-ance as-+[sist] as-+[sist]+-ance con-+[sist] con-+[sist]+-ent ex-+[ist] ex-+[ist]+-ence con-+[stit]+-ute in-+[stit]+-ution sub-+[stit]+-ute [stat]+-ist+-ics
+ven|e-+[vent] e-+[vent]+-ual e-+[vent]+-ual+-ly in-+[vent] in-+[vent]+-ion in-+[vent]+-or pre-+[vent] pre-+[vent]+-ion con-+[vent]+-ion con-+[vent]+-ion+-al con-+[ven]+-ient con-+[ven]+-ience ad-+[vent]+-ure ad-+[vent]+-ur+-ous [ven]+-ue inter-+[vene]
+voc|[voice] [voc]+-al [voc]+-al+-ize [voc]+-abul+-ary [voc]+-ation [voc]+-ation+-al ad-+[voc]+-ate e-+[voke] pro-+[voke] in-+[voke] re-+[voke]
+graph|[graph] [graph]+-ic [graph]+-ics geo-+[graph]+-y geo-+[graph]+-ic photo-+[graph] photo-+[graph]+-er photo-+[graph]+-y auto-+[graph] bio-+[graph]+-y para-+[graph] dia-+[gram] tele-+[gram] pro-+[gram] pro-+[gram]+-me [gram]+-mar
+log|[log]+-ic [log]+-ic+-al il-+[log]+-ic+-al dia-+[log]+-ue dia-+[log] mono-+[log]+-ue cata-+[log]+-ue cata-+[log] ana-+[log]+-y apo-+[log]+-y apo-+[log]+-ize bio-+[log]+-y geo-+[log]+-y techno-+[log]+-y psycho-+[log]+-y eco-+[log]+-y
+bio|[bio]+-logy [bio]+-log+-ical [bio]+-log+-ist [bio]+-graph+-y auto-+[bio]+-graph+-y [bio]+diversity [bio]+technology anti-+[bio]+-tic [bio]+degrad+-able
+geo|[geo]+-graph+-y [geo]+-graph+-ic [geo]+-graph+-ical [geo]+-graph+-er [geo]+-logy [geo]+-log+-ical [geo]+-log+-ist [geo]+-metry [geo]+-metr+-ic [geo]+polit+-ical [geo]+therm+-al
+chron|[chron]+-ic [chron]+-icle [chrono]+-logy [chrono]+-log+-ical syn-+[chron]+-ize [chrono]+-meter
+auto|[auto]+mat+-ic [auto]+mat+-ic+-al+-ly [auto]+mobile [auto]+mat+-ion [auto]+bio+-graph+-y [auto]+bio+-graph+-ical [auto]+nom+-y [auto]+nom+-ous [auto]+-graph
+tele|[tele]+-phone [tele]+vision [tele]+-graph [tele]+-gram [tele]+-scope [tele]+scop+-ic [tele]+com [tele]+communication [tele]+communication+-s
+micro|[micro]+-phone [micro]+-scope [micro]+scop+-ic [micro]+wave [micro]+be [micro]+chip [micro]+organism
+phon|[phone] tele-+[phone] micro-+[phone] head+[phone] ear+[phone] [phon]+-etic [phon]+-etic+-s [phono]+-logy homo-+[phone] sym-+[phon]+-y
+phot|[photo] [photo]+-graph [photo]+-graph+-er [photo]+-graph+-y [photo]+-graph+-ic [photo]+copy [photo]+cop+-ier [photo]+synthesis
+therm|[therm]+-al [thermo]+-meter [therm]+-os [thermo]+stat geo-+[therm]+-al hypo-+[therm]+-ia
+hydr|[hydr]+-ate [hydr]+-ation de-+[hydr]+-at+-ed de-+[hydr]+-ation [hydro-]+-gen [hydr]+aul+-ic [hydro-]+electric [hydro-]+power
+cred|[cred]+-it [cred]+-ible in-+[cred]+-ible in-+[cred]+-ib+-ly [cred]+-ib+-ility dis-+[cred]+-it [cred]+-ent+-ial [cred]+-ent+-ial+-s
+fid|con-+[fide] con-+[fid]+-ent con-+[fid]+-ence con-+[fid]+-ent+-ial [fid]+-el+-ity dif-+[fid]+-ent
+fin|[fin]+-al [fin]+-al+-ly [fin]+-ish [fin]+-al+-ity [fin]+-ite in-+[fin]+-ite in-+[fin]+-ity de-+[fine] de-+[fin]+-ition de-+[fin]+-ite de-+[fin]+-ite+-ly in-+de-+[fin]+-ite con-+[fine] re-+[fine]
+flu|[flu]+-ent [flu]+-ency [flu]+-ent+-ly [flu]+-id in-+[flu]+-ence in-+[flu]+-ent+-ial in-+[flu]+-enza [flux] in-+[flux] [fluct]+-uate
+grad|[grade] [grad]+-ual [grad]+-ual+-ly [grad]+-uate [grad]+-uation under-+[grad]+-uate pro-+[gress] pro-+[gress]+-ive con-+[gress] ag-+[gress]+-ive ag-+[gress]+-ion re-+[gress] de-+[gree]
+loc|[loc]+-al [loc]+-al+-ly [loc]+-al+-ity [loc]+-ate [loc]+-ation re-+[loc]+-ate re-+[loc]+-ation dis-+[loc]+-ate
+manu|[manu]+-al [manu]+-al+-ly [manu]+fact+-ure [manu]+fact+-ur+-er [manu]+script [man]+-age [man]+-ag+-er [man]+-age+-ment [man]+-ipul+-ate [mani]+cure
+mar|[mar]+-ine sub-+[mar]+-ine [mar]+-itime [mar]+-ina [mar]+-iner
+mem|[memor]+-y [memor]+-ial [memor]+-able [memor]+-ize re-+[memb]+-er re-+[membr]+-ance com-+[memor]+-ate com-+[memor]+-ation
+ment|[ment]+-al [ment]+-al+-ly [ment]+-al+-ity de-+[ment]+-ia de-+[ment]+-ed
+min|[min]+-or [min]+-or+-ity [min]+-imum [min]+-im+-ize [min]+-im+-al [min]+-ute di-+[min]+-ish [min]+-us
+nov|[nov]+-el [nov]+-el+-ty [nov]+-ice in-+[nov]+-ate in-+[nov]+-ation in-+[nov]+-ative re-+[nov]+-ate re-+[nov]+-ation
+ord|[ord]+-er [ord]+-er+-ly dis-+[ord]+-er [ord]+-er+-li+-ness [ordin]+-ary extra-+[ordin]+-ary co-+[ordin]+-ate co-+[ordin]+-ation sub-+[ordin]+-ate [ordin]+-al
+pat|[pat]+-ient [pat]+-ience im-+[pat]+-ient im-+[pat]+-ience [pass]+-ion [pass]+-ion+-ate com-+[pass]+-ion com-+[pass]+-ion+-ate+-ly [pass]+-ive
+ped|[ped]+-al [ped]+-estrian [ped]+-estal ex-+[ped]+-ition im-+[pede] [pedo]+-meter
+pend|de-+[pend] de-+[pend]+-ent in-+de-+[pend]+-ent in-+de-+[pend]+-ence sus-+[pend] sus-+[pens]+-ion [pend]+-ing ex-+[pense] ex-+[pens]+-ive [spend] ex-+[pend] ex-+[pend]+-iture com-+[pens]+-ate com-+[pens]+-ation [pens]+-ion
+plaud|ap-+[plaud] ap-+[plause] ex-+[plode] ex-+[plos]+-ion ex-+[plos]+-ive im-+[plos]+-ion im-+[plode]
+plen|[plen]+-ty [plen]+-ti+-ful com-+[plete] com-+[plete]+-ly com-+[plet]+-ion in-+com-+[plete] com-+[ple]+-ment sup-+[ple]+-ment re-+[plen]+-ish
+plic|ap-+[ply] ap-+[plic]+-ation ap-+[plic]+-ant re-+[ply] multi-+[ply] multi-+[ple] multi-+[plic]+-ation sim-+[ple] sim-+[plic]+-ity com-+[plic]+-ate com-+[plic]+-at+-ed com-+[plex] com-+[plex]+-ity im-+[plic]+-it ex-+[plic]+-it im-+[ply] im-+[plic]+-ation
+rupt|inter-+[rupt] inter-+[rupt]+-ion dis-+[rupt] dis-+[rupt]+-ion e-+[rupt] e-+[rupt]+-ion ab-+[rupt] ab-+[rupt]+-ness bank+[rupt] bank+[rupt]+-cy cor-+[rupt] cor-+[rupt]+-ion
+sequ|[sequ]+-ence con-+[sequ]+-ence con-+[sequ]+-ent+-ly sub-+[sequ]+-ent sub-+[sequ]+-ent+-ly [sequ]+-el [sec]+-ond [sec]+-ond+-ary con-+[secut]+-ive pur-+[sue] pur-+[su]+-it
+sent|[sense] [sens]+-ible [sens]+-itive [sens]+-itiv+-ity [sens]+-ation [sens]+-ory non-+[sense] [sent]+-iment [sent]+-iment+-al con-+[sent] dis-+[sent] re-+[sent] re-+[sent]+-ment
+serv|re-+[serve] re-+[serv]+-ation pre-+[serve] pre-+[serv]+-ation con-+[serve] con-+[serv]+-ation ob-+[serve] ob-+[serv]+-ation ob-+[serv]+-er
+sign|[sign] [sign]+-al [sign]+-ature [sign]+post [sign]+board as-+[sign] as-+[sign]+-ment de-+[sign] de-+[sign]+-er de-+[sign]+-ate re-+[sign] re-+[sign]+-ation [sign]+ific+-ant [sign]+ific+-ance
+simil|[simil]+-ar [simil]+-ar+-ly [simil]+-ar+-ity [simul]+-ate [simul]+-ation [simul]+-taneous [simul]+-taneous+-ly re-+[semble] re-+[sembl]+-ance as-+[simil]+-ate
+sol|[sole] [sole]+-ly [solo] [sol]+-itude [sol]+-itary
+spec|[spec]+-ies [speci]+-al [speci]+-al+-ly [speci]+-al+-ist [speci]+-al+-ize [speci]+fic [speci]+fic+-al+-ly [speci]+-fy [speci]+-men [speci]+fic+-ation
+spir|[spir]+-it [spir]+-it+-ual in-+[spire] in-+[spir]+-ation in-+[spir]+-ed a-+[spire] a-+[spir]+-ation ex-+[pire] ex-+[pir]+-ation re-+[spire] re-+[spir]+-atory per-+[spire]
+strict|[strict] [strict]+-ly re-+[strict] re-+[strict]+-ion re-+[strict]+-ive di-+[strict] [strain] con-+[strain] con-+[strain]+-t [string]+-ent
+sum|as-+[sume] as-+[sumpt]+-ion con-+[sume] con-+[sum]+-er con-+[sumpt]+-ion re-+[sume] re-+[sumpt]+-ion pre-+[sume] pre-+[sumpt]+-ion
+tact|con-+[tact] in-+[tact] [tact] [tact]+-ile [tang]+-ible in-+[tang]+-ible con-+[tag]+-ious con-+[tag]+-ion
+temp|[tempo] [tempor]+-ary [tempor]+-ari+-ly con-+[tempor]+-ary [tempor]+-al ex-+[tempore]
+termin|[term] [termin]+-al [termin]+-ate [termin]+-ation de-+[termine] de-+[termin]+-ation de-+[termin]+-ed in-+de-+[termin]+-ate
+terr|[terr]+-ain [terr]+-itory [terr]+-itori+-al [terr]+-ace [terr]+-estrial [terr]+-arium extra-+[terr]+-estrial
+test|[test]+-ify [test]+-imony [test]+-imoni+-al at-+[test] pro-+[test] pro-+[test]+-er con-+[test] con-+[test]+-ant
+text|[text] [text]+book [text]+-ile [text]+-ure con-+[text] con-+[text]+-ual pre-+[text]
+tort|[tort]+-ure [tort]+-ur+-er dis-+[tort] dis-+[tort]+-ion re-+[tort] con-+[tort]
+trib|[trib]+-ute con-+[trib]+-ute con-+[trib]+-ution con-+[trib]+-ut+-or dis-+[trib]+-ute dis-+[trib]+-ution re-+dis-+[trib]+-ute at-+[trib]+-ute at-+[trib]+-ution
+trud|in-+[trude] in-+[trus]+-ion in-+[trus]+-ive in-+[trud]+-er pro-+[trude] pro-+[trus]+-ion ex-+[trude]
+urb|[urb]+-an sub-+[urb]+-an sub-+[urb] [urb]+-an+-ize [urb]+-an+-ization
+vac|[vac]+-ant [vac]+-ancy [vac]+-ate [vac]+-ation [vac]+-uum e-+[vac]+-u+-ate e-+[vac]+-u+-ation [vain] [van]+-ity [van]+-ish
+val|[val]+-ue [val]+-u+-able in-+[val]+-u+-able e-+[val]+-u+-ate e-+[val]+-u+-ation [val]+-id [val]+-id+-ity a-+[vail]+-able a-+[vail]+-ab+-ility pre-+[vail] pre-+[val]+-ent equi-+[val]+-ent
+var|[var]+-y [vari]+-ous [vari]+-ety [vari]+-ed [vari]+-able [vari]+-ation in-+[vari]+-ab+-ly in-+[vari]+-able
+ver|[ver]+-y [ver]+-ify [ver]+-ific+-ation [ver]+-ifi+-able [ver]+-acity [ver]+dict
+via|[via] ob-+[vi]+-ous ob-+[vi]+-ous+-ly pre-+[vi]+-ous pre-+[vi]+-ous+-ly de-+[vi]+-ate de-+[vi]+-ation tri-+[vi]+-al
+vict|[vict]+-ory [vict]+-ori+-ous [vict]+-or con-+[vince] con-+[vict]+-ion con-+[vict] in-+[vinc]+-ible
+viv|[viv]+-id [viv]+-id+-ly [vit]+-al [vit]+-al+-ity sur-+[vive] sur-+[viv]+-al sur-+[viv]+-or re-+[vive] re-+[viv]+-al
+volv|e-+[volve] e-+[volut]+-ion e-+[volut]+-ion+-ary re-+[volve] re-+[volut]+-ion re-+[volut]+-ion+-ary in-+[volve] in-+[volve]+-ment [vol]+-ume
+ann|[ann]+-ual [ann]+-ual+-ly [ann]+-iversary bi-+[enn]+-ial per-+[enn]+-ial mill+[enn]+-ium
+aud|[aud]+-io [aud]+-ience [aud]+-ible in-+[aud]+-ible [aud]+-itorium [aud]+-it [aud]+-itor [aud]+-ition
+bene|[bene-]+fit [bene-]+fic+-ial [bene-]+fici+-ary [bene-]+vol+-ent [bene-]+vol+-ence [bene-]+factor
+brev|[brief] [brief]+-ly [brief]+-ing ab-+[brev]+-i+-ate ab-+[brev]+-i+-ation [brev]+-ity
+cad|[case] ac-+[cid]+-ent ac-+[cid]+-ent+-al ac-+[cid]+-ent+-al+-ly in-+[cid]+-ent in-+[cid]+-ent+-al oc-+[cas]+-ion oc-+[cas]+-ion+-al oc-+[cas]+-ion+-al+-ly co-+in-+[cide] co-+in-+[cid]+-ence de-+[cay]
+cent|[cent] [cent]+-ury [cent]+-enary [cent]+-ennial per-+[cent] per-+[cent]+-age [centi]+-meter [centi]+-metre
+cert|[cert]+-ain [cert]+-ain+-ly [cert]+-ain+-ty un-+[cert]+-ain un-+[cert]+-ain+-ty [cert]+-ific+-ate [cert]+-ify [cert]+-ific+-ation as-+[cert]+-ain
+cis|de-+[cide] de-+[cis]+-ion de-+[cis]+-ive pre-+[cise] pre-+[cis]+-ion pre-+[cise]+-ly con-+[cise] [sciss]+-or+-s in-+[cis]+-ion
+cit|[cite] [cit]+-ation re-+[cite] re-+[cit]+-ation ex-+[cite] ex-+[cit]+-ed ex-+[cit]+-ing ex-+[cite]+-ment in-+[cite]
+clam|[claim] re-+[claim] [claim]+-able ac-+[claim] ex-+[claim] ex-+[clam]+-ation pro-+[claim] pro-+[clam]+-ation de-+[claim]
+clud|in-+[clude] in-+[clus]+-ion in-+[clus]+-ive ex-+[clude] ex-+[clus]+-ion ex-+[clus]+-ive con-+[clude] con-+[clus]+-ion con-+[clus]+-ive [close] [clos]+-ure
+cogn|re-+[cogn]+-ize re-+[cogn]+-ise re-+[cogn]+-ition re-+[cogn]+-iz+-able [cogn]+-ition [cogn]+-itive in-+[cogn]+-ito
+cord|[cord]+-ial [cord]+-ial+-ity [cour]+-age [cour]+-age+-ous en-+[cour]+-age en-+[cour]+-age+-ment dis-+[cour]+-age ac-+[cord] ac-+[cord]+-ance dis-+[cord] re-+[cord] re-+[cord]+-er
+corp|[corpse] [corpor]+-ation [corpor]+-ate in-+[corpor]+-ate in-+[corpor]+-ation [corpor]+-al [corpus]
+cult|[cult]+-ure [cult]+-ur+-al [cult]+-iv+-ate [cult]+-iv+-ation agri-+[cult]+-ure agri-+[cult]+-ur+-al horti-+[cult]+-ure multi-+[cult]+-ur+-al [cult]
+cur-care|[cure] [cur]+-able in-+[cur]+-able [cur]+-ious [cur]+-ios+-ity [cur]+-ious+-ly [cur]+-ator se-+[cure] se-+[cur]+-ity in-+se-+[cure] ac-+[cur]+-ate ac-+[cur]+-acy
+dem|[demo]+-cracy [demo]+-crat+-ic [demo]+-crat [demo]+-graph+-ic [demo]+-graph+-ic+-s epi-+[dem]+-ic pan-+[dem]+-ic
+equ|[equ]+-al [equ]+-al+-ly [equ]+-al+-ity un-+[equ]+-al in-+[equ]+-al+-ity [equ]+-ate [equ]+-ation [equi]+val+-ent [equi]+val+-ence [equ]+-ator [equi]+librium
+err|[err]+-or [err] [err]+-ant [err]+-oneous [err]+-atic
+ferv|[ferv]+-ent [ferv]+-or [ferv]+-our [ferv]+-id ef-+[ferv]+-esc+-ent ef-+[ferv]+-esc+-ence
+flect|[flex] [flex]+-ible [flex]+-ib+-ility in-+[flex]+-ible re-+[flect] re-+[flect]+-ion re-+[flect]+-ive re-+[flex] de-+[flect]
+fort|[fort] [fort]+-ress [fort]+-ify [fort]+-ific+-ation [fort]+-itude [forte] ef-+[fort]
+frag|[frag]+-ile [frag]+-il+-ity [frag]+-ment [frag]+-ment+-ation [fract]+-ure [fract]+-ion [fract]+-ion+-al
+fund|[fund] [fund]+-ing [fund]+-ament+-al [found] [found]+-er [found]+-ation re-+[fund]
+gen|[gene] [gen]+-etic [gen]+-etic+-s [gener]+-ation [gener]+-ate [gener]+-ator [gener]+-al [gener]+-al+-ly [gener]+-ous [gener]+-os+-ity [gend]+-er [gen]+-ius [gen]+-re
+grat|[grate]+-ful [grate]+-ful+-ly [grat]+-itude con-+[grat]+-ul+-ate con-+[grat]+-ul+-ation con-+[grat]+-ul+-ation+-s [grat]+-ify [grat]+-ific+-ation [grace] [grac]+-ious
+grav|[grav]+-ity [grav]+-it+-ation [grav]+-it+-ation+-al [grave] [grave]+-ly ag-+[grav]+-ate
+hab|[hab]+-it [hab]+-it+-ual [hab]+-it+-at in-+[hab]+-it in-+[hab]+-it+-ant [hab]+-it+-ation ex-+[hib]+-it ex-+[hib]+-it+-ion pro-+[hib]+-it pro-+[hib]+-it+-ion in-+[hib]+-it
+her|ad-+[here] ad-+[her]+-ence ad-+[hes]+-ive co-+[here] co-+[her]+-ent co-+[her]+-ence co-+[hes]+-ion [hes]+-it+-ate [hes]+-it+-ation
+hum|[hum]+-an [hum]+-an+-ity [hum]+-an+-e [hum]+-an+-itari+-an [hum]+-ble [hum]+-ili+-ate [hum]+-ili+-ation [hum]+-us
+jud|[judge] [judg]+-ment [judge]+-ment [judic]+-ial [judic]+-iary pre-+[judice] pre-+[judic]+-ed mis-+[judge]
+jur|[jur]+-y [jur]+-or [just]+-ice in-+[just]+-ice [just] un-+[just] [just]+-ify [just]+-ific+-ation [jur]+-is+diction
+labor|[labor] [labour] [labor]+-er [labour]+-er [labor]+-atory col-+[labor]+-ate col-+[labor]+-ation e-+[labor]+-ate [labor]+-ious

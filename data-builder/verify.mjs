@@ -2,14 +2,16 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { affixes as affixSources, selectedGroups, sourceJson } from './content.mjs';
+import { affixes as affixSources, selectedGroups, sourceJson, sourceLines } from './content.mjs';
+import { hasReviewedRoot, minimumRootWords } from './root-members.mjs';
+import { attestedGaokaoWords, hanLength as han, isTemplatedExam, maxOpeningShare, topStoryOpening } from './quality.mjs';
 
 export const files = ['units', 'words', 'affixes', 'phrases', 'confusables', 'boss_quizzes'];
 const difficulties = new Set(['基础高频', '进阶引申']);
 const categories = new Set(['core_verb', 'prep_collocation', 'root_derived', 'confusable_synonym']);
 const roles = new Set(['prefix', 'root', 'suffix', 'base']);
 const lexicalSource = new Map(sourceJson('lexicon.json').map(row => [row[0], row]));
-const han = text => (text.match(/\p{Script=Han}/gu) ?? []).length;
+const additionalLexicon = new Set(sourceLines('reading-lexicon.txt').map(line => line.split('|')[0]));
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 const blankCount = sentence => (sentence?.match(/___/g) ?? []).length;
 const ipa = value => /^\/[^/\uFFFD\d]+\/$/u.test(value ?? '');
@@ -51,6 +53,11 @@ export function verify(dataset) {
   const links = { wordIds: wordIndex, phraseIds: phraseIndex, bossQuizIds: bossIndex };
   let brokenReferences = 0;
   let basicRootViolations = 0;
+  let rootWords = 0;
+  let reviewedRootWords = 0;
+  let gaokaoListWords = 0;
+  let gaokaoPastPaperWords = 0;
+  let templatedExamSentences = 0;
   const reference = (condition, message) => {
     if (!condition) brokenReferences++;
     check(condition, message);
@@ -66,6 +73,7 @@ export function verify(dataset) {
         [unit.coreMeaning, unit.originLanguage, unit.originStory].join(' ')), `${unit.id} lacks an Old English origin note`);
     }
     check(unit.wordIds?.length > 0, `${unit.id} has no vocabulary`);
+    if (unit.kind === 'root') check(unit.wordIds?.length >= minimumRootWords, `${unit.id} needs at least ${minimumRootWords} cognates`);
     check(unit.phraseIds?.length > 0, `${unit.id} has no phrases`);
     check(unit.bossQuizIds?.length >= 3 && unit.bossQuizIds?.length <= 5, `${unit.id} must have 3–5 boss quizzes`);
     for (const [field, children] of Object.entries(links)) {
@@ -81,28 +89,41 @@ export function verify(dataset) {
     const id = word.id;
     text(word, ['spelling', 'pos', 'usIpa', 'difficulty', 'morphemeSummary', 'shortMeaning', 'fullMeaning',
       'evolutionChain', 'etymologyPath', 'memoryStory'], id);
-    check(lexicalSource.get(word.spelling)?.[1], `${id} is absent from both Gaokao source lists`);
+    const unit = unitIndex.get(word.unitId);
+    const knownRoot = unit?.kind === 'root' && hasReviewedRoot(word);
+    if (lexicalSource.get(word.spelling)?.[1]) gaokaoListWords++;
+    else {
+      check(knownRoot && (lexicalSource.has(word.spelling) || additionalLexicon.has(word.spelling)),
+        `${id} is neither sourced Gaokao vocabulary nor a reviewed reading extension`);
+      if (attestedGaokaoWords.has(word.spelling)) gaokaoPastPaperWords++;
+    }
     check(/^[a-z]+(?:[-'][a-z]+)*$/i.test(word.spelling), `${id} is not a single vocabulary headword`);
     check(ipa(word.usIpa), `${id} has malformed IPA ${word.usIpa}`);
     check(difficulties.has(word.difficulty), `${id} has an invalid difficulty`);
     check(/^\p{Script=Han}{2,5}$/u.test(word.shortMeaning), `${id} invalid short meaning: ${word.shortMeaning}`);
     const storyLength = han(word.memoryStory ?? '');
-    check(storyLength >= 50 && storyLength <= 80, `${id} memory story has ${storyLength} Han characters`);
-    const unit = unitIndex.get(word.unitId);
+    check(storyLength >= 50 && [...(word.memoryStory ?? '').trim()].length <= 80,
+      `${id} memory story needs at least 50 Han characters and at most 80 characters total`);
     reference(unit?.wordIds?.includes(id), `${id} has no matching unit wordIds reference`);
     check(Array.isArray(word.morphemes) && word.morphemes.length > 0, `${id} lacks morphemes`);
     for (const part of word.morphemes ?? []) {
       text(part, ['text', 'role', 'meaning'], id + '.morphemes');
       check(roles.has(part.role), `${id} has an invalid morpheme role`);
     }
-    if (unit?.kind === 'old_english_theme') {
+    if (unit?.kind === 'root') {
+      rootWords++;
+      if (knownRoot) reviewedRootWords++;
+      check(knownRoot, `${id} lacks the reviewed root and morphemes for ${unit.id}`);
+    } else if (unit?.kind === 'old_english_theme') {
       const clean = word.morphemeSummary === '基础词' && word.morphemes?.length === 1 &&
         word.morphemes[0].role === 'base' && word.morphemes[0].text === word.spelling &&
-        word.morphemes[0].meaning?.includes('古英语基础词');
+        ['古英语基础词', '专题基础词（整词）'].includes(word.morphemes[0].meaning);
       if (!clean) basicRootViolations++;
       check(clean, `${id} has a fabricated morpheme split in a basic theme`);
     }
     const ex = word.examples ?? {};
+    if (isTemplatedExam(ex.examEn)) templatedExamSentences++;
+    check(!isTemplatedExam(ex.examEn), `${id} has a templated exam sentence`);
     text(ex, ['clozeEn', 'clozeZh', 'dailyEn', 'dailyZh', 'examEn', 'examZh'], id + '.examples');
     check(blankCount(ex.clozeEn) === 1 && tokenize(ex.clozeEn ?? '').length <= 12, `${id} has an invalid cloze`);
     const english = [ex.clozeEn?.replace('___', word.spelling), ex.dailyEn, ex.examEn].map(value => value?.toLowerCase());
@@ -110,6 +131,8 @@ export function verify(dataset) {
     check(Array.isArray(word.distractors) && word.distractors.length === 3 && new Set(word.distractors).size === 3 &&
       word.distractors.every(value => value !== word.spelling && spellings.has(value)), `${id} has invalid distractors`);
   }
+  const topOpening = topStoryOpening(words);
+  check(topOpening.share < maxOpeningShare, `Memory stories overuse the opening ${topOpening.opening}`);
   for (const affix of affixes) {
     text(affix, ['affix', 'kind', 'coreMeaning', 'posEffect'], affix.id);
     check(['prefix', 'suffix'].includes(affix.kind), `${affix.id} has an invalid kind`);
@@ -153,7 +176,7 @@ export function verify(dataset) {
     text(quiz, ['unitId', 'targetWord', 'meaningZh', 'coreRoot', 'rootMeaning', 'correctOption', 'explanationZh'], quiz.id);
     reference(unitIndex.get(quiz.unitId)?.bossQuizIds?.includes(quiz.id), `${quiz.id} has no matching unit bossQuizIds reference`);
     check(quiz.options?.length === 4 && new Set(quiz.options).size === 4 && quiz.options.includes(quiz.correctOption), `${quiz.id} needs four distinct options including the correct option`);
-    check(lexicalSource.has(quiz.targetWord), `${quiz.id} has an unverified target word`);
+    check(lexicalSource.has(quiz.targetWord) || additionalLexicon.has(quiz.targetWord), `${quiz.id} has an unverified target word`);
     const unit = unitIndex.get(quiz.unitId);
     if (unit?.kind === 'old_english_theme') {
       const clean = quiz.coreRoot === '古英语基础词' && quiz.rootMeaning === unit.coreMeaning &&
@@ -168,7 +191,10 @@ export function verify(dataset) {
   }
   if (errors.length) assert.fail(`Curriculum failed ${errors.length} checks:\n${errors.slice(0, 80).join('\n')}`);
   return {
-    units: units.length, rootUnits: 120, basicThemes: 40, words: words.length, affixes: affixes.length,
+    units: units.length, rootUnits: 120, basicThemes: 40, words: words.length, gaokaoListWords, gaokaoPastPaperWords,
+    readingExtensions: words.length - gaokaoListWords - gaokaoPastPaperWords, affixes: affixes.length,
+    rootWords, reviewedRootWords, minimumRootWords: Math.min(...units.filter(unit => unit.kind === 'root').map(unit => unit.wordIds.length)),
+    templatedExamSentences, topStoryOpening: topOpening,
     phrases: phrases.length, phraseCategories: phraseCounts, confusables: confusables.length,
     confusableQuestions: confusables.reduce((total, group) => total + group.questions.length, 0),
     bossQuizzes: bosses.length, bossMinimum: Math.min(...units.map(unit => unit.bossQuizIds.length)),

@@ -87,10 +87,30 @@ export function LearnScreen({
     [unitProgressMap]
   );
 
+  const hasLockedReview = dailySession.lockedTotal > 0;
+  const displayPct = hasLockedReview ? dailySession.percentage : 0;
   const total = Math.max(1, dailySession.lockedTotal);
   const cyanW = `${Math.min(100, (dailySession.passedCount / total) * 100)}%` as const;
   const amberW = `${Math.min(100, (dailySession.relearningCount / total) * 100)}%` as const;
-  const estMin = Math.max(1, Math.ceil(dailySession.queue.length * 0.25));
+  const estMin = dailySession.queue.length === 0 ? 0 : Math.max(1, Math.ceil(dailySession.queue.length * 0.25));
+
+  const isUnitUnlocked = (unit: RootUnit): boolean => {
+    const gIdx = units.findIndex((u) => u.id === unit.id);
+    if (gIdx <= 0) return true;
+    if ((unitProgressMap[unit.id]?.completedNodes.length ?? 0) > 0) return true;
+    const prevUnit = units[gIdx - 1];
+    return Boolean(prevUnit && unitProgressMap[prevUnit.id]?.completedNodes.includes('boss'));
+  };
+
+  const nextStudyTarget = useMemo<{ unit: RootUnit; node: NodeType } | null>(() => {
+    const order: NodeType[] = ['intro', 'core', 'deep', 'phrase', 'boss'];
+    for (const u of units) {
+      const done = unitProgressMap[u.id]?.completedNodes ?? [];
+      const missing = order.find((n) => !done.includes(n));
+      if (missing) return { unit: u, node: missing };
+    }
+    return units[0] ? { unit: units[0], node: 'intro' } : null;
+  }, [units, unitProgressMap]);
 
   return (
     <View style={{ flex: 1 }}>
@@ -126,12 +146,12 @@ export function LearnScreen({
           <View style={styles.stickyPillContent}>
             <DualProgressRing
               size={28}
-              outerPercent={dailySession.percentage}
-              innerPercent={dailySession.firstPassRate}
+              outerPercent={displayPct}
+              innerPercent={hasLockedReview ? dailySession.firstPassRate : 0}
               palette={palette}
             />
             <Text style={[styles.stickyPct, { color: palette.textPrimary }]}>
-              {dailySession.percentage}%
+              {displayPct}%
             </Text>
             <Text style={[styles.stickyInfo, { color: palette.textSecondary }]} numberOfLines={1}>
               今日复习 {dailySession.passedCount}/{dailySession.lockedTotal}
@@ -158,7 +178,7 @@ export function LearnScreen({
         <View style={styles.brandRow}>
           <View>
             <Text style={[styles.brandEyebrow, { color: palette.accentSecondary }]}>
-              ETYMOS · 3500 ROOT ENGINE
+              ETYMOS · 3500 词
             </Text>
             <Text style={[styles.brandHeading, { color: palette.textPrimary }]}>词根星轨</Text>
           </View>
@@ -173,89 +193,132 @@ export function LearnScreen({
             ]}
           >
             <Tag size={13} color={palette.accentPrimary} />
-            <Text style={{ color: palette.textPrimary, fontSize: 12, fontWeight: '600' }}>
+            <Text style={{ color: palette.textPrimary, fontSize: 12.5, fontWeight: '600' }}>
               词缀表 {affixes.length}
             </Text>
           </Pressable>
         </View>
 
-        {/* MODULE 2: Daily Review Hero Dashboard Card */}
-        <ObsidianCard palette={palette} active style={{ gap: 14, padding: 18 }}>
-          <View style={styles.heroTopRow}>
-            {/* Left Half: Monospace 36pt Percentage */}
-            <View style={{ flex: 1, gap: 4 }}>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-                <Text style={{ color: palette.textSecondary, fontSize: 12, fontWeight: '600' }}>
-                  今日复习完成度
+        {/* Dynamic Hero Card: New/No-due users see direct Learn CTA; Returning users with due reviews see Review % Dashboard */}
+        {!hasLockedReview && nextStudyTarget ? (
+          <ObsidianCard palette={palette} active style={{ gap: 14, padding: 18 }}>
+            <View style={styles.heroTopRow}>
+              <View style={{ flex: 1, gap: 6 }}>
+                <Text style={{ color: palette.accentSecondary, fontSize: 12, fontWeight: '600' }}>
+                  今日学习 · {nextStudyTarget.unit.code}
                 </Text>
-                {dailySession.bonusCount > 0 && (
-                  <PillBadge
-                    label={`+${dailySession.bonusCount} 额外巩固`}
-                    color={palette.accentSecondary}
-                    bgColor="rgba(45,212,191,0.14)"
-                    mono
-                  />
-                )}
+                <Text style={{ color: palette.textPrimary, fontSize: 20, fontWeight: '700' }} numberOfLines={1}>
+                  {nextStudyTarget.unit.title}
+                </Text>
+                <Text style={[styles.heroSubMono, { color: palette.textSecondary }]}>
+                  今日新词 {dailySession.newLearnedToday} / {preferences.dailyNewTarget} · 约 5 min
+                </Text>
               </View>
-              <OdometerNumber
-                value={dailySession.percentage}
-                size={36}
-                color={
-                  dailySession.percentage >= 100 ? palette.accentSecondary : palette.textPrimary
-                }
-                reducedMotion={preferences.motionLevel === 'reduced'}
-              />
-              <Text style={[styles.heroSubMono, { color: palette.textSecondary }]}>
-                已复习 {dailySession.passedCount} / {dailySession.lockedTotal} 词 · 约 {estMin} min
-              </Text>
-            </View>
-
-            {/* Right Half: Dual Concentric Rings + CTA Pill */}
-            <View style={{ alignItems: 'center', gap: 10 }}>
               <DualProgressRing
-                size={58}
-                outerPercent={dailySession.percentage}
-                innerPercent={dailySession.firstPassRate}
+                size={54}
+                outerPercent={Math.min(
+                  100,
+                  Math.round((dailySession.newLearnedToday / Math.max(1, preferences.dailyNewTarget)) * 100)
+                )}
+                innerPercent={0}
                 palette={palette}
               />
-              <Pressable
-                onPress={() => {
-                  triggerLight();
-                  onOpenReview();
-                }}
-                style={[styles.heroCta, { backgroundColor: palette.accentPrimary }]}
-              >
-                <Play size={12} color="#FAFAFA" fill="#FAFAFA" />
-                <Text style={styles.heroCtaTxt}>
-                  {dailySession.percentage >= 100
-                    ? '强化薄弱词'
-                    : dailySession.passedCount > 0
-                    ? '继续复习'
-                    : '开始复习'}
-                </Text>
-              </Pressable>
             </View>
-          </View>
 
-          {/* 3-Segment Anti-Frustration Progress Bar (4pt) */}
-          <View style={{ gap: 6 }}>
-            <View style={[styles.segTrack, { backgroundColor: palette.trackLocked }]}>
-              <View style={{ width: cyanW, height: 4, backgroundColor: palette.accentSecondary }} />
-              <View style={{ width: amberW, height: 4, backgroundColor: palette.warning }} />
+            <Pressable
+              onPress={() => {
+                triggerLight();
+                onSelectUnitNode(nextStudyTarget.unit, nextStudyTarget.node);
+              }}
+              style={[
+                styles.heroCta,
+                { backgroundColor: palette.accentPrimary, justifyContent: 'center', height: 44, borderRadius: 14 },
+              ]}
+            >
+              <Play size={14} color={palette.onAccentPrimary} fill={palette.onAccentPrimary} />
+              <Text style={[styles.heroCtaTxt, { color: palette.onAccentPrimary, fontSize: 14 }]}>
+                {dailySession.newLearnedToday > 0 ? '继续学习当前单元' : '开始学习本组单词'}
+              </Text>
+            </Pressable>
+          </ObsidianCard>
+        ) : (
+          <ObsidianCard palette={palette} active style={{ gap: 14, padding: 18 }}>
+            <View style={styles.heroTopRow}>
+              <View style={{ flex: 1, gap: 4 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                  <Text style={{ color: palette.textSecondary, fontSize: 12.5, fontWeight: '600' }}>
+                    今日复习完成度
+                  </Text>
+                  {dailySession.bonusCount > 0 && (
+                    <PillBadge
+                      label={`+${dailySession.bonusCount} 额外巩固`}
+                      color={palette.accentSecondary}
+                      bgColor="rgba(45,212,191,0.14)"
+                      mono
+                    />
+                  )}
+                </View>
+                <OdometerNumber
+                  value={displayPct}
+                  size={36}
+                  color={
+                    hasLockedReview && dailySession.percentage >= 100
+                      ? palette.accentSecondary
+                      : palette.textPrimary
+                  }
+                  reducedMotion={preferences.motionLevel === 'reduced'}
+                />
+                <Text style={[styles.heroSubMono, { color: palette.textSecondary }]}>
+                  已复习 {dailySession.passedCount} / {dailySession.lockedTotal} 词 · 约 {estMin} min
+                </Text>
+              </View>
+
+              <View style={{ alignItems: 'center', gap: 10 }}>
+                <DualProgressRing
+                  size={58}
+                  outerPercent={displayPct}
+                  innerPercent={hasLockedReview ? dailySession.firstPassRate : 0}
+                  palette={palette}
+                />
+                <Pressable
+                  onPress={() => {
+                    triggerLight();
+                    onOpenReview();
+                  }}
+                  style={[styles.heroCta, { backgroundColor: palette.accentPrimary }]}
+                >
+                  <Play size={12} color={palette.onAccentPrimary} fill={palette.onAccentPrimary} />
+                  <Text style={[styles.heroCtaTxt, { color: palette.onAccentPrimary }]}>
+                    {dailySession.percentage >= 100
+                      ? '再练薄弱词'
+                      : dailySession.passedCount > 0
+                      ? '继续复习'
+                      : '开始复习'}
+                  </Text>
+                </Pressable>
+              </View>
             </View>
-            <View style={styles.segLegend}>
-              <Text style={[styles.legendItem, { color: palette.accentSecondary }]}>
-                已巩固 {dailySession.passedCount}
-              </Text>
-              <Text style={[styles.legendItem, { color: palette.warning }]}>
-                回炉重测 {dailySession.relearningCount}
-              </Text>
-              <Text style={[styles.legendItem, { color: palette.textMuted }]}>
-                待复习 {dailySession.remainingCount}
-              </Text>
+
+            {/* 3-Segment Anti-Frustration Progress Bar (4pt) */}
+            <View style={{ gap: 6 }}>
+              <View style={[styles.segTrack, { backgroundColor: palette.trackLocked }]}>
+                <View style={{ width: cyanW, height: 4, backgroundColor: palette.accentSecondary }} />
+                <View style={{ width: amberW, height: 4, backgroundColor: palette.warning }} />
+              </View>
+              <View style={styles.segLegend}>
+                <Text style={[styles.legendItem, { color: palette.accentSecondary }]}>
+                  已巩固 {dailySession.passedCount}
+                </Text>
+                <Text style={[styles.legendItem, { color: palette.warning }]}>
+                  需要再练 {dailySession.relearningCount}
+                </Text>
+                <Text style={[styles.legendItem, { color: palette.textMuted }]}>
+                  待复习 {dailySession.remainingCount}
+                </Text>
+              </View>
             </View>
-          </View>
-        </ObsidianCard>
+          </ObsidianCard>
+        )}
 
         {/* Conditional Memory Decay Rescue Capsule */}
         {decayCountTotal > 0 && (
@@ -274,8 +337,8 @@ export function LearnScreen({
           >
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
               <Flame size={15} color={palette.warning} />
-              <Text style={{ color: palette.warning, fontSize: 12.5, fontWeight: '600' }}>
-                记忆半衰期急救队列 · {decayCountTotal} 词即将跌破遗忘临界点
+              <Text style={{ color: palette.warning, fontSize: 13, fontWeight: '600' }}>
+                即将遗忘 · {decayCountTotal} 个词需要优先复习
               </Text>
             </View>
             <ChevronRight size={15} color={palette.warning} />
@@ -333,12 +396,12 @@ export function LearnScreen({
 
         {/* S-Curve Root Star Track Path */}
         <View style={{ marginTop: 4 }}>
-          {displayedUnits.map((unit, idx) => (
+          {displayedUnits.map((unit) => (
             <SCurveUnitPath
               key={unit.id}
               unit={unit}
               progress={unitProgressMap[unit.id]}
-              unlocked={idx < 4 || Boolean(unitProgressMap[unit.id]?.completedNodes.length) || Boolean(focusedUnitId)}
+              unlocked={isUnitUnlocked(unit)}
               palette={palette}
               width={containerWidth}
               reducedMotion={preferences.motionLevel === 'reduced'}

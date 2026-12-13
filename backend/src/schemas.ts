@@ -97,11 +97,20 @@ function uniqueIds<T>(items: T[], key: (item: T) => string) {
   return new Set(items.map(key)).size === items.length;
 }
 
+export const wordEntry = z.object({
+  id, unitId: id, spelling: text, pos: text, usIpa: text, difficulty: z.enum(['基础高频', '进阶引申']),
+  morphemes: z.array(z.object({ text, role: z.enum(['prefix', 'root', 'suffix', 'base']), meaning: text })),
+  morphemeSummary: text, shortMeaning: text, fullMeaning: text, evolutionChain: text, etymologyPath: text,
+  memoryStory: text, examples: z.object({ clozeEn: text, clozeZh: text, dailyEn: text, dailyZh: text, examEn: text, examZh: text }),
+  distractors: z.tuple([text, text, text]), source: z.enum(['builtin', 'snap', 'custom']).optional(), snapId: id.optional(),
+});
+
 export const snapshot = z.object({
   version: z.enum(['1', '1.0', '1.0.0']), exportedAt: timestamp, app: z.literal('etymos-ios'),
   preferences, reviewStates: z.array(reviewCard).max(20_000), unitProgress: z.array(unitProgress).max(20_000),
   snaps: z.array(snap).max(10_000), dailyHistory: z.record(dateKey, dailyHistory),
   aiCache: z.record(id, cacheEntry), tokenUsage,
+  customWords: z.array(wordEntry).max(20_000).optional(), confusableMistakes: z.record(id, count).optional(),
 }).strict().superRefine((value, ctx) => {
   function issue(message: string, path: string[]) {
     ctx.addIssue({ code: z.ZodIssueCode.custom, message, path });
@@ -128,13 +137,6 @@ export const unitEntry = z.object({
   id, order: count, kind: z.enum(['root', 'old_english_theme']), code: text, coreMeaning: text, title: text,
   originLanguage: text, originStory: text, imageryTag: text, wordIds: z.array(id),
   phraseIds: z.array(id), bossQuizIds: z.array(id),
-});
-export const wordEntry = z.object({
-  id, unitId: id, spelling: text, pos: text, usIpa: text, difficulty: z.enum(['基础高频', '进阶引申']),
-  morphemes: z.array(z.object({ text, role: z.enum(['prefix', 'root', 'suffix', 'base']), meaning: text })),
-  morphemeSummary: text, shortMeaning: text, fullMeaning: text, evolutionChain: text, etymologyPath: text,
-  memoryStory: text, examples: z.object({ clozeEn: text, clozeZh: text, dailyEn: text, dailyZh: text, examEn: text, examZh: text }),
-  distractors: z.tuple([text, text, text]), source: z.enum(['builtin', 'snap', 'custom']).optional(), snapId: id.optional(),
 });
 const affixExample = z.object({ word: text, meaning: text });
 export const affixEntry = z.object({

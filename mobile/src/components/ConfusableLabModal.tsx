@@ -37,9 +37,10 @@ export function ConfusableLabModal({
   visible: boolean;
   onClose: () => void;
 }) {
-  const { palette, confusables, generateConfusableVariants } = useApp();
+  const { palette, confusables, confusableMistakes, recordConfusableAttempt, generateConfusableVariants } = useApp();
 
   const [mode, setMode] = useState<LabMode>('cloze');
+  const [onlyMistakes, setOnlyMistakes] = useState(false);
   const [groupIdx, setGroupIdx] = useState(0);
   const [qIdx, setQIdx] = useState(0);
   const [diffHighlightOn, setDiffHighlightOn] = useState(true);
@@ -67,7 +68,21 @@ export function ConfusableLabModal({
   const [swipeMsLeft, setSwipeMsLeft] = useState(5000);
   const [swipePromptIdx, setSwipePromptIdx] = useState(0);
 
-  const currentGroup: ConfusableGroup | undefined = confusables[groupIdx];
+  const activeGroups = useMemo(() => {
+    if (!onlyMistakes) return confusables;
+    const missed = confusables
+      .filter((g) => (confusableMistakes[g.id] ?? 0) > 0)
+      .sort((a, b) => (confusableMistakes[b.id] ?? 0) - (confusableMistakes[a.id] ?? 0));
+    return missed.length > 0 ? missed : confusables;
+  }, [confusables, confusableMistakes, onlyMistakes]);
+
+  const mistakeGroupCount = useMemo(
+    () => Object.values(confusableMistakes).filter((n) => n > 0).length,
+    [confusableMistakes]
+  );
+
+  const currentGroup: ConfusableGroup | undefined =
+    activeGroups[groupIdx % Math.max(1, activeGroups.length)];
 
   const diffMap = useMemo<Record<string, DiffSegment[]>>(() => {
     if (!currentGroup) return {};
@@ -135,6 +150,7 @@ export function ConfusableLabModal({
     setSelectedWord(word);
     if (word.toLowerCase() === currentQ.answer.toLowerCase()) {
       triggerSuccess();
+      recordConfusableAttempt(currentGroup.id, true);
       speakEnglish(currentQ.sentenceEn.replace('___', currentQ.answer));
       setTimeout(() => {
         setSelectedWord(null);
@@ -142,11 +158,12 @@ export function ConfusableLabModal({
           setQIdx((q) => q + 1);
         } else {
           setQIdx(0);
-          setGroupIdx((g) => (g + 1) % confusables.length);
+          setGroupIdx((g) => (g + 1) % Math.max(1, activeGroups.length));
         }
       }, 850);
     } else {
       triggerError();
+      recordConfusableAttempt(currentGroup.id, false);
       setMistakeAnchor({
         chosen: word,
         correct: currentQ.answer,
@@ -159,6 +176,7 @@ export function ConfusableLabModal({
     if (!selectedLeft) return;
     if (selectedLeft === targetWord) {
       triggerSuccess();
+      recordConfusableAttempt(currentGroup.id, true);
       const nextMatched = [...matchedWords, targetWord];
       setMatchedWords(nextMatched);
       setSelectedLeft(null);
@@ -166,11 +184,12 @@ export function ConfusableLabModal({
       if (nextMatched.length >= matchItems.left.length) {
         setTimeout(() => {
           setMatchedWords([]);
-          setGroupIdx((g) => (g + 1) % confusables.length);
+          setGroupIdx((g) => (g + 1) % Math.max(1, activeGroups.length));
         }, 650);
       }
     } else {
       triggerError();
+      recordConfusableAttempt(currentGroup.id, false);
       setMatchErrorPair({ left: selectedLeft, right: targetWord });
       setMistakeAnchor({
         chosen: selectedLeft,
@@ -192,13 +211,15 @@ export function ConfusableLabModal({
     if (!picked || !swipeTarget) return;
     if (picked.word === swipeTarget.word) {
       triggerSuccess();
+      recordConfusableAttempt(currentGroup.id, true);
       setCombo((c) => c + 1);
       setSwipePromptIdx((i) => i + 1);
       if (swipePromptIdx > 0 && swipePromptIdx % 3 === 2) {
-        setGroupIdx((g) => (g + 1) % confusables.length);
+        setGroupIdx((g) => (g + 1) % Math.max(1, activeGroups.length));
       }
     } else {
       triggerError();
+      recordConfusableAttempt(currentGroup.id, false);
       setCombo(0);
       setMistakeAnchor({
         chosen: picked.word,
@@ -313,36 +334,66 @@ export function ConfusableLabModal({
           })}
         </View>
 
-        {/* Group Quick Switcher Strip */}
+        {/* Group Quick Switcher Strip + Personal Mistakes Filter */}
         <ScrollView
           horizontal
           showsHorizontalScrollIndicator={false}
           contentContainerStyle={{ paddingHorizontal: 16, gap: 8, paddingBottom: 10 }}
           style={{ maxHeight: 44 }}
         >
-          {confusables.slice(0, 24).map((g, i) => (
+          {mistakeGroupCount > 0 && (
             <Pressable
-              key={g.id}
               onPress={() => {
                 triggerLight();
-                setGroupIdx(i);
+                setOnlyMistakes((v) => !v);
+                setGroupIdx(0);
                 setQIdx(0);
-                setSelectedWord(null);
-                setMatchedWords([]);
               }}
               style={[
                 styles.groupChip,
                 {
-                  backgroundColor: i === groupIdx ? palette.bgSurface2 : palette.bgSurface1,
-                  borderColor: i === groupIdx ? palette.accentSecondary : palette.borderSubtle,
+                  backgroundColor: onlyMistakes ? 'rgba(244,63,94,0.18)' : palette.bgSurface1,
+                  borderColor: onlyMistakes ? palette.danger : 'rgba(244,63,94,0.4)',
                 },
               ]}
             >
-              <Text style={{ color: i === groupIdx ? palette.accentSecondary : palette.textSecondary, fontSize: 11.5, fontFamily: FONTS.mono }}>
-                {g.words.map((w) => w.word).join(' / ')}
+              <Text style={{ color: palette.danger, fontSize: 11.5, fontWeight: '700' }}>
+                {onlyMistakes ? `只看错题组 (${mistakeGroupCount})` : `个人易混 (${mistakeGroupCount})`}
               </Text>
             </Pressable>
-          ))}
+          )}
+          {activeGroups.slice(0, 24).map((g, i) => {
+            const misses = confusableMistakes[g.id] ?? 0;
+            return (
+              <Pressable
+                key={g.id}
+                onPress={() => {
+                  triggerLight();
+                  setGroupIdx(i);
+                  setQIdx(0);
+                  setSelectedWord(null);
+                  setMatchedWords([]);
+                }}
+                style={[
+                  styles.groupChip,
+                  {
+                    backgroundColor: i === groupIdx % Math.max(1, activeGroups.length) ? palette.bgSurface2 : palette.bgSurface1,
+                    borderColor: i === groupIdx % Math.max(1, activeGroups.length) ? palette.accentSecondary : palette.borderSubtle,
+                  },
+                ]}
+              >
+                <Text
+                  style={{
+                    color: i === groupIdx % Math.max(1, activeGroups.length) ? palette.accentSecondary : palette.textSecondary,
+                    fontSize: 11.5,
+                    fontFamily: FONTS.mono,
+                  }}
+                >
+                  {g.words.map((w) => w.word).join(' / ')}{misses > 0 ? ` ×${misses}` : ''}
+                </Text>
+              </Pressable>
+            );
+          })}
         </ScrollView>
 
         {/* MODE 1: CLOZE DROP */}

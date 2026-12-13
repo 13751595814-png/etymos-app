@@ -85,7 +85,7 @@ sent|This is a {sensitive issue} for people in the town.|对镇上的人来说�
 serv|Remember to {reserve a seat} before you travel.|出行前记得预订座位。|reserve a seat 可表示提前为自己或他人留座。
 sign|The students worked together to {design a poster}.|学生合作设计了一张海报。|design 可直接接被设计的成品。
 simil|Our school is {similar to} yours in size.|我们学校的规模与你们的相近。|to 后接比较对象，in 引出比较维度。
-sol|The new lights are powered by {solar energy}.|新灯由太阳能供电。|可说 solar power；energy 一般不可数。
+sol|She gave a {solo performance} at the school concert.|她在学校音乐会上作了独奏表演。|solo performance 指由一人完成的表演。
 spec|We have no evidence for this {specific claim}.|我们没有证据支持这项具体主张。|specific 强调具体指明。
 spir|The story may {inspire students to} try something new.|这个故事可能激励学生尝试新事物。|inspire 后先接受到启发的人，再接 to do。|inspire ... to do
 strict|The school imposed {strict rules} on phone use.|学校对手机使用制定了严格规定。|可说 strict about rules 或 strict with students。

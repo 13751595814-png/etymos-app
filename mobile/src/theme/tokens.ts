@@ -14,6 +14,8 @@ export interface ThemePalette {
   accentPrimary: string;
   accentSecondary: string;
   accentGlow: string;
+  /** High-contrast foreground text on accentPrimary buttons (dark text on cyan/amber, white on indigo) */
+  onAccentPrimary: string;
   success: string;
   warning: string;
   danger: string;
@@ -54,6 +56,8 @@ const ACCENT_MAP: Record<
 
 export function getPalette(mode: ThemeMode, accent: AccentPreset): ThemePalette {
   const acc = ACCENT_MAP[accent] ?? ACCENT_MAP.indigo;
+  const onAccentDark = accent === 'indigo' ? '#FAFAFA' : '#09090B';
+  const onAccentLight = accent === 'amber' ? '#09090B' : '#FAFAFA';
   if (mode === 'ink_paper') {
     return {
       mode,
@@ -62,22 +66,23 @@ export function getPalette(mode: ThemeMode, accent: AccentPreset): ThemePalette 
       bgSurface2: '#E4E4E7',
       bgSurfaceSub: '#F8F8FA',
       bgGlass: 'rgba(255, 255, 255, 0.84)',
-      borderSubtle: 'rgba(0, 0, 0, 0.07)',
-      borderTopGlow: 'rgba(0, 0, 0, 0.12)',
+      borderSubtle: 'rgba(0, 0, 0, 0.08)',
+      borderTopGlow: 'rgba(0, 0, 0, 0.13)',
       borderActive: 'rgba(79, 70, 229, 0.42)',
       accentPrimary: acc.lightPrimary,
       accentSecondary: acc.secondary === '#2DD4BF' ? '#0D9488' : acc.secondary,
       accentGlow: acc.glow,
+      onAccentPrimary: onAccentLight,
       success: '#059669',
       warning: '#D97706',
       danger: '#E11D48',
       textPrimary: '#18181B',
-      textSecondary: '#52525B',
-      textMuted: '#A1A1AA',
+      textSecondary: '#3F3F46',
+      textMuted: '#63636E',
       morphemePrefix: '#4F46E5',
       morphemeRoot: '#0D9488',
-      morphemeSuffix: '#71717A',
-      diffSame: '#A1A1AA',
+      morphemeSuffix: '#52525B',
+      diffSame: '#71717A',
       diffHighlight: acc.lightPrimary,
       trackLocked: '#D4D4D8',
     };
@@ -90,22 +95,23 @@ export function getPalette(mode: ThemeMode, accent: AccentPreset): ThemePalette 
     bgSurface2: '#1C1E26',
     bgSurfaceSub: '#181A22',
     bgGlass: 'rgba(24, 26, 34, 0.78)',
-    borderSubtle: 'rgba(255, 255, 255, 0.06)',
-    borderTopGlow: 'rgba(255, 255, 255, 0.12)',
-    borderActive: 'rgba(99, 102, 241, 0.45)',
+    borderSubtle: 'rgba(255, 255, 255, 0.07)',
+    borderTopGlow: 'rgba(255, 255, 255, 0.13)',
+    borderActive: 'rgba(99, 102, 241, 0.48)',
     accentPrimary: acc.darkPrimary,
     accentSecondary: acc.secondary,
     accentGlow: acc.glow,
+    onAccentPrimary: onAccentDark,
     success: '#10B981',
     warning: '#F59E0B',
     danger: '#F43F5E',
     textPrimary: '#FAFAFA',
-    textSecondary: '#A1A1AA',
-    textMuted: '#52525B',
-    morphemePrefix: '#818CF8',
+    textSecondary: '#B4B4BE',
+    textMuted: '#8B8B98',
+    morphemePrefix: '#939DFB',
     morphemeRoot: '#2DD4BF',
-    morphemeSuffix: '#A1A1AA',
-    diffSame: '#71717A',
+    morphemeSuffix: '#B4B4BE',
+    diffSame: '#8B8B98',
     diffHighlight: acc.darkPrimary,
     trackLocked: '#27272A',
   };

@@ -1,4 +1,7 @@
 import { affixes, selectedGroups, sourceJson, sourceLines, unitByKey, unitSources } from './content.mjs';
+import { memoryStory } from './memory.mjs';
+import { attestedGaokaoWords } from './quality.mjs';
+import { minimumRootWords, rootFamilies, rootPieces } from './root-members.mjs';
 
 const languages = {
   ang: '古英语', enm: '中古英语', non: '古诺斯语', onw: '古诺斯语', osx: '古撒克逊语',
@@ -16,6 +19,11 @@ const languages = {
 const glossary = new Map(sourceJson('lexicon.json').map(
   ([word, gaokao, definition, rank, arpabet, origins, senseClasses, fallbackIpa]) =>
     [word, { word, gaokao, definition, rank, arpabet, origins, senseClasses, fallbackIpa }]));
+for (const line of sourceLines('reading-lexicon.txt')) {
+  const [word, pos, definition, us, ancestor] = line.split('|');
+  glossary.set(word, { word, definition, rank: 0, gaokao: false, senseClasses: [],
+    origins: [{ pos, us: `/${us}/`, anc: [['la', ancestor]], forms: [] }] });
+}
 const bilingual = new Map(sourceJson('examples.json'));
 
 const rootExclusions = new Set([
@@ -29,11 +37,7 @@ const familyPreference = new Map(Object.entries({
   telegram: 'tele', telegraph: 'tele', manufacture: 'manu', manuscript: 'scrib', benefit: 'bene',
   content: 'tain', diverse: 'vert', verdict: 'dict', equivalent: 'equ', course: 'cur-run', remote: 'mov',
 }));
-const affixMeanings = new Map(affixes.flatMap(affix => affix.affix.split('/').map(part => [part, affix.coreMeaning])));
 const pref = new Set(affixes.filter(x => x.kind === 'prefix').flatMap(x => x.affix.split('/').map(y => y.slice(0, -1))));
-const suffixes = [...new Set(affixes.filter(x => x.kind === 'suffix').flatMap(x => x.affix.split('/').map(y => y.slice(1))).concat(
-  's ed ing es ion ation ization isation ory t ive ative itive er ior ary e ic et an ence ance ence ss ous ed ant ence sion ium ia ics ial iality ian ual ure our ory ary'.split(' ')))].sort((a, b) => b.length - a.length);
-const knownInflections = new Map(Object.entries({ s: '复数或第三人称', es: '复数或第三人称', ed: '过去或完成', ing: '动作进行或名词化' }));
 const notes = new Map(sourceLines('etymology-notes.txt').map(line => {
   const [word, path, bridge] = line.split('|');
   return [word, { path, bridge }];
@@ -135,31 +139,20 @@ export function lexicalInfo(word) {
   return { ...info, usIpa: ipaOf(entry, info.lead) };
 }
 
-const familyLookup = new Map();
+const rankedFamilyWords = new Set();
 const themeLookup = new Map();
 for (const unit of unitSources) {
-  const lookup = unit.kind === 'root' ? familyLookup : themeLookup;
   for (const word of new Set(unit.family)) {
     if (rootExclusions.has(`${unit.key}:${word}`)) continue;
-    lookup.set(word, [...(lookup.get(word) ?? []), unit]);
+    // Preserve the vocabulary selection ranking. Root placement uses root-members.txt.
+    if (unit.kind === 'root') rankedFamilyWords.add(word);
+    else themeLookup.set(word, [...(themeLookup.get(word) ?? []), unit]);
   }
 }
 
-const germanic = new Set(['ang', 'non', 'onw', 'osx', 'gem-pro', 'gmw-pro', 'dum', 'nl', 'de', 'da', 'sv', 'no', 'goh', 'gmh']);
-const classical = new Set(['la', 'la-med', 'la-new', 'la-lat', 'la-vul', 'grc', 'el', 'fro', 'xno', 'frm', 'fr']);
 function originOf(entry, lead) {
   return entry.origins.find(origin => wordPos[origin.pos] === lead && (origin.anc.length || origin.formation)) ??
     entry.origins.find(origin => origin.anc.length || origin.formation) ?? entry.origins[0];
-}
-
-function historicallyNative(entry, depth = 0) {
-  if (!entry || depth > 3) return false;
-  const record = originOf(entry, definitionOf(entry).lead);
-  if (!record) return false;
-  if (record.anc.some(([lang]) => classical.has(lang))) return false;
-  if (record.anc.some(([lang]) => germanic.has(lang))) return true;
-  return (record.formation ?? []).some(form => !form.includes('-') && form !== entry.word &&
-    historicallyNative(glossary.get(form), depth + 1));
 }
 
 const themeBySense = new Map(Object.entries({
@@ -172,92 +165,35 @@ const themeBySense = new Map(Object.entries({
   '38': 'motion', '39': 'body', '40': 'workday', '41': 'social', '42': 'judgment',
 }));
 
-// Topical cross-links are secondary teaching contexts. They are never used
-// as evidence of a historical root or to infer the word's morpheme breakdown.
-const rootBySense = new Map(Object.entries({
-  '01': ['viv','bio','gen'], '03': ['geo','terr','mar'], '04': ['act','labor','struct'], '05': ['bio','viv','gen'],
-  '06': ['struct','text','veh','manu','form','port'], '07': ['var','brev','fort','frag','ver'], '08': ['corp','ped','manu'],
-  '09': ['cogn','ment','mem','log','cred'], '10': ['dict','scrib','voc','phon','graph','sign','cit','clam','text'],
-  '11': ['chron','therm','pel','hydr','flu','volv'], '12': ['sent','spir','pat','grat','mov','ferv'],
-  '13': ['sum','cult','plen','bene'], '14': ['dem','jur','urb','ord'], '15': ['loc','via','terr','geo','urb','mar'],
-  '16': ['equ','val','min','cent'], '17': ['cult','gen','bio'], '18': ['corp','jud','jur','dem','voc','hum','labor'],
-  '19': ['flu','hydr','pel','ject','trud','cad','rupt','flect'], '20': ['cult','nov','gen'], '21': ['val','pend','fund','trib','cred','vac'],
-  '22': ['vert','var','grad','rupt','cess','nov','mut'], '23': ['grad','cent','equ','min','plen'], '24': ['hab','serv','fid','simil','val'],
-  '25': ['form','flect','tort','plic','strict','tend','grad'], '26': ['sta','hab','fid','tact','temp','sol'],
-  '27': ['grav','frag','terr','text','form','plex','micro','therm','phot'], '28': ['temp','ann','termin','fin','chron'],
-  '29': ['cur-care','corp','pat','spir'], '30': ['fac','vert','nov','rupt','clu','vac','flu','volv','tend','grad','cis'],
-  '31': ['ment','log','cogn','spec','simil','mem','sequ','cert','ord','err','pon','fin'], '32': ['vict','pel','fort','strict'],
-  '33': ['voc','clam','dict','scrib','cit','fer','mit','press','test','tele','log','phon'],
-  '34': ['sum','plen','tact','manu'], '35': ['cap','tract','trud','trib','tort','tact','pon','press','cis','strict'],
-  '36': ['fac','struct','graph','sign','cult','gen','labor','text','nov','plic','flect'],
-  '37': ['sent','pat','grat','spir','mov','ferv'], '38': ['mov','ven','duc','cur-run','pel','port','vert','ced','via','volv','tend','ped'],
-  '39': ['vid','spect','aud','phon','phot','sent','tact','tele','micro','spec'],
-  '40': ['cap','sum','fer','mit','trib','tain','pend','fund','val','cred'],
-  '41': ['serv','jur','jud','sta','hab','her','clam','cert','dem','cord','test','sol','urb','clud'],
-  '42': ['sta','ven','ced','termin','tend','grad','ord','temp','ann','flect','equ'],
+const themeOverrides = new Map(Object.entries({
+  sock: 'clothes', pet: 'animals', butcher: 'food', character: 'judgment',
 }));
 
-function unitChoices(entry, assignmentCount) {
-  const { word } = entry;
-  const preferred = familyPreference.get(word);
-  const families = familyLookup.get(word);
-  if (families?.length) {
-    if (preferred && families.some(unit => unit.key === preferred)) return families.filter(u => u.key === preferred);
-    return families;
-  }
-  const themes = themeLookup.get(word);
-  if (themes?.length) return themes;
-  const classes = [...entry.senseClasses].sort((a, b) => +b.split(':')[2] - +a.split(':')[2]).map(code => code.split(':')[1]);
-  if (historicallyNative(entry)) {
-    return [unitByKey.get(mergedThemeKey(themeBySense.get(classes[0]) ?? 'compounds'))];
-  }
-  const related = [...new Set(classes.flatMap(code => rootBySense.get(code) ?? []))].map(key => unitByKey.get(key)).filter(Boolean);
-  if (related.length) return related;
-  const origin = originOf(entry, definitionOf(entry).lead);
-  if (origin && !origin.anc.some(([lang]) => classical.has(lang))) return [unitByKey.get('loanwords')];
+function thematicUnit(entry, load) {
+  const override = themeOverrides.get(entry.word);
+  if (override) return unitByKey.get(override);
+  const themes = themeLookup.get(entry.word);
+  if (themes?.length) return leastLoaded(themes, load);
   const lead = definitionOf(entry).lead;
-  if (lead === 'prep.' || lead === 'adv.') return [unitByKey.get('prepositions')];
-  if (lead === 'pron.' || lead === 'det.') return [unitByKey.get('pronouns')];
-  if (lead === 'conj.') return [unitByKey.get('conjunctions')];
-  return [unitByKey.get('log'), unitByKey.get('spec'), unitByKey.get('ord')]
-    .sort((a, b) => assignmentCount.get(a.key) - assignmentCount.get(b.key));
+  const grammar = { 'prep.': 'prepositions', 'pron.': 'pronouns', 'det.': 'pronouns', 'conj.': 'conjunctions' }[lead];
+  if (grammar) return unitByKey.get(grammar);
+  const classes = entry.senseClasses.map(value => value.split(':')).sort((a, b) => Number(b[2]) - Number(a[2]));
+  for (const [, sense] of classes) {
+    const key = themeBySense.get(sense);
+    if (key) return unitByKey.get({ farming: 'farm', tasks: 'workday' }[key] ?? key);
+  }
+  if (lead === 'adv.') return unitByKey.get('speech');
+  if (originOf(entry, lead)?.formation?.length) return unitByKey.get('compounds');
+  return unitByKey.get('loanwords');
 }
 
-function mergedThemeKey(key) {
-  return { farming: 'farm', tasks: 'workday', cloth: 'materials' }[key] ?? key;
+function leastLoaded(units, load) {
+  return units.reduce((best, unit) => load.get(unit.key) < load.get(best.key) ? unit : best);
 }
 
-function recognizedPieces(entry, unit) {
-  const sp = entry.word.toLowerCase();
-  const origin = originOf(entry, definitionOf(entry).lead);
-  if (unit.kind === 'old_english_theme') return [{ text: entry.word, role: 'base',
-    meaning: origin?.anc.some(([language]) => language === 'ang') ? '古英语基础词' : '古英语基础词专题用词' }];
-  const formation = origin?.formation;
-  if (familyLookup.get(entry.word)?.includes(unit)) {
-    const variants = [...unit.variants].sort((a, b) => b.length - a.length);
-    for (const variant of variants) {
-      const at = sp.indexOf(variant);
-      if (at < 0) continue;
-      const before = sp.slice(0, at);
-      const after = sp.slice(at + variant.length);
-      if (before && !pref.has(before)) continue;
-      const root = { text: variant, role: 'root', meaning: unit.core };
-      const prefix = before ? [{ text: before + '-', role: 'prefix', meaning: affixMeanings.get(before + '-') }] : [];
-      if (!after) return [...prefix, root];
-      if (suffixes.includes(after)) return [...prefix, root, { text: '-' + after, role: 'suffix',
-        meaning: affixMeanings.get('-' + after) || knownInflections.get(after) || '该词的派生成分' }];
-      const matching = formation?.find(part => part.replace(/^-|-$/g, '') === after);
-      if (matching) return [...prefix, root, { text: matching, role: 'base', meaning: '复合词的后项' }];
-    }
-  }
-  if (formation?.length && formation.map(part => part.replace(/^-|-$/g, '')).join('') === sp) {
-    return formation.map(part => {
-      const role = part.startsWith('-') ? 'suffix' : part.endsWith('-') ? 'prefix' : 'base';
-      const base = glossary.get(part);
-      return { text: part, role, meaning: affixMeanings.get(part) || (base ? shortGloss(base, definitionOf(base).meaning) : '已见于词源资料的构词成分') };
-    });
-  }
-  return [{ text: entry.word, role: 'base', meaning: '整词记忆' }];
+function basicPieces(entry, lead) {
+  const englishOrigin = originOf(entry, lead)?.anc.some(([language]) => language === 'ang');
+  return [{ text: entry.word, role: 'base', meaning: englishOrigin ? '古英语基础词' : '专题基础词（整词）' }];
 }
 
 const languageOrder = new Map([
@@ -290,6 +226,11 @@ const extraExamples = new Map(sourceLines('word-examples.txt').map(line => {
   const [word, en, zh, examEn, examZh] = line.split('|');
   return [word, { en, zh, examEn, examZh }];
 }));
+const examExamples = new Map(sourceLines('exam-examples.txt').map(line => {
+  const [word, en, zh] = line.split('|');
+  return [word, [0, en, zh]];
+}));
+const thematicReplacements = new Set(sourceLines('thematic-replacements.txt').flatMap(line => line.split(' ')));
 const confusionExamples = new Map();
 for (const group of selectedGroups) for (const item of group.members) {
   if (!confusionExamples.has(item.spelling)) confusionExamples.set(item.spelling, item);
@@ -341,7 +282,8 @@ function exampleSet(entry, gloss, lead, unit, phrasePairs) {
     pairs.find(([, example]) => example !== shortEn && tokens(example).length <= 15);
   const used = new Set([shortEn.toLowerCase(), daily?.[1].toLowerCase()]);
   const unused = ([, example]) => !used.has(example.toLowerCase());
-  const long = extraRow?.examEn ? [0, extraRow.examEn, extraRow.examZh] :
+  const approvedExam = examExamples.get(entry.word) ?? (extraRow?.examEn ? [0, extraRow.examEn, extraRow.examZh] : undefined);
+  const long = approvedExam ??
     exact.find(pair => unused(pair) && tokens(pair[1]).length >= 14) ??
     source.find(pair => unused(pair) && tokens(pair[1]).length >= 14) ??
     exact.find(unused) ?? pairs.find(unused);
@@ -349,10 +291,8 @@ function exampleSet(entry, gloss, lead, unit, phrasePairs) {
   const dailyEn = daily?.[1] ?? (/[.!]$/.test(shortEn) && !/^(?:I |Please |Do not |Let's )/.test(shortEn)
     ? wrap(shortEn, 'Yesterday, ') : `In class, we discussed this example: “${shortEn}”`);
   const dailyZh = daily?.[2] ?? (dailyEn.startsWith('Yesterday') ? '昨天，' + shortZh : `我们在课堂上讨论了这个例句：“${shortZh}”`);
-  const examEn = long?.[1] ?? `The short passage gives a specific example to illustrate the point: “${shortEn}”`;
-  const examZh = long?.[2] ?? `这段短文用一个具体的例子来说明观点：“${shortZh}”`;
   allPairs.set(entry.word, [initial, daily, long].filter(Boolean));
-  return { clozeEn, clozeZh: shortZh, dailyEn, dailyZh, examEn, examZh };
+  return { clozeEn, clozeZh: shortZh, dailyEn, dailyZh, examEn: long?.[1], examZh: long?.[2] };
 }
 
 const wordHash = word => [...word].reduce((hash, ch) => (Math.imul(hash, 31) + ch.codePointAt(0)) >>> 0, 0);
@@ -380,24 +320,6 @@ function sentenceUses(entry, en) {
   }
   return tokens(en.toLowerCase()).some(token => forms.has(token));
 }
-const storyFrames = [
-  (image, scene) => `想象镜头掠过${image}，周围一下安静下来。接着发生了这一幕：${scene}把当时最显眼的细节和这个词一起记在脑海里。`,
-  (image, scene) => `把${image}画在故事起点，再想象画面里的人开口说话。你听到的是：${scene}回想这句话时，先找出它说的是谁或什么。`,
-  (image, scene) => `纸上画着${image}，旁边留了一块空白，你得把后续画面补上。故事接着这样发生：${scene}把场景中关键的动作写进空白。`,
-  (image, scene) => `相册刚翻开，第一页就是${image}。夹在旁边的纸条写着：${scene}合上相册后再重放这段场景，把词和画面连起来。`,
-  (image, scene) => `想成影片开头，一束光照在${image}上，观众等着事情发生。接下来的镜头是：${scene}听见这句话就想起屏幕上的细节。`,
-  (image, scene) => `把这段场景画成四格漫画，${image}出现在第一格。后面的一格里发生了这样的事：${scene}给那一格写上今天的词。`,
-];
-function memory(entry, meaning, scene, unit) {
-  const supplied = written.get(entry.word)?.story;
-  if (supplied) return supplied;
-  const short = scene.replace(/^[“'"]|[“”'"]$/g, '').replace(/[。！？]$/, '');
-  const snippet = short.length > 20 ? short.split(/[，；。]/u).find(part => part.length >= 7 && part.length <= 20) || short.slice(0, 20) : short;
-  let story = storyFrames[wordHash(entry.word) % storyFrames.length](unit.imagery, snippet + '。');
-  if ((story.match(/\p{Script=Han}/gu)?.length ?? 0) < 50) story += `词义线索是${meaning}。`;
-  return story;
-}
-
 function damerau(a, b) {
   const grid = Array.from({ length: a.length + 1 }, (_, row) => [row]);
   for (let col = 1; col <= b.length; col++) grid[0][col] = col;
@@ -434,14 +356,21 @@ function distractorsFor(item, index, selected, byId) {
 
 export function buildWords(phrases) {
   const phrasePairs = new Map();
-  for (const { exampleEn, exampleZh } of phrases) {
+  const collocations = new Map();
+  for (const { exampleEn, exampleZh, clozeAnswer, shortMeaning } of phrases) {
     for (const word of new Set(tokens(exampleEn).map(token => token.toLowerCase()))) {
       if (word.length < 3 || !glossary.has(word)) continue;
       phrasePairs.set(word, [...(phrasePairs.get(word) ?? []), [2, exampleEn, exampleZh]]);
     }
+    const components = tokens(clozeAnswer.toLowerCase());
+    if (components.length >= 2) for (const word of components) {
+      if (word.length >= 3 && !collocations.has(word)) {
+        collocations.set(word, { phrase: clozeAnswer, translation: exampleZh, gloss: shortMeaning });
+      }
+    }
   }
   const tested = new Set(selectedGroups.flatMap(group => group.members.map(member => member.spelling)));
-  const candidates = [...glossary.values()].filter(entry => entry.gaokao && !badZh.test(entry.definition) &&
+  const candidates = [...glossary.values()].filter(entry => (entry.gaokao || rootFamilies(entry.word).length) && !badZh.test(entry.definition) &&
     definitionOf(entry).meaning && ipaOf(entry, definitionOf(entry).lead));
   function priority(entry) {
     const source = bilingual.get(entry.word);
@@ -449,34 +378,77 @@ export function buildWords(phrases) {
     const hasLong = source?.[2].some(([, en, zh]) => !banned.test(en) && !badZh.test(zh));
     return (entry.rank ? Math.min(entry.rank / 140, 75) : 72)
       - (written.has(entry.word) ? 200 : 0) - (tested.has(entry.word) ? 100 : 0)
-      - (familyLookup.has(entry.word) ? 60 : 0) - (themeLookup.has(entry.word) ? 50 : 0)
+      - (rankedFamilyWords.has(entry.word) ? 60 : 0) - (themeLookup.has(entry.word) ? 50 : 0)
       - (hasShort ? 55 : 0) - (hasLong ? 14 : 0)
       - (originOf(entry, definitionOf(entry).lead)?.anc.length ? 11 : 0);
   }
   candidates.sort((a, b) => priority(a) - priority(b) || a.word.localeCompare(b.word, 'en'));
   const load = new Map(unitSources.map(unit => [unit.key, 0]));
-  const words = candidates.slice(0, 3500).map(entry => {
-    const choices = unitChoices(entry, load);
-    const unit = choices.reduce((best, option) => load.get(option.key) < load.get(best.key) ? option : best);
+  const entries = candidates.filter(entry => entry.gaokao).slice(0, 3500);
+  const chosenRoots = new Map();
+  function assignRoot(entry, unit) {
+    const previous = chosenRoots.get(entry.word);
+    if (previous) load.set(previous.key, load.get(previous.key) - 1);
+    chosenRoots.set(entry.word, unit);
     load.set(unit.key, load.get(unit.key) + 1);
+  }
+  for (const entry of entries) {
+    const choices = rootFamilies(entry.word);
+    const preferred = choices.find(unit => unit.key === familyPreference.get(entry.word));
+    if (choices.length) assignRoot(entry, preferred ?? leastLoaded(choices, load));
+  }
+  const selected = new Set(entries.map(entry => entry.word));
+  for (const unit of unitSources.filter(unit => unit.kind === 'root')) {
+    const eligible = candidates.filter(entry => rootPieces(unit.record.id, entry.word))
+      .sort((a, b) => Number(b.gaokao) - Number(a.gaokao) ||
+        Number(attestedGaokaoWords.has(b.word)) - Number(attestedGaokaoWords.has(a.word)));
+    for (const entry of eligible) {
+      if (load.get(unit.key) >= minimumRootWords) break;
+      const previous = chosenRoots.get(entry.word);
+      if (previous === unit || (previous && load.get(previous.key) <= minimumRootWords)) continue;
+      assignRoot(entry, unit);
+      if (!selected.has(entry.word)) {
+        selected.add(entry.word);
+        entries.push(entry);
+      }
+    }
+    if (load.get(unit.key) < minimumRootWords) throw new Error(`Not enough reviewed cognates for ${unit.key}`);
+  }
+  const excess = entries.length - 3500;
+  const replaceable = [...entries].reverse()
+    .filter(({ word }) => !chosenRoots.has(word) && !examExamples.has(word) && !written.has(word) && !tested.has(word))
+    .sort((a, b) => Number(thematicReplacements.has(b.word)) - Number(thematicReplacements.has(a.word)));
+  if (replaceable.length < excess) throw new Error('Unable to fit the reviewed root families in 3,500 cards');
+  const replaced = new Set(replaceable.slice(0, excess).map(entry => entry.word));
+
+  const words = entries.filter(entry => !replaced.has(entry.word)).map(entry => {
+    const rootUnit = chosenRoots.get(entry.word);
+    const unit = rootUnit ?? thematicUnit(entry, load);
+    if (!rootUnit) load.set(unit.key, load.get(unit.key) + 1);
     const { pos, lead, meaning } = definitionOf(entry);
     const short = shortGloss(entry, meaning);
-    const morphemes = recognizedPieces(entry, unit);
-    const rootMatched = familyLookup.get(entry.word)?.includes(unit);
+    const morphemes = rootUnit ? rootPieces(unit.record.id, entry.word) : basicPieces(entry, lead);
     const examples = exampleSet(entry, short, lead, unit, phrasePairs);
     const unitId = unit.record.id;
+    const hydrogen = entry.word === 'hydrogen';
+    const morphemeSummary = rootUnit ? morphemes.map(piece => `${piece.text}（${piece.meaning}）`).join(' + ') : '基础词';
     return {
       id: `word-${entry.word.toLowerCase().replaceAll("'", '-')}`, unitId, spelling: entry.word, pos,
-      usIpa: ipaOf(entry, lead), difficulty: entry.rank && entry.rank <= 4100 ? '基础高频' : '进阶引申',
-      morphemes, morphemeSummary: unit.kind === 'old_english_theme' ? '基础词' :
-        morphemes.map(piece => `${piece.text}（${piece.meaning}）`).join(' + '),
+      usIpa: ipaOf(entry, lead), difficulty: entry.gaokao && entry.rank && entry.rank <= 4100 ? '基础高频' : '进阶引申',
+      morphemes, morphemeSummary: hydrogen ? 'hydro-(水) + -gen(产生)' : morphemeSummary,
       shortMeaning: short, fullMeaning: meaning,
-      evolutionChain: notes.get(entry.word)?.bridge ?? (rootMatched ? `词族线索“${unit.core}” → 结合词形和搭配 → ${short}。` :
-        `从例句的具体场合认识 ${entry.word} → 常用义“${short}”。`),
-      etymologyPath: wordHistory(entry, unit, lead, rootMatched), memoryStory: memory(entry, short, examples.clozeZh, unit),
+      evolutionChain: hydrogen ? 'hydro-(水) + -gen(产生) → 燃烧后能生成水的气体 → 氢' :
+        notes.get(entry.word)?.bridge ?? (rootUnit ? `词族线索“${unit.core}” → 结合词形和搭配 → ${short}。` :
+          `从例句的具体场合认识 ${entry.word} → 常用义“${short}”。`),
+      etymologyPath: wordHistory(entry, unit, lead, Boolean(rootUnit)),
+      memoryStory: memoryStory({ word: entry.word, meaning: short, examples,
+        root: morphemes.find(piece => piece.role === 'root'), supplied: written.get(entry.word)?.story,
+        collocation: collocations.get(entry.word), seed: wordHash(entry.word), distance: damerau }),
       examples, distractors: [], source: 'builtin',
     };
   });
+  const missingExamples = words.filter(word => !word.examples.examEn || !word.examples.examZh).map(word => word.spelling);
+  if (missingExamples.length) throw new Error(`Missing authored exam pairs: ${missingExamples.join(' ')}`);
   const bigramIndex = new Map(words.map(word => [word.spelling, bigrams(word.spelling.toLowerCase())]));
   const bySpelling = new Map(words.map(word => [word.spelling, word]));
   for (const word of words) word.distractors = distractorsFor(word, bigramIndex, words, bySpelling);
@@ -522,8 +494,8 @@ function rootPrefix(entry, unit) {
       if (position > 0 && pref.has(prefix)) return prefix + '-';
     }
   }
-  const [first, second] = recognizedPieces(entry, unit);
-  if (first.role === 'prefix' && second?.role === 'root') return first.text;
+  const [first, second] = rootPieces(unit.record.id, entry.word) ?? [];
+  if (first?.role === 'prefix' && second?.role === 'root') return first.text;
   const formation = originOf(entry, definitionOf(entry).lead)?.formation;
   if (!formation || formation.length < 2) return;
   const pieces = formation.map(part => part.replace(/^-|-$/g, ''));

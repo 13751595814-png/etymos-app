@@ -1,0 +1,499 @@
+# Original Gaokao-style sentence pairs. Headword|English|Simplified Chinese
+compulsive|The writer describes a compulsive need to check her phone, even when she knows no message is likely to arrive.|作者写到自己总是忍不住看手机，即便知道大概不会收到消息。
+impulsive|An impulsive decision to follow the river instead of the road led the walkers to a village they had never visited.|徒步者一时兴起，决定沿河走而不走公路，结果到了一个从没去过的村庄。
+provoke|Putting the two photographs side by side helped provoke a discussion about how little of the old town remained.|把两张照片放在一起，引发了大家对老城区已所剩无几的讨论。
+geometric|The artist found a geometric pattern in the tiles that had gone unnoticed for decades.|艺术家发现了瓷砖上的一个几何图案，此前几十年都没人注意到它。
+autonomy|The project gave students enough autonomy to choose their own questions while providing help when they needed it.|这个项目给学生足够的自主权来选择自己的问题，同时在他们需要时提供帮助。
+microorganism|The researchers were surprised to find a microorganism that could grow in both warm and very cold water.|研究人员惊讶地发现，有一种微生物既能在温水中生长，也能在很冷的水中生长。
+phonetic|The guide used a phonetic spelling of the town's name to help visitors pronounce it correctly.|导游用标音拼写写出镇名，帮助游客正确发音。
+thermostat|A new thermostat kept the classroom warm in the morning without leaving the heating on throughout the night.|一个新温控器让教室早晨保持温暖，同时不必整夜开着暖气。
+innovate|With limited space and a small budget, the designers had to innovate to build a library where everyone could work.|空间有限，经费又少，设计师必须想出新办法，才能建成一座人人都能使用的图书馆。
+completion|On completion of the trail, local residents offered to lead the first walk and explain the history of each stop.|步道完工后，当地居民主动提出带领首批徒步者，并讲解每一站的历史。
+sentiment|The same sentiment was expressed in several letters, though each writer gave a different reason for saving the park.|好几封信都表达了同样的心情，尽管每位写信人提出的保留公园的理由各不相同。
+inspired|Interviews with older residents inspired the pupils to create an exhibition about how the town had changed.|采访老一辈居民的经历启发学生办一场展览，呈现小镇发生的变化。
+tactile|A tactile model of the building lets visitors feel the location of stairs and windows with their hands.|一个可触摸的建筑模型让游客能用手摸出楼梯和窗户的位置。
+victor|The victor in the final thanked her opponent for pushing her to perform better than she had expected.|决赛胜者感谢对手激发了她的斗志，让她发挥得比自己预想的更好。
+exclude|The rules were changed so they would no longer exclude teams that could not afford to travel far.|规则作了调整，不再把无力承担远途费用的队伍排除在外。
+incorporation|The incorporation of small gardens into the housing plan gave more residents a place to grow food.|把小块菜园纳入住宅规划，为更多居民提供了种植食物的地方。
+cultivate|The school used the garden to cultivate an interest in science among children who rarely spent time outdoors.|学校利用菜园，培养那些很少在户外活动的孩子对科学的兴趣。
+demographic|The museum studied demographic changes in the area before deciding which languages to use on its new signs.|博物馆先研究了这一地区人口结构的变化，再决定新标牌使用哪些语言。
+fortitude|It took considerable fortitude for the injured runner to complete months of training before she could compete again.|受伤的跑步选手靠着很强的毅力完成了数月训练，才得以重返赛场。
+humus|As leaves break down, they add humus to the soil and help it retain moisture for longer.|落叶分解后会为土壤增加腐殖质，帮助土壤更长时间地保持湿润。
+prejudiced|The story challenges a prejudiced view of older workers by showing how readily they learned to use new tools.|这个故事展现年长工人很快学会使用新工具，挑战了人们对他们带有偏见的看法。
+jurisdiction|The river crosses several districts, so no single council has jurisdiction over the whole stretch where flooding occurs.|河流穿过多个行政区，因此没有一个议会能管辖发生洪灾的整段河道。
+injustice|The class read two accounts of the same injustice and discussed why the writers emphasized different details.|全班读了对同一件不公事件的两种叙述，并讨论作者为何强调不同的细节。
+collaborate|Students from the two schools agreed to collaborate on a map showing the safest routes for cyclists.|两所学校的学生同意合作绘制一张地图，标出最安全的骑行路线。
+vivid|The diary gives a vivid account of what life was like in the town before the railway arrived.|这本日记生动地记录了铁路通到这里之前镇上的生活。
+motivation|Seeing the first seedlings appear gave the students the motivation to look after the garden through the summer.|看到第一批幼苗破土而出，学生们有了动力，整个夏天都照料着花园。
+contribution|Her most valuable contribution to the project was a simple design that made the device easier to repair.|她对这个项目最宝贵的贡献是一项简单的设计，让设备更容易维修。
+curriculum|The school added a local history course to its curriculum after students began interviewing older residents.|学生开始采访年长的居民后，学校把一门地方史课程纳入了课程体系。
+agenda|At the youth council meeting, the first item on the agenda was how to make the park accessible to everyone.|青年议会开会时，第一项议程是讨论如何让所有人都能无障碍地使用公园。
+consistent|To get consistent results, the students measured the water temperature at the same time every morning.|为了得到一致的结果，学生每天早上都在同一时间测量水温。
+bake|When the village shop closed, neighbors learned to bake their own bread and shared it at the weekly market.|村里的商店关门后，邻居们学着自己烤面包，并在每周一次的集市上分享。
+gene|Researchers found that a single gene helps the plant survive when the soil contains large amounts of salt.|研究人员发现，有一个基因能帮助这种植物在土壤含盐量很高时存活。
+educator|As an educator, she encouraged children to ask questions before offering them an explanation.|作为教育工作者，她总是先鼓励孩子提问，再给他们解释。
+conventional|Unlike a conventional bus, the new vehicle can run all day on power stored during the night.|与传统公交车不同，这款新车靠夜间储存的电能就能运行一整天。
+assumption|The study challenged the assumption that people need a large garden to grow their own vegetables.|这项研究质疑了一种假设，即人们得有个大花园才能自己种菜。
+universal|Although the two stories come from different cultures, they both describe the universal desire to belong.|虽然这两个故事来自不同文化，却都描写了人们普遍渴望获得归属感的心情。
+brick|When workers removed a loose brick from the wall, they found a letter that had been hidden there for decades.|工人从墙上取下一块松动的砖时，发现了一封藏在那里几十年的信。
+dialogue|The club opened a dialogue with nearby residents before deciding where to hold its outdoor concerts.|俱乐部在决定在哪里举办露天音乐会之前，先同附近居民进行了沟通。
+diverse|The festival attracts a diverse crowd, partly because its programme includes everything from folk music to puppet shows.|这个节日吸引了形形色色的人，部分原因是节目丰富多样，从民间音乐到木偶戏都有。
+vital|Regular breaks are vital on long walks, especially when hikers are carrying heavy equipment.|长途步行时定时休息十分重要，徒步者背着沉重装备时尤其如此。
+distribute|The volunteers agreed to distribute the supplies in smaller bags so that residents could carry them home easily.|志愿者决定把物资分装在小袋里发放，方便居民带回家。
+evolution|The exhibition traces the evolution of the bicycle, from early wooden models to lightweight racing bikes.|展览呈现了自行车的演变，从早期木制车型一路讲到轻型赛车。
+preference|Even among experienced readers, the survey revealed a strong preference for books with shorter chapters.|调查发现，即使是阅读经验丰富的人，也明显更偏爱章节较短的书。
+tendency|The river has a tendency to rise after several days of rain, even if the water looks calm upstream.|连续下几天雨后，这条河往往会涨水，即使上游水面看起来仍很平静。
+restriction|A restriction on overnight parking encouraged more visitors to arrive by train instead of driving.|限制夜间停车的规定促使更多游客改乘火车前来。
+container|Place a shallow container beneath the plant so that water draining from the pot can be collected and reused.|在花盆下放个浅容器，这样就能把流出来的水收集起来再利用。
+receiver|The bird carried a tiny transmitter, and a receiver on the shore picked up its signal.|鸟身上带着一个微型发射器，岸上的接收器收到了它的信号。
+format|The new interview format gives each candidate time to demonstrate a skill before answering questions.|新面试形式让每位候选人都有时间先展示一项技能，再回答问题。
+pension|After retiring, he used part of his pension to pay for music lessons he had always wanted to take.|退休后，他拿出一部分养老金，去上自己一直想上的音乐课。
+spin|The children used water from a nearby stream to make the wheel spin, just as villagers had done long ago.|孩子们用附近溪流的水带动水轮转动，就像当年村民做的那样。
+discourage|The organizers wanted to discourage cars from entering the park, so they added more bicycle racks at the entrance.|主办方希望减少开车进公园的人，于是在入口处增设了自行车架。
+flexible|A flexible schedule allowed the volunteers to help at the library without missing their regular classes.|灵活的时间安排让志愿者既能到图书馆帮忙，又不会耽误平时上课。
+instruct|The guide will instruct visitors on how to handle the old photographs without damaging them.|导览员会指导游客如何拿取老照片，以免弄坏它们。
+mentally|Although the climb was short, preparing mentally for the last steep section helped her keep going.|虽然攀登路线不长，但她事先为最后那段陡坡做好了心理准备，这帮助她坚持了下来。
+tobacco|The old warehouse, once used to store tobacco, now houses a market for locally grown food.|这座旧仓库曾用来存放烟草，如今成了售卖本地农产品的市场。
+vertical|A vertical strip of windows allows daylight to reach every floor of the narrow building.|一道竖直排列的窗户让这栋狭窄建筑的每一层都能照进自然光。
+personnel|Museum personnel moved the most fragile objects upstairs as soon as they heard the flood warning.|博物馆工作人员一听到洪水预警，就把最易损坏的展品搬到了楼上。
+boom|The sudden boom in bicycle sales led several shops to set up repair stations near popular routes.|自行车销量突然猛增，几家店便在热门骑行路线附近设了维修点。
+northwest|The path turns northwest near the lake and follows a low ridge until it reaches the village.|小径在湖边转向西北，再沿一道低矮的山脊延伸到村子。
+explicit|The instructions were explicit about what to do if a participant wanted to leave the study early.|说明清楚写明了参与者如果想提前退出研究，应该怎么做。
+contradict|The photographs seem to contradict the witness's claim that the road was empty at the time.|这些照片似乎与目击者所说的当时路上空无一人的说法相矛盾。
+southwest|The warm wind from the southwest brought heavy rain to farms that had been dry for weeks.|来自西南方的暖风给已经干旱数周的农田带来了大雨。
+suspension|The temporary suspension of ferry service meant that island residents had to postpone some appointments on the mainland.|渡轮服务暂时停运，岛上的居民只好推迟原定在大陆的一些约会。
+compensate|The city planted trees along side streets to compensate for the loss of shade during construction.|为弥补施工期间减少的树荫，市里在小街两侧种了树。
+airline|When the storm closed the airport, the airline arranged buses for passengers who lived nearby.|暴风雨导致机场关闭后，航空公司为住在附近的乘客安排了大巴。
+biologist|A marine biologist counted the shells left on the beach to see how the local population had changed.|一位海洋生物学家清点了留在海滩上的贝壳，想了解当地种群发生了怎样的变化。
+certificate|Each volunteer received a certificate describing the skills they had developed during the summer programme.|每位志愿者都收到了一张证书，上面注明他们在暑期项目中学到的技能。
+seal|Scientists kept their distance from the seal while recording how long it stayed on the rock.|科学家与那只海豹保持距离，同时记录它在岩石上待了多久。
+portable|The team carried a portable water filter so that they could refill their bottles along the route.|团队带了一个便携式滤水器，便于在途中给水瓶补水。
+northeast|In the northeast of the country, the lake usually freezes early enough for a winter skating festival.|在该国东北部，这座湖通常结冰较早，赶得上冬季滑冰节。
+terminal|The old bus terminal became a community workshop after most services moved to the railway station.|大多数班车改到火车站发车后，旧汽车总站被改造成社区工坊。
+corrupt|The novel follows a young reporter who risks losing her job by investigating a corrupt official.|小说讲述了一位年轻记者冒着失业的风险调查一名腐败官员的故事。
+paragraph|The final paragraph explains why the author changed her mind after visiting the farm in person.|最后一段说明了作者为何在亲自走访农场后改变了看法。
+conductor|The conductor waited until the audience fell silent before raising his arms to begin the performance.|指挥等观众安静下来，才抬起双臂示意演奏开始。
+unfold|From the top of the hill, we watched the morning market unfold as traders assembled their stalls.|我们从山顶望去，看见商贩搭起摊位，早市逐渐热闹起来。
+subjective|Because opinions about the design were subjective, the researchers also measured how long it took users to complete a task.|由于对设计的评价带有主观性，研究人员还记录了使用者完成一项任务所需的时间。
+listener|A careful listener can often tell when a speaker is uncertain, even if the words sound confident.|即使说话人听起来很有把握，留心的听众也往往能觉察出对方其实并不确定。
+widow|The widow continued to run the bookshop, which soon became a meeting place for young writers.|那位寡妇继续经营书店，那里很快成了年轻作家聚会的地方。
+straw|The gardener spread straw between the rows to slow the loss of water from the soil.|园丁在作物行间铺了稻草，以减缓土壤水分流失。
+clay|The pupils discovered that clay from different parts of the riverbank hardened into slightly different colours.|学生发现，取自河岸不同位置的黏土硬化后颜色略有差别。
+rubber|The technician added a rubber pad under each leg to keep the machine from sliding across the table.|技术员在机器的每条支脚下加了一块橡胶垫，防止它在桌面上滑动。
+encouragement|A few words of encouragement from a classmate were enough to persuade her to read the poem aloud.|同学几句鼓励的话就使她愿意把诗大声读出来。
+shorts|Although some walkers wore shorts in the valley, most put on warmer clothing as they approached the summit.|虽然有些徒步者在山谷里穿短裤，但快到山顶时，大多数人都换上了更保暖的衣服。
+anchor|The crew lowered the anchor in a sheltered bay so they could make repairs before continuing the journey.|船员在避风的海湾下锚，好在继续航行前完成维修。
+sailor|The sailor explained that a change in the wind could be felt long before it appeared on the instruments.|水手解释说，早在仪器显示之前，人就可能已经感觉到风向变了。
+vinegar|A little vinegar preserved the colour of the sliced vegetables until they were ready to serve.|加一点醋可以让切好的蔬菜在上桌前保持原来的颜色。
+hopeful|After seeing birds return to the restored wetland, the volunteers felt hopeful about the future of the site.|志愿者看到鸟儿重返修复后的湿地，对这里的未来充满了希望。
+dusty|A dusty photograph at the back of the drawer showed what the square looked like before it was paved.|抽屉深处一张积灰的照片显示了广场铺装前的模样。
+glue|The students used glue made from flour and water to join the paper strips into a model bridge.|学生用面粉和水调成的胶水把纸条粘在一起，做成了一座桥的模型。
+catalogue|The library's online catalogue shows whether a book is available and which branch has a copy.|图书馆的在线目录可以查到一本书是否在馆，以及哪个分馆有藏本。
+gradual|A gradual reduction in traffic made the street a quieter place where children could play after school.|车流量逐渐减少，街道安静下来，孩子放学后可以在那里玩耍。
+confidential|Participants were assured that their answers would remain confidential even after the results were published.|参与者得到保证，即使研究结果发表，他们的回答也会保密。
+boxing|The community centre introduced boxing because teenagers had asked for a sport they could practise indoors in winter.|青少年希望有一项冬天能在室内练的运动，于是社区中心开设了拳击课。
+alongside|Scientists worked alongside local farmers to find out which crops could make better use of limited water supplies.|科学家同当地农民一起研究哪些作物能更好地利用有限的水资源。
+workplace|A small kitchen near the entrance helped make the workplace feel more welcoming to new staff.|入口附近的小厨房让新员工觉得这个工作场所更亲切了。
+feast|After the harvest, each family brought a dish to the feast that marked the end of the farming season.|收获之后，每户人家都带一道菜来参加宴席，庆祝农忙季节结束。
+autonomous|The autonomous vehicle slowed down when its cameras detected a cyclist at the edge of the road.|摄像头检测到路边有骑行者时，自动驾驶汽车减速了。
+ham|The canteen offered a bean salad as an alternative to the usual sandwich filled with ham.|食堂提供了豆类沙拉，让人们在常见的火腿三明治之外多一种选择。
+symphony|Listening to the symphony again, she recognized a short melody that returned in each movement.|再次听这部交响曲时，她听出了一小段在每个乐章中都会重现的旋律。
+swamp|A raised wooden path allows visitors to cross the swamp without disturbing the plants below.|一条架高的木栈道让游客穿过沼泽时不会踩到下方的植物。
+bacon|The cook replaced bacon with roasted mushrooms to give the soup a similar flavour without using meat.|厨师用烤蘑菇代替培根，让汤在不用肉的情况下也保有相似的风味。
+geometry|Instead of memorizing formulas first, the students explored geometry by measuring the shadows of buildings.|学生没有先背公式，而是通过测量建筑物的影子来学习几何。
+ferry|The first ferry leaves before sunrise so that residents of the island can reach the mainland in time for work.|第一班渡轮在日出前就出发，好让岛上居民及时赶到大陆上班。
+carriage|When the lights in our train carriage went out, passengers used their phones to help each other find their bags.|我们那节火车车厢的灯熄灭时，乘客用手机照明，互相帮忙寻找行李。
+moist|The soil remained moist under the leaves, even though it had not rained for several days.|虽然好几天没下雨了，落叶下面的土壤仍然湿润。
+thorough|A thorough inspection revealed that the old bridge needed a new surface but could still carry light traffic.|全面检查发现，这座旧桥需要重新铺设桥面，但仍能通行少量车辆。
+rag|She used a damp rag to wipe the dust from the bicycle before checking whether the chain needed oil.|她先用湿抹布擦去自行车上的灰尘，然后检查车链是否需要上油。
+fetch|If the stream dries up in summer, families have to walk farther to fetch water for their homes.|如果溪流夏天干涸，各家就得走更远的路打水。
+hillside|Flowers returned to the hillside after the grazing animals were kept away for several years.|放牧的牲畜几年没再进入那片山坡后，野花又长了出来。
+inventor|The inventor kept the earliest model to show how an unexpectedly simple change improved the design.|发明者留着最早的模型，以说明一个出乎意料的简单改动如何改进了设计。
+selection|The museum displayed a selection of tools donated by families whose relatives once worked at the railway station.|博物馆挑出了一部分工具展出，这些工具的捐赠者家里曾有人在火车站工作。
+hay|The farmers moved the hay into the barn before the rain could spoil it.|农民赶在雨水把干草淋坏之前，把它运进了谷仓。
+abrupt|The abrupt end of the radio broadcast surprised listeners who had been waiting for the final result.|广播突然结束，令一直在等最终结果的听众感到意外。
+sickness|Passengers who are prone to travel sickness may find it easier to sit near the front of the bus.|容易晕车的乘客坐在公交车前部可能会舒服一些。
+federal|The town received federal funding to repair a railway bridge that served several nearby communities.|镇上获得了联邦政府的拨款，用来维修一座为附近几个社区提供交通服务的铁路桥。
+administration|When evening classes proved popular, the school administration agreed to keep the library open later.|晚间课程受到欢迎后，校方同意延长图书馆的开放时间。
+preview|Local residents were invited to a preview of the exhibition a week before it opened to the public.|展览向公众开放前一周，当地居民受邀提前参观。
+decade|A decade after the factory closed, some of its former workers returned to help turn it into a museum.|工厂关停十年后，一些老员工回来帮忙把它改造成博物馆。
+champion|The new champion credited her improvement to training partners who made every practice session a challenge.|新科冠军说，她的进步要归功于每次训练都让她迎接挑战的搭档。
+sex|The researchers recorded the age and sex of each bird before releasing it near the nest.|研究人员记录了每只鸟的年龄和性别，然后在鸟巢附近将其放归。
+hawk|A hawk circled above the field until it spotted movement in the long grass below.|一只鹰在田野上空盘旋，直到发现下方高高的草丛里有动静。
+researcher|One researcher visited the village every spring to record when the fruit trees began to flower.|一位研究人员每年春天都到村里，记录果树什么时候开始开花。
+plentiful|Clean water was once plentiful in the valley, but longer dry periods have made careful planning necessary.|山谷里从前清洁水源充足，但如今旱期延长，必须对用水作出周密安排。
+operator|The crane operator could see the load clearly because a colleague directed it from the ground.|同事在地面指挥吊运，所以起重机操作员能清楚掌握货物的位置。
+weekly|The library introduced a weekly reading group for teenagers who wanted to talk about books they had chosen themselves.|图书馆为想讨论自己选读书籍的青少年开设了每周一次的读书会。
+repeatedly|The route was tested repeatedly to ensure that every sign could be seen clearly after dark.|这条路线经过反复测试，以确保天黑后每一块标志牌都清晰可见。
+competitor|Each competitor was given ten minutes to repair the bicycle using only the tools provided.|每名参赛者有十分钟时间，只能使用主办方提供的工具维修自行车。
+weekday|A weekday visit is usually quieter, which gives families more time to explore the interactive displays.|工作日参观通常人少一些，家庭游客有更多时间体验互动展项。
+chimney|Smoke from the chimney showed that someone had already lit the fire in the mountain shelter.|烟囱冒出的烟表明，已经有人在山间避难所里生起了火。
+editor|The editor asked the writer to explain where the figures came from before publishing the article.|编辑要求作者在文章发表前说明那些数字的来源。
+thankful|The walkers were thankful that a farmer had left the gate unlocked when the path flooded.|小径被水淹后，徒步者很庆幸一位农民没把大门锁上。
+chief|The chief reason for the drop in attendance was that the nearest bus stop had been moved.|到场人数减少的主要原因是最近的公交站迁走了。
+academic|The study found that academic progress was closely related to how regularly students received feedback.|研究发现，学业进步与学生收到反馈的频率密切相关。
+studio|The painter chose a studio with large north-facing windows because the light there was more even.|画家选了一间朝北大窗户的画室，因为那里的光线更均匀。
+ox|Before tractors reached the village, an ox pulled a wooden plough through the heavy soil.|拖拉机传到村里前，人们用牛拉木犁耕种黏重的土地。
+session|At the end of the training session, each volunteer demonstrated how they would help a visitor find the exit.|培训结束时，每位志愿者都演示了怎样帮助访客找到出口。
+assessment|The teacher used a short practical task as part of her assessment of what the class had learned.|老师安排了一项简短的实践任务，作为评估全班学习成果的一环。
+ape|The young ape learned to use a stick by watching how the adults collected food.|那只幼年猿通过观察成年猿觅食，学会了使用木棍。
+housewife|In the novel, a housewife organizes a newspaper delivery service after seeing how isolated her neighbours have become.|小说中，一位家庭主妇见邻居们与外界缺乏联系，便组织了送报服务。
+database|Once the photographs were added to the database, residents could search for images by street name.|照片录入数据库后，居民就可以按街道名称搜索图片。
+rainfall|Unusually low rainfall in spring reduced the amount of water available for the summer crops.|春季降雨量异常偏低，减少了夏季作物可用的水量。
+timetable|The revised timetable leaves enough time for passengers to change trains at the central station.|修订后的时刻表给乘客留出了足够时间在中心车站换乘。
+division|A clear division of responsibilities helped the students finish the project without repeating one another's work.|明确的分工使学生们避免了重复劳动，顺利完成了项目。
+shuttle|A free shuttle carries visitors from the railway station to the nature reserve every thirty minutes.|每三十分钟就有一班免费接驳车把游客从火车站送到自然保护区。
+sideways|The wind blew the rain sideways, so we took shelter on the far side of the wall.|风把雨斜吹过来，我们就躲到墙的另一侧避雨。
+practically|By the time the market opened, practically every stall had switched from plastic bags to paper ones.|到集市开市时，几乎每个摊位都已经把塑料袋换成了纸袋。
+cocoa|Adding a little cocoa gave the cake a richer flavour without making it much sweeter.|加少许可可粉让蛋糕的味道更浓郁，甜度却没有明显增加。
+centimetre|The plant grew nearly a centimetre in a week after the class moved it closer to the window.|全班把那株植物移近窗户后，它一周长了将近一厘米。
+gay|The novel describes how a gay teenager builds a circle of friends after moving to a new town.|这部小说描写了一位同性恋少年搬到新城镇后如何交到一群朋友。
+technical|The report avoided unnecessary technical language so that local residents could follow the discussion.|报告避免使用不必要的专业术语，好让当地居民跟上讨论。
+prayer|Before the meal, the family said a short prayer in memory of relatives who were no longer with them.|用餐前，全家做了简短的祷告，纪念已经离世的亲人。
+metre|The designer left a metre between the displays so visitors could pass one another easily.|设计师在展台之间留出一米宽的距离，方便游客错身通过。
+compulsory|Making swimming lessons compulsory gave more children a chance to learn how to stay safe in water.|把游泳课设为必修后，更多孩子有机会学习如何在水中保护自己。
+dictation|The teacher paused halfway through the dictation to let students check that they had written the date correctly.|听写进行到一半时，老师停下来让学生核对日期写得是否正确。
+labour|The machine saved hours of labour, but someone still had to check each finished part by hand.|机器节省了好几个小时的劳动，但每个完工的零件仍需人工检查。
+labourer|A former farm labourer showed the pupils how the tool had been used before tractors became common.|一位过去做过农工的人给学生演示了拖拉机普及前人们是怎样使用这种工具的。
+multiplication|The children practised multiplication by working out how many seedlings would fit in several identical trays.|孩子们通过计算几个同样的育苗盘总共能放多少株幼苗来练习乘法。
+porter|The porter knew which staircase was least crowded and led the guests there with their luggage.|行李员知道哪道楼梯最不拥挤，便带着客人和行李往那边走。
+recitation|Her recitation held the audience's attention because she varied her pace to reflect the changing mood of the poem.|她随着诗歌情绪的变化调整朗诵的节奏，牢牢吸引住了听众。
+telegraph|Before the telephone became common, towns sent urgent messages by telegraph to places many miles away.|电话普及之前，城镇用电报向许多英里之外的地方发送紧急消息。
+thermos|She filled a thermos with hot soup so her brother could have a warm lunch during the long journey.|她把热汤装进保温瓶，好让弟弟在长途旅行中吃上一顿热午餐。
+bid|A community group made a bid for the empty station building, hoping to open a low-cost café there.|一个社区团体对闲置的车站建筑提出了报价，希望在那里开一家平价咖啡馆。
+settlement|Pieces of pottery suggest that a small settlement once stood beside the river crossing.|发现的陶片表明，渡口附近曾有过一处小型聚落。
+immediate|The new signs had an immediate effect, and fewer visitors took the wrong path that afternoon.|新标志立刻见效，当天下午走错路的游客就少了。
+bedtime|Moving bedtime half an hour earlier helped several students feel more alert in their first lesson.|把睡觉时间提前半小时后，几名学生上第一节课时感觉更清醒了。
+arrangement|Under the new arrangement, local growers deliver vegetables directly to the school kitchen twice a week.|按新安排，本地种植户每周两次把蔬菜直接送到学校厨房。
+missile|The treaty limited the distance a new missile could travel, and both countries agreed to share test records.|条约限制了新型导弹的射程，两国也同意共享试验记录。
+dimension|A social dimension of the project became clear when neighbours started meeting regularly to exchange tools.|邻居们开始定期见面互换工具后，这个项目的社交作用就显现了出来。
+immigration|The museum uses letters and suitcases to tell the story of immigration through the experiences of individual families.|博物馆利用书信和行李箱，通过一个个家庭的经历讲述移民故事。
+consultant|An engineering consultant helped the town choose a bridge design that would allow fish to pass beneath it.|一位工程顾问帮助镇上选定了桥梁方案，使鱼能够从桥下通过。
+enterprise|The small enterprise employs local weavers and sends their handmade products to shops across the country.|这家小企业雇用本地织工，把他们的手工制品销往全国各地的商店。
+snowy|On snowy mornings, the caretaker cleared a narrow path so that pupils could reach the school gate safely.|下雪的早晨，管理员扫出一条小路，让学生可以安全走到校门口。
+softball|The softball game was moved indoors after a storm made the outdoor field too wet to use.|暴雨把室外场地淋得无法使用，垒球比赛因此改在室内举行。
+tissue|Doctors took a small sample of tissue to find out why the injury was healing so slowly.|医生取了一小份组织样本，想查明伤处为何愈合得那么慢。
+terror|The sudden darkness filled the children with terror until a guide spoke calmly and led them outside.|四周突然漆黑一片，孩子们害怕极了，直到导游平静地开口并带他们走出去。
+carving|The wooden carving shows a bird that no longer lives in the valley where the artist grew up.|这件木雕刻的是一种鸟，如今它已不在艺术家长大的山谷里栖息。
+presentation|During her presentation, Maya used a simple map to show how animals moved between the two forests.|玛雅在汇报时用一张简明的地图说明动物如何在两片森林之间迁移。
+distinction|The article makes a useful distinction between knowing a word and being able to use it in conversation.|文章把认识一个词与能在交谈中运用它这两件事区分开来。
+storage|Better storage allowed the farmers to sell their apples over several months instead of all at once.|储存条件改善后，果农可以在几个月里慢慢出售苹果，无须一下子卖完。
+publicly|The coach publicly thanked the volunteers whose early-morning work had made the race possible.|教练公开感谢了志愿者，正是他们一大早的忙碌让比赛得以举行。
+fighter|The biography presents her as a quiet but determined fighter for the right of girls to go to school.|这本传记把她写成一位低调却坚定的人，为女孩上学的权利而努力。
+granddaughter|His granddaughter recorded his memories so that future generations could hear about the town in his own words.|孙女录下了他的回忆，好让后人听到他亲口讲述这座小镇的往事。
+sideway|From the market square, a narrow sideway led past the backs of the shops to the river.|从集市广场出发，一条窄岔路经过商铺后方，通向河边。
+adjustment|A small adjustment to the camera angle allowed the team to see what happened inside the nest.|略微调整摄像机角度后，团队就看到了鸟巢里面发生的事。
+motor|The electric motor was quiet enough for the boat to approach the birds without startling them.|电动机声音很轻，船可以靠近鸟群而不惊动它们。
+eyewitness|An eyewitness gave a description of the missing boat, which helped rescuers decide where to search.|一名目击者描述了失踪船只的样子，帮助救援人员判断该去哪里搜索。
+comedy|The comedy uses ordinary family disagreements to explore what happens when three generations share a home.|这部喜剧借日常家庭矛盾探讨三代人同住一个屋檐下会发生什么。
+powder|The students mixed the powder with a little water and noted how quickly the colour changed.|学生往粉末里加了一点水，记录颜色变化有多快。
+ad|A short ad in the local newspaper brought in more volunteers than any of the posters around town.|当地报纸上一则简短的广告招来的志愿者，比全镇张贴的那些海报招来的都多。
+identification|The guide used differences in leaf shape for the identification of trees that looked similar from a distance.|有些树远看很相似，导游便根据叶形的差别来辨认它们。
+hostess|The hostess offered everyone a seat near the fire while she waited for the rest of the guests.|等其他客人到来时，女主人请大家到炉火旁坐下。
+caution|The guide advised us to proceed with caution because water from the stream had loosened some of the stones.|向导提醒我们小心前行，因为溪水冲松了部分石块。
+gallery|The gallery lowered several paintings so that children could study the details without needing an adult to lift them.|美术馆把几幅画挂低了些，让孩子无需大人抱起也能仔细看。
+lap|On the final lap of the race, she passed the runner who had been leading from the start.|比赛最后一圈，她超过了从一开始就领先的选手。
+regulate|Wetlands help regulate the flow of water by holding it during heavy rains and releasing it slowly afterwards.|湿地在暴雨期间蓄水，之后再缓慢释放，从而调节水流。
+adolescent|The researcher asked each adolescent to keep a diary of how they spent their free time.|研究人员请每位青少年记日记，记录他们怎样度过空闲时间。
+vanilla|When the cook ran out of vanilla, she used orange peel to give the pudding a different flavour.|厨师用完了香草，就用橙皮给布丁增添另一种风味。
+sculpture|The sculpture was designed to catch rainwater, so its appearance changed with the weather.|这座雕塑的设计可以承接雨水，因此它的外观会随天气而变。
+bishop|The bishop asked local builders to restore the hall so it could be used for community gatherings.|主教请当地工匠修复大厅，好让社区居民在那里聚会。
+pump|When the old pump broke during the spring planting season, neighbours collected rainwater until someone could repair it.|春播时旧水泵坏了，邻居们便收集雨水来用，直到有人把水泵修好。
+sponsor|A local shop agreed to sponsor the race, allowing the organizers to waive the entry fee for students.|一家本地商店同意赞助比赛，使主办方可以免收学生的报名费。
+algebra|Working out the cost of different phone plans helped the students see why algebra could be useful.|计算不同手机套餐的费用后，学生明白了代数为何有用。
+breathless|By the time he reached the platform, he was breathless from running, but the train was still there.|他跑到站台时已气喘吁吁，好在火车还没开走。
+firewood|Families gathered firewood before the first snow blocked the narrow road into the forest.|第一场雪封住通往森林的窄路前，各家都收集了柴火。
+fright|The sudden noise gave her such a fright that she dropped the keys she had been holding.|突如其来的响声吓了她一跳，手里的钥匙都掉了。
+frost|Farmers covered the young plants at night because a late frost could damage the new growth.|农民夜里把幼苗盖起来，因为晚霜可能冻伤新长出的枝叶。
+kangaroo|The kangaroo paused at the edge of the clearing before it bounded into the trees.|那只袋鼠在空地边停了一会儿，随后蹦进了树林。
+kettle|While the kettle was boiling, she set out enough cups for everyone arriving from the walk.|烧水壶响着，她趁这时候摆好了杯子，让散步回来的人每人都有一只。
+schoolmate|Years later, a former schoolmate recognized her voice in a radio interview about the project.|多年后，她以前的一位同学在电台对该项目的采访中听出了她的声音。
+spade|The soil was so hard that we had to wet it before a spade would go in.|土太硬了，我们先把它浇湿，铁锹才铲得进去。
+sparrow|A sparrow landed on the windowsill and disappeared as soon as someone approached the glass.|一只麻雀落在窗台上，一有人走近玻璃，它就飞走了。
+spoonful|A spoonful of yogurt added just before serving gave the soup a smoother texture.|上桌前加一勺酸奶，让汤的口感更顺滑。
+yawn|He tried to hide a yawn while his sister explained what she had seen through the telescope.|妹妹讲起用望远镜看到的东西时，他想忍住，不让人看出自己打了个哈欠。
+sixth|The sixth group to visit the reserve arrived just in time to watch the birds being released.|第六批到保护区参观的人来得正巧，赶上看放鸟。
+herb|The guide showed us how to recognize the herb by rubbing a leaf gently between our fingers.|向导教我们用手指轻轻揉一下叶片，来辨认这种香草。
+ownership|The building passed into public ownership after local residents raised enough money to buy it.|当地居民筹足资金买下这栋楼后，它转为公有。
+questionnaire|The questionnaire asked passengers why they had chosen the bus and what would make them travel more often.|问卷询问乘客为什么选择坐公交，以及怎样才能让他们更常坐公交。
+dialog|The app opens a dialog asking users whether they want to save changes before leaving the page.|用户离开页面前，应用会弹出对话框，询问是否保存改动。
+graph|The graph shows that electricity use rose sharply in the evening, just as temperatures started to drop.|图表显示，傍晚气温刚开始下降时，用电量就急剧上升。
+outer|The outer wall protected the garden from the wind while still allowing sunlight to reach the plants.|外墙为花园挡住了风，同时仍让阳光照到植物。
+separation|The separation of food scraps from other waste made it easier for the school to produce compost.|把厨余和其他垃圾分开后，学校就更容易制作堆肥了。
+cigar|The photograph shows her grandfather holding a cigar outside the shop where he used to work.|照片上，她祖父手持一支雪茄，站在从前工作过的商店外。
+astronomer|An astronomer explained why the first hour after sunset was the best time to observe the two planets.|一位天文学家解释了为什么日落后的第一个小时最适合观测这两颗行星。
+sidewalk|The town widened the sidewalk so that people with wheelchairs and pushchairs could pass each other easily.|镇上拓宽了人行道，让使用轮椅和推婴儿车的人可以轻松错身通过。
+theoretical|The engineers compared the theoretical result with measurements taken directly from the working model.|工程师将理论结果与从运行中的模型上直接测得的数据作了比较。
+conscious|She became conscious of how loudly she was speaking when the rest of the room fell silent.|房间里其他人突然安静下来，她才意识到自己说话声有多大。
+donor|An anonymous donor paid for enough books to supply all three classrooms for the year.|一位匿名捐赠者出资购买了足够三个班用一整年的书。
+acquisition|The acquisition of a second language can be helped by hearing it used regularly in familiar situations.|经常在熟悉的场合听到第二语言，有助于习得这门语言。
+oral|In the oral exam, students had to explain a choice they had made while working on the project.|口试时，学生必须解释他们在做项目期间作过的一项选择。
+casual|What began as a casual conversation at the bus stop led to a plan for a community garden.|起初只是公交站的一次随意闲聊，后来却促成了开辟社区花园的计划。
+dynamic|The teacher kept the discussion dynamic by inviting students to build on one another's ideas.|老师请同学们在彼此的观点上继续发挥，让讨论始终保持活力。
+circuit|If one wire in the circuit comes loose, the light goes out even though the battery still has power.|电路里有一根导线松脱时，即使电池还有电，灯也会熄灭。
+scan|When you scan the timetable, check which trains run only on weekends before deciding when to leave.|快速浏览时刻表时，先看清哪些车只在周末运行，再决定出发时间。
+undertake|The team agreed to undertake a second survey after several families said they had missed the first one.|几户人家表示错过了第一次调查后，团队决定再做一次调查。
+monument|The monument lists the names of the workers who built the railway through the mountains.|纪念碑上列出了修建这条穿山铁路的工人的姓名。
+negotiate|The two schools met to negotiate how they would share the sports ground during the busiest months.|两所学校一起商议如何在最忙的几个月里共用运动场。
+circus|The visiting circus set up its tent beside the station, where families could reach it easily by train.|巡回演出的马戏团在车站旁搭起帐篷，家庭观众坐火车就能方便地到达。
+dilemma|The organizers faced a dilemma when a larger hall became available but would cost twice as much.|有了一个更大的大厅可用，但费用要翻倍，这让主办方陷入了两难。
+cartoon|The cartoon explains a complicated scientific idea through a conversation between two curious children.|这幅漫画借两个好奇孩子的对话，解释了一个复杂的科学概念。
+bonus|The short journey was convenient, and the view from the train was an unexpected bonus.|这趟短途出行很方便，车窗外的景色更是意外的收获。
+biography|The biography draws on letters that reveal how the painter's friendships shaped her work.|这本传记参考了画家的书信，揭示友谊如何影响她的创作。
+willingness|The volunteers' willingness to adjust their plans made it possible to keep the event open during the rain.|志愿者愿意调整计划，活动才得以在下雨时照常开放。
+spokesman|A spokesman for the library said the changes would make it easier to borrow books online.|图书馆的一位发言人说，这些改动将让网上借书更方便。
+fisherman|An experienced fisherman noticed that fewer young fish were returning to the bay each spring.|一位经验丰富的渔民注意到，每年春天回到海湾的幼鱼越来越少。
+booth|Pupils took turns at a booth where visitors could exchange unwanted books for something new to read.|学生轮流在摊位值班，参观者可以在那里拿不再需要的书换一本书读。
+pin|She used a pin to mark the spot on the map where the footpath left the main road.|她用一枚图钉在地图上标记小径离开主路的位置。
+foster|Working together on a shared garden can foster a sense of belonging among people who have just moved to the area.|一起打理公共花园能让新搬来的人逐渐感到自己是社区的一员。
+dam|The new dam stores enough water for nearby villages to get through long periods without rain.|新水坝蓄存了足够的水，让附近村庄可以度过长期无雨的时段。
+patent|She applied for a patent after discovering that her device used less energy than existing models.|发现自己的装置比现有型号省电后，她申请了专利。
+disabled|The theatre consulted disabled visitors before deciding where to install ramps and accessible seating.|剧院在决定在哪里安装坡道、设置无障碍座席前，征求了残障观众的意见。
+frontier|For the early settlers, the railway changed a distant frontier into a place that could be reached in a day.|对于早期移民来说，铁路让原本遥远的边疆变成了一天就能到达的地方。
+spray|A fine spray from the waterfall cooled the walkers even though they were standing several metres away.|尽管徒步者站在几米外，瀑布溅起的细水雾还是让他们感到凉快。
+eighth|By the eighth day of the expedition, the team had collected enough samples to see a clear pattern.|到考察的第八天，团队已经收集了足够多的样本，能看出一个明显的规律。
+trainer|The trainer showed the athletes how to warm up before asking them to run at full speed.|教练先给运动员演示如何热身，才让他们全速跑。
+shrink|Some wool sweaters shrink when washed in hot water, so check the label before putting them in the machine.|有些羊毛衫用热水洗会缩水，放进洗衣机前要看一下标签。
+hurricane|The hurricane damaged the main road, leaving boats as the only way to deliver supplies to the town.|飓风损坏了主干道，船只成了向小镇运送物资的唯一方式。
+likewise|The library shortened its opening hours on Fridays, and the museum did likewise during the winter.|图书馆缩短了周五的开放时间，博物馆在冬季也采取了同样的做法。
+disappointment|Despite her disappointment at missing the final, she stayed to help her teammates prepare for their race.|尽管没能参加决赛让她很失望，她还是留下来帮队友备赛。
+deliberately|The architect deliberately left space around the oldest tree so that it would have room to grow.|建筑师特意在最老的那棵树周围留出空地，让它有生长空间。
+perfume|The flowers release their sweetest perfume after sunset, when the moths that pollinate them begin to fly.|这些花在日落后散发出最浓的花香，此时为它们传粉的蛾子开始飞出来活动。
+bacterium|A single bacterium can divide many times when enough nutrients are available, forming a visible group of cells.|养分充足时，一个细菌可以多次分裂，形成肉眼可见的细胞群。
+voluntary|Attendance was voluntary, yet nearly everyone came to the meeting to discuss the future of the park.|会议是自愿参加的，但几乎所有人都来讨论公园的未来。
+landmark|The clock tower became a useful landmark for visitors trying to find their way through the narrow streets.|对于试图在狭窄街道间辨路的游客来说，钟楼成了好认的地标。
+suite|The hotel turned a large suite into a temporary classroom while the village school was being repaired.|村里的学校维修期间，旅馆把一间大套房改成了临时教室。
+warmth|Even after sunset, we could still feel the warmth of the stones beside the path.|即使太阳落山后，我们仍能感到路旁石块散发的暖意。
+gifted|A gifted musician from the town returned to give free lessons to children who had never played an instrument.|一位有天赋的音乐家回到家乡，为从未演奏过乐器的孩子免费授课。
+probable|The most probable explanation for the missing equipment was that it had been packed with the other team's supplies.|设备不见了，最可能的解释是它和另一队的物资一起打包了。
+headline|The headline suggested the whole station was closing, but the article explained that only one platform was affected.|标题让人以为整个车站都要关闭，正文却说明只有一个站台受影响。
+recording|A recording of the two birds allowed students to compare their calls without disturbing the nest.|有了这两只鸟的录音，学生无须惊扰鸟巢就能比较它们的叫声。
+seminar|In one seminar, the students brought maps from home and compared how they represented the same town.|在一次研讨课上，学生从家里带来地图，比较不同地图如何呈现同一座城镇。
+swell|Water began to swell the wooden door after several days of rain, making it difficult to close.|几天连雨后，木门开始吸水膨胀，变得很难关上。
+summary|The teacher asked for a brief summary of the findings before the class discussed possible explanations.|老师让学生先简要总结研究结果，再全班讨论可能的解释。
+accelerate|Warmer weather can accelerate the growth of seedlings if the soil has enough moisture.|如果土壤水分充足，天气转暖可以加快幼苗的生长。
+challenging|The route was challenging, but regular breaks allowed everyone in the group to reach the top.|这条路线不好走，但定时休息让队伍里的每个人都到达了山顶。
+backache|After several hours of lifting boxes, he developed a backache that made it difficult to sleep.|搬了几个小时的箱子后，他后背疼得难以入睡。
+cooker|The electric cooker used less energy when the lid fitted tightly and the heat stayed inside.|锅盖盖严、热量留在里面时，这台电炊具更省电。
+harbour|The fishing boats returned to the harbour early when dark clouds appeared over the open sea.|外海上空出现乌云时，渔船早早驶回了港湾。
+lorry|The lorry stopped at the edge of the village because the bridge was too narrow for it to cross.|卡车停在村边，因为桥太窄，过不去。
+rooster|A rooster crowed before dawn, waking the visitors who were camping near the farm.|天没亮，一只公鸡就打鸣了，吵醒了在农场附近露营的游客。
+washroom|At the station, a sign directs passengers to a washroom large enough to accommodate a wheelchair.|车站里有块指示牌，引导乘客前往可容纳轮椅的洗手间。
+ninth|On the ninth attempt, the model crossed the pool without taking on any water.|第九次试验时，模型穿过水池，船体一点水也没进。
+ward|Some patients on the children's ward could see the garden from their windows but had never been outside to visit it.|儿科病房里有些孩子从窗户能看见花园，却从未出去走过。
+accumulate|Leaves accumulate along the fence in autumn, providing shelter for insects through the winter.|秋天，落叶在围栏边越积越多，为昆虫提供了越冬的藏身处。
+mature|A mature tree provides more shade than a young one and often supports a greater variety of wildlife.|成年树比幼树能遮出更大一片阴凉，通常也能供更多种类的野生动物栖息。
+goodness|The nutrition lesson explained how to cook vegetables without losing too much of their natural goodness.|营养课讲解了怎样烹煮蔬菜，才能尽可能多地保留其天然营养。
+atom|The model shows how an atom can join with other atoms to form a molecule.|这个模型展示了原子怎样与其他原子结合，形成分子。
+competence|Completing the task independently gave trainees a chance to demonstrate their competence in using the equipment.|独立完成任务给了学员一个机会，展示自己是否能熟练操作设备。
+adaptation|The film is an adaptation of a novel, but it moves the story from a village to a large city.|这部电影改编自一部小说，故事发生地由村庄换成了大城市。
+gown|She borrowed a graduation gown from the school because she would only need it for the ceremony.|她只在毕业典礼上需要穿礼袍，便向学校借了一件。
+chorus|By the second chorus, the audience had learned enough of the song to sing along.|唱到第二遍副歌时，观众已经可以跟着一起唱了。
+choir|The school choir performed in the town square, where people stopped to listen on their way home.|校合唱团在镇广场演出，人们回家路上纷纷驻足聆听。
+businessman|A retired businessman donated a workshop so that apprentices would have a place to learn practical skills.|一位退休商人捐出一间工坊，给学徒提供学习实用技能的场所。
+rigid|A rigid plastic frame protected the thin glass while it was being transported to the museum.|运往博物馆途中，硬质塑料框保护着那片薄玻璃。
+noble|One noble family kept detailed records of food deliveries to the castle, giving historians a picture of daily life there.|一个贵族家族详细记录了运往城堡的食物，让历史学者得以了解那里的日常生活。
+nutrition|The programme teaches children about nutrition by letting them plan meals with food from the school garden.|该项目让孩子用学校菜园的食材设计膳食，以此学习营养知识。
+output|Solar power output falls when clouds block much of the sunlight reaching the panels.|云层遮住照向太阳能板的大部分阳光时，太阳能发电量就会下降。
+unconscious|The climber was still unconscious when help arrived, but her companions could see that she was breathing.|救援人员到来时，登山者仍昏迷不醒，但同行者能看出她还在呼吸。
+optional|The final walk was optional, so some visitors stayed at the centre to examine the displays in more detail.|最后一段徒步可以自行选择参加，因此有些游客留在中心更仔细地看展品。
+aloud|Reading the dialogue aloud helped the class hear where a speaker might pause or change tone.|大声朗读这段对话，帮助同学们听出说话人可能在哪里停顿或改变语调。
+allowance|She saved part of her weekly allowance until she had enough to buy a second-hand guitar.|她每周都从零花钱中存下一部分，直到够买一把二手吉他。
+facial|The researcher found that facial expressions helped listeners understand what a speaker meant, even when the room was noisy.|研究人员发现，即使房间很吵，面部表情也能帮助听者理解说话人的意思。
+primitive|The museum compares a primitive water pump made of wood with later versions that used metal parts.|博物馆把一台早期的木制简易水泵与后来使用金属部件的型号作了比较。
+inexpensive|The filter was inexpensive to make because the team could obtain all the materials locally.|这个滤器制作成本很低，因为所有材料都可以在当地取得。
+comprehension|The questions tested reading comprehension by asking pupils to explain why the character changed her plans.|这些题目要求学生解释人物为何改变计划，以此考查阅读理解。
+refusal|His refusal to sign the agreement surprised committee members who thought everyone had accepted the terms.|委员会成员原以为所有人都接受了这些条款，他拒绝签字让他们很意外。
+unaware|Many passengers were unaware that a quieter waiting room was available on the upper floor.|许多乘客不知道楼上还有一间更安静的候车室。
+accountant|The accountant showed the club how to keep records of small expenses as well as large payments.|会计教俱乐部记账时既要记大额款项，也要记零星开支。
+navy|After leaving the navy, he used his experience at sea to teach young people how to sail.|退役离开海军后，他用自己的航海经验教年轻人驾船。
+outline|The guide gave a brief outline of the route before letting visitors choose which sites to see first.|导览员先简要介绍路线，再让游客自行选择先看哪些景点。
+coral|Divers returned every year to record how the young coral was growing on the rocks.|潜水员每年都回来记录幼小珊瑚在岩石上的生长情况。
+maid|In the play, a maid overhears a conversation that changes what the audience knows about the family.|剧中，一名女仆无意间听到一段谈话，使观众对这个家庭有了不同的认识。
+soy|The food stall offered a soy drink for customers who did not want dairy milk in their coffee.|餐饮摊向不想在咖啡里加牛奶的顾客提供豆奶。
+mustard|A little mustard gave the dressing enough flavour that there was no need to add extra salt.|加一点芥末就让调味汁有了足够的味道，无须再加盐。
+upward|The path bends upward after the waterfall and soon gives walkers a clear view of the valley.|小路过了瀑布就拐着向上，不一会儿徒步者就能清楚地俯瞰山谷。
+basin|Heavy rain upstream raised water levels across the river basin, even in villages where hardly any rain had fallen.|上游的强降雨使整个流域的水位上涨，就连几乎没下雨的村庄也不例外。
+liberation|The archive contains photographs of residents returning to the town in the weeks after its liberation.|档案馆保存着小镇解放后几周内居民返回家园的照片。
+ample|There was ample time to change trains, so we stopped to read the display about the station's history.|换乘时间很充裕，于是我们停下来读了介绍车站历史的展板。
+dash|We had to dash across the square when the last bus appeared at the far end.|最后一班公交车出现在广场另一头时，我们不得不飞奔过去。
+waitress|The waitress suggested a table by the window where we could watch the boats come in.|女服务员建议我们坐在窗边，那样可以看见船驶进港湾。
+butcher|The butcher offered the cook some bones that would give the vegetable soup a richer flavour.|卖肉的店主给了厨师几块骨头，可以使蔬菜汤的味道更浓。
+pavement|The pavement outside the station became crowded as passengers tried to find shelter from the rain.|乘客纷纷寻找避雨的地方，车站外的人行道挤满了人。
+brochure|The brochure includes a map of the grounds and explains which paths are suitable for wheelchairs.|宣传册附有园区地图，并说明哪些道路适合轮椅通行。
+cowboy|In the film, a cowboy travels from ranch to ranch looking for his missing horse.|电影里，一名牛仔走过一座又一座牧场，寻找失踪的马。
+inn|Finding the road blocked by snow, the walkers spent the night at a small inn near the bridge.|发现道路被积雪堵住后，徒步者在桥边一家小旅店过了夜。
+oval|An oval opening at the top of the building lets sunlight fall into the centre of the hall.|建筑顶部的椭圆形开口让阳光洒到大厅中央。
+swift|A swift response from the town's volunteers kept the flooded library from losing most of its books.|镇上志愿者迅速行动，保住了进水图书馆的大部分藏书。
+cautious|The researchers remained cautious about drawing conclusions from data collected during just one summer.|研究人员对根据一个夏季收集到的数据下结论，仍持谨慎态度。
+barbecue|The neighbours moved their barbecue under a shelter when the forecast began to look less promising.|眼看天气预报不太乐观，邻居们把烧烤聚会挪到了棚子下面。
+prairie|Some birds returned after native grasses were allowed to grow again on the prairie.|大草原上的本地草种重新生长后，一些鸟也回来了。
+earnest|The pupils made an earnest appeal to keep the sports field open to the whole community.|学生诚恳地呼吁继续向整个社区开放运动场。
+fireplace|A wide fireplace at the centre of the room once provided enough heat for the whole household.|房间中央宽大的壁炉曾经为全家提供足够的热量。
+ambiguous|The final instruction was ambiguous, so half the class handed in written answers and the others made recordings.|最后一条要求含糊不清，班上一半同学交了书面答案，另一半提交了录音。
+playground|A fence around the playground allowed children to play safely while work continued on the road nearby.|操场围起栅栏后，即使附近道路还在施工，孩子也能在那里安全玩耍。
+friction|The students put wheels under the wooden box to reduce friction and make it easier to move.|学生在木箱下装上轮子，以减小摩擦，使箱子更容易移动。
+cathedral|The bells of the cathedral could be heard across the town on still mornings.|在没有风的早晨，全城都能听见大教堂的钟声。
+keeper|The lighthouse keeper wrote down the weather and the names of passing ships every evening.|灯塔管理员每天晚上都会记下天气和经过船只的名称。
+comrade|The diary describes how a wounded soldier was carried to safety by a comrade.|这本日记记述了一名受伤士兵如何被战友背到安全地带。
+razor|The museum label explained how the design of the safety razor made shaving easier at home.|博物馆展签说明了安全剃须刀的设计如何让在家刮胡子变得更方便。
+capsule|The space capsule landed in the sea, where a recovery crew was already waiting for it.|太空舱落入海中，回收人员已经在那里等候。
+enlarge|She used the scanner to enlarge a faded photograph so that the writing on the back could be read.|她用扫描仪放大了一张褪色照片，好让人看清背面的字。
+foresee|Few residents could foresee how much the railway would change the town before the first train arrived.|在第一列火车到来之前，很少有居民能预见铁路会给城镇带来多大的变化。
+harmless|Although the insect looked alarming, the guide explained that it was harmless to people.|虽然那只昆虫看起来吓人，向导却解释说它对人没有危害。
+adore|The children adore the part of the story where the dog finds its way home without help.|孩子们特别喜欢故事中那只狗独自找到回家路线的情节。
+reconsider|The success of the early morning service led the transport authority to reconsider its plan to shorten the route.|清晨班车的成功运营促使交通管理部门重新考虑缩短线路的计划。
+yoga|The sports centre offered a yoga class for people looking for a gentle way to improve their balance.|体育中心开设了瑜伽课，供希望以温和方式改善平衡能力的人学习。
+flashlight|The power went out just as the flashlight in the kitchen drawer was needed most.|停电了，厨房抽屉里的手电筒恰好在这时候最能派上用场。
+aviation|Early aviation attracted engineers who wanted to understand why some aircraft could stay in the air longer than others.|航空业发展初期吸引了许多工程师，他们想知道为什么有些飞机能飞得更久。
+unify|The project helped unify the two neighbourhoods by giving residents a shared place to meet.|这个项目为居民提供了一个共同的聚会场所，促进了两个社区的团结。
+disappearance|The gradual disappearance of wildflowers prompted students to compare old photographs with what they could see today.|野花逐渐消失，促使学生把老照片和今天亲眼所见的景象进行比较。
+litter|Volunteers counted pieces of litter along the river to find out which areas needed more bins.|志愿者沿河清点散落的垃圾，想找出哪些区域需要增设垃圾箱。
+cassette|The family found an old cassette containing a recording of their grandmother singing at a village celebration.|家人找到了一盘旧盒式磁带，里面录着祖母在村里庆典上唱歌的声音。
+directory|The online directory helps new residents locate clinics, community centres and other services close to home.|网上名录帮助新居民找到住处附近的诊所、社区中心和其他服务设施。
+abnormal|An abnormal rise in water temperature led the scientists to check whether the sensor was working properly.|水温异常升高，促使科学家检查传感器是否在正常工作。
+spear|The bronze spear was found near the river, where early hunters may once have crossed the valley.|这支青铜矛是在河边发现的，早期猎人可能曾从那里穿过山谷。
+heroine|The heroine changes her plans when she discovers that her closest friend is leaving the village for good.|女主人公发现自己最亲密的朋友要永远离开村庄时，改变了计划。
+diploma|He completed evening classes to earn a diploma while continuing to work during the day.|他白天继续工作，晚上上课，最终取得了文凭。
+cock|In the old illustration, a cock stands on a fence and crows as the sun rises.|在那幅老插图中，一只公鸡站在栅栏上，迎着日出打鸣。
+gruel|The diary records how families made thin gruel last through a winter when grain was scarce.|日记记载了粮食短缺的那个冬天，各家怎样靠稀粥熬过难关。
+hydrogen|The science club compared how a bus powered by hydrogen and one powered by batteries could serve the same route.|科学社比较了氢燃料公交车和电池驱动公交车在同一路线上的运营方式。
+dementia|The museum offers small guided tours for people living with dementia and the relatives who accompany them.|博物馆为失智症患者及其陪同亲属提供小团导览服务。
+demented|The narrator calls his plan demented after he realizes how much work it would take to carry it out.|意识到实施这个计划要费多大工夫之后，叙述者称自己的主意简直疯狂。
+effervescent|In one demonstration, bubbles from an effervescent tablet carried raisins to the surface of a glass of water.|在一项演示中，泡腾片产生的气泡把葡萄干托到了玻璃杯里的水面。
+effervescence|The students measured how long the effervescence lasted after they dropped the tablet into cold water.|学生把片剂投入冷水中，测量冒泡过程持续了多久。
+prospect|The prospect of turning an empty warehouse into a theatre attracted volunteers from several nearby schools.|把闲置仓库改造成剧院的前景吸引了附近几所学校的志愿者。
+script|The actors revised the script after noticing that younger viewers could not follow the opening scene.|演员发现年纪较小的观众看不懂开场戏后，修改了剧本。
+vocal|Residents who had once been quiet became vocal supporters of keeping the library open on Sundays.|原来沉默的居民开始积极发声，支持图书馆在周日开放。
+vocational|A vocational course in bicycle repair gave students a chance to work with customers as well as tools.|一门自行车维修职业课程让学生有机会接触顾客，同时学习使用工具。
+autobiography|In her autobiography, the athlete describes the difficult choices she made after her first major injury.|这名运动员在自传中讲述了首次受重伤后作出的艰难抉择。
+geographic|The survey found that geographic distance still made it difficult for rural students to attend after-school activities.|调查发现，路途遥远依然让农村学生很难参加课后活动。
+geographical|The two communities developed different crops in response to their very different geographical conditions.|由于地理条件截然不同，这两个社区发展出了不同的种植作物。
+chronological|Arranging the photographs in chronological order helped the students see how the shoreline had changed.|按时间顺序排列照片，帮助学生看清了海岸线的变化。
+synchronize|The students had to synchronize their clocks before recording when each bird left its nest.|学生必须先把钟调到同一时间，然后才能记录每只鸟离巢的时刻。
+chronic|For years, the village faced a chronic shortage of water that limited what farmers could grow.|多年来，这座村庄长期缺水，农民能种的作物因而受到限制。
+chronicle|In a detailed chronicle, one resident recorded how people rebuilt the village after the flood.|一位居民在详尽的纪事中记录了人们如何在洪灾后重建村庄。
+chronology|By comparing the letters with dates on the photographs, researchers established a chronology of the artist's travels.|研究人员把信件和照片上的日期相互对照，梳理出艺术家游历的时间顺序。
+autograph|A young reader brought a worn copy of the author's first book and asked for an autograph.|一名年轻读者带来作者第一本书的旧本子，请他签名留念。
+microscopic|Although the water appeared clear, a sample from the pond contained several kinds of microscopic organisms.|尽管池水看起来很清澈，取来的水样却含有几种微小得需要用显微镜才能看见的生物。
+microbe|The scientists found a microbe that could thrive in soil where most other organisms could not survive.|科学家发现了一种微生物，它能在多数其他生物无法存活的土壤里旺盛生长。
+earphone|She removed one earphone so that she could hear the announcements without stopping the recording altogether.|她摘下一只耳机，这样不用完全停止播放录音，也能听见广播。
+homophone|When pupils heard the word pair, the teacher asked them to name a homophone and spell it on paper.|学生听到 pair 后，老师请他们说出一个同音异义词，并把拼写写下来。
+photographic|The photographic evidence showed that the old road had once run much closer to the river.|照片证据显示，这条老路过去比现在更靠近河边。
+thermal|The camera could detect thermal differences between the roof and the walls even after sunset.|即使太阳落山后，摄像机也能探测到屋顶和墙壁之间的温度差异。
+geothermal|The town uses geothermal energy from deep underground to heat its public swimming pool in winter.|镇上在冬天利用地下深处的地热能给公共游泳池加热。
+dehydration|To reduce the risk of dehydration, the organizers placed water stations along the entire route.|为降低脱水风险，主办方沿整条路线设置了饮水点。
+hydrate|The recipe tells cooks to hydrate the dried mushrooms before adding them to the soup.|食谱交代，干蘑菇要先用水泡发再放进汤里。
+hydraulic|The model lift used a simple hydraulic system to show how pressure in a liquid can move a heavy object.|这台升降机模型用简单的液压系统演示了液体的压力如何推动重物。
+hydroelectric|A small hydroelectric plant supplied the village with electricity as long as enough water flowed down the river.|只要河水流量充足，一座小型水力发电站就能给村庄供电。
+credibility|By explaining where the figures came from, the reporter improved the credibility of the article.|记者交代了数据来源，提高了文章的可信度。
+credible|The team waited until it had a credible explanation for the unexpected reading before sharing the results.|团队等到能对异常读数作出可信的解释后，才公布结果。
+confide|As the group became friendlier, some members felt able to confide in people they had only recently met.|小组气氛愈发融洽，一些成员开始愿意向刚认识不久的人吐露心声。
+fidelity|The director's fidelity to the original novel pleased readers who had worried that the ending would change.|导演忠实于原著，让原本担心结局会改动的读者感到欣慰。
+locally|By buying its food locally, the café reduced the distance that fresh produce travelled before reaching its kitchen.|这家咖啡馆在当地采购食品，缩短了新鲜农产品送到厨房前的运输距离。
+relocate|After the river flooded twice in one winter, the council decided to relocate the records office to higher ground.|一个冬天里河水两次泛滥后，市议会决定把档案办公室迁到地势较高的地方。
+submarine|A small research submarine allowed scientists to observe the sea floor without bringing samples back to the surface.|一艘小型科研潜艇让科学家能够直接观察海底，无须把样本带回海面。
+maritime|The museum's maritime collection includes maps showing how sailors found their way before modern instruments were available.|这家博物馆的航海藏品中有地图，展示了现代仪器出现前水手怎样辨路。
+mariner|An experienced mariner could tell from the colour of the water that the boat was approaching a shallow channel.|一位经验丰富的水手能从水色判断船正驶近一条较浅的水道。
+memorable|What made the visit memorable was hearing the owner explain how each tool had been used in the workshop.|这次参观最令人难忘的是听主人讲解工坊里每件工具原来是怎么用的。
+mentality|The new coach tried to replace a win-at-all-costs mentality with a willingness to learn from every game.|新教练努力改变不惜代价也要赢的心态，鼓励队员愿意从每一场比赛中学习。
+innovative|An innovative repair scheme lets people borrow tools and learn to fix broken household items with help from volunteers.|一项创新的维修计划让人们可以借用工具，在志愿者的帮助下学着修理坏掉的家用物品。
+novelty|Once the novelty of the new app wore off, students returned to the features they found genuinely helpful.|新应用带来的新鲜感消退后，学生又用起了他们觉得真正实用的功能。
+innovation|The simplest innovation was a handle that let children fill the watering can without lifting it.|最简单的一项创新是给水壶加了一个把手，让孩子不用提起水壶就能装水。
+renovation|During the renovation, workers found a row of windows that later owners had covered with wooden boards.|翻修时，工人发现了一排窗户，曾被后来的房主用木板封住。
+coordinate|The two teams used a shared calendar to coordinate visits so that no school was missed.|两支队伍用共享日历协调走访，确保每所学校都能走到。
+expedition|The expedition set out to study plants growing above the point where trees could no longer survive.|考察队出发去研究生长在树木无法存活的海拔以上的植物。
+pedal|The cyclist had to pedal slowly on the wet road until the group reached a safer stretch.|到达更安全的一段路之前，骑行者不得不在湿滑的路上慢慢踩踏板前进。
+impede|Fallen branches can impede the flow of water, causing it to spill over the banks after heavy rain.|落下的树枝会阻碍水流，导致大雨过后河水漫过河岸。
+pedestal|The stone pedestal was all that remained of the statue that had once stood in the square.|原来立在广场上的雕像只剩下石质基座。
+complement|The artist chose a light wooden frame to complement the warm colours in the painting.|画家选择了浅色木框，与画中的暖色相衬。
+consecutive|After three consecutive days of heavy rain, the organizers moved the festival into the town hall.|连下三天大雨后，主办方把节庆活动搬到了市政厅里。
+simultaneously|As the bottles were opened simultaneously, students could compare how far the bubbles rose in each one.|几个瓶子同时打开，学生就能比较各瓶里的气泡升得有多高。
+sole|Until another route was built, the footbridge was the sole way for children to reach the village school.|另一条路建成前，这座人行桥是孩子们去村里上学的唯一通道。
+solely|The judges based their decision solely on the designs, without knowing who had drawn them.|评委不知道图纸出自谁手，只根据设计本身作决定。
+solitary|A solitary tree stood in the middle of the field, offering the only shade for anyone crossing it.|田地中央孤零零地立着一棵树，给穿过田地的人提供了唯一一片阴凉。
+solitude|She used the solitude of her early morning walks to think through problems that had seemed difficult at home.|她利用清晨散步时独处的时间，仔细想清楚那些在家里觉得难以解决的问题。
+aspiration|His aspiration to become a chef began when he helped cook meals at a community centre.|他在社区中心帮忙做饭时，萌生了成为厨师的愿望。
+tangible|The repaired bench was a tangible result of the hours the children had spent learning to work with wood.|修好的长椅是孩子们花时间学习木工后取得的实实在在的成果。
+contagion|In the story, the contagion of excitement spreads from a handful of children to the whole crowd.|故事中，兴奋的情绪从几个孩子传到了整个人群。
+contagious|Her enthusiasm proved contagious, and by Friday almost every student had signed up to take part.|她的热情很有感染力，到周五几乎每个学生都报名参加了。
+temporarily|The reading room was closed temporarily while staff moved the books away from a leaking window.|阅览室暂时关闭，工作人员把书从漏水的窗边搬走。
+temporal|The study revealed a temporal pattern in the calls of the birds, which were much more frequent before sunrise.|研究发现鸟叫有时间上的规律，日出前叫声频繁得多。
+tempo|The dancers slowed the tempo of their warm-up so newcomers had time to learn each movement.|舞者放慢了热身的节奏，好让新来的人有时间学会每个动作。
+terrain|The guide chose a route over flatter terrain because some walkers were unfamiliar with steep mountain paths.|向导选了一条经过较平坦地形的路线，因为有些徒步者不熟悉陡峭的山路。
+terrestrial|Although the reserve is best known for its wetlands, it also protects terrestrial habitats on the surrounding hills.|这片保护区以湿地最为出名，也保护周围山坡上的陆地栖息地。
+extraterrestrial|The students debated what scientists would accept as evidence of extraterrestrial life if a probe found something unusual.|学生讨论，如果探测器发现异常，科学家会接受什么作为地外生命存在的证据。
+terrace|Visitors stood on the terrace to watch the boats return to the harbour as the light faded.|天色渐暗，游客站在露台上看船只驶回港口。
+testimony|The witness's testimony helped the committee understand why the warning had reached some residents too late.|目击者的证词帮助委员会了解，为何有些居民收到预警时已经太晚了。
+protester|A protester explained that the group was asking the city to preserve a public path beside the river.|一位抗议者解释说，该团体要求市里保留河边的一条公共小径。
+pretext|On the pretext of returning a borrowed book, she went upstairs to see whether the surprise party was ready.|她借口归还借来的书上了楼，想看看惊喜派对是否已经准备好。
+distort|A small change in the position of the lens can distort the image, making straight lines appear curved.|镜头位置稍一变动就可能使影像变形，让直线看起来是弯的。
+contort|The dancer had to contort her body to pass beneath the low bar without touching it.|舞者得把身体扭成不自然的姿势，才能从低杆下穿过而不碰到它。
+retort|His quick retort made the other children laugh, but it did little to solve the problem they were discussing.|他迅速回嘴，逗笑了其他孩子，却没能解决他们正在讨论的问题。
+intrusion|The sudden intrusion of traffic noise made it hard for the audience to hear the quietest part of the concert.|车声突然闯入，观众很难听清音乐会中最轻柔的一段。
+intruder|When the light came on, the supposed intruder turned out to be a cat looking for shelter.|灯亮后，才发现以为闯进来的陌生人原来是只来避风的猫。
+extrude|The machine uses pressure to extrude soft clay through a small opening, producing a continuous strip.|机器通过加压把软黏土从一个小口挤出来，形成一根连续的长条。
+suburban|The suburban station became busier after the railway introduced direct trains to the city centre.|铁路开通直达市中心的列车后，郊区车站更忙碌了。
+urbanization|Rapid urbanization changed how food reached the city as farmland was replaced by roads and housing.|快速的城市化使农田被道路和住宅取代，也改变了城市的食物供应方式。
+urbanize|As the villages began to urbanize, local officials looked for ways to protect the remaining open spaces.|随着村庄逐渐城市化，当地政府开始设法保护剩下的开敞空间。
+variation|The researchers found more variation in flowering dates between individual trees than between the two valleys.|研究人员发现，单棵树之间花期的差异大于两个山谷之间的差异。
+verdict|The jury reached its verdict after listening to recordings that clarified the order of events.|陪审团听完能够弄清事件先后顺序的录音后，作出了裁决。
+veracity|Before quoting the story, the journalist checked its veracity against records kept by the local council.|引用这段故事之前，记者查阅了地方议会保存的记录，核实其真实性。
+verifiable|The editor asked the writer to supply a verifiable source for the claim about last year's attendance.|编辑要求作者为有关去年到场人数的说法提供可核实的来源。
+conviction|Her conviction that the story mattered kept her working on it long after her classmates had finished theirs.|她坚信这个故事值得写，所以同学们早已完成自己的作品，她还在继续打磨。
+victorious|The victorious team returned to school to thank the people who had helped them practise.|获胜的队伍回到学校，感谢帮助他们训练的人。
+convict|The jury could not convict the driver without clear evidence that the signal had turned red before he crossed it.|如果没有明确证据表明司机通过前信号灯已经变红，陪审团就不能判他有罪。
+millennium|The ruins have stood on the hillside for nearly a millennium, although only a few walls remain today.|这片遗迹在山坡上已经存在近千年，尽管如今只剩几道墙。
+perennial|A perennial plant can survive for several years, producing new growth when the weather warms again.|多年生植物能存活数年，天气再度转暖时会长出新的枝叶。
+auditorium|When the auditorium filled up, volunteers guided late arrivals to a room where they could watch the talk on a screen.|礼堂坐满后，志愿者把晚到的人领到能通过屏幕听讲座的房间。
+audition|For her audition, she chose a song that showed how well she could control the quieter parts of her voice.|试唱时，她选了一首能展现自己如何控制轻声段落的歌。
+audit|An energy audit identified several rooms that were heated even when they were not in use.|一项能源审计发现，有几个房间即使闲置也在供暖。
+beneficiary|The library became the main beneficiary of the sale and was able to replace several broken computers.|图书馆成了这场义卖的主要受益者，得以换掉几台坏掉的电脑。
+benefactor|A local benefactor paid for the workshop on the condition that children could attend for free.|一位当地资助者为工坊出了钱，条件是孩子可以免费参加。
+benevolence|The novel contrasts the owner's public displays of benevolence with the way he treats the workers on his farm.|小说把地主公开表现的善心与他对待农场工人的方式作了对照。
+briefly|The author briefly mentions the flood before moving on to describe how the town was rebuilt.|作者简要提到那场洪水，就接着讲述了小镇如何重建。
+briefing|At the morning briefing, volunteers learned which parts of the trail had become unsafe overnight.|在晨间情况说明会上，志愿者得知小径有哪些路段一夜之间变得不安全了。
+brevity|The notice was praised for its brevity because visitors could read it quickly without stopping in the doorway.|告示因简洁而受到称赞，访客无须停在门口就能迅速读完。
+certainty|The researchers could say with certainty that the two photographs had been taken from the same window.|研究人员可以肯定，两张照片是从同一扇窗户拍摄的。
+precisely|The experiment could be repeated because the teacher had recorded precisely how much water went into each jar.|老师准确记录了每个罐子里加了多少水，因此这个实验可以重做。
+exclamation|Her exclamation of surprise drew the rest of the group towards the footprint in the mud.|她惊呼一声，队伍里的其他人都被吸引到泥地里的脚印旁。
+proclaim|The signs proclaim that the park is open to all, and the new ramps help make that promise real.|标牌上写明公园向所有人开放，新建的坡道让这个承诺得以落实。
+reclaim|Neighbours worked together to reclaim a strip of unused ground and turn it into a garden for the elderly.|邻居们合力重新利用一条闲置的地带，把它变成老人们的花园。
+closure|The closure of the bridge meant that deliveries had to be made by a longer route through the hills.|桥梁关闭后，送货车辆必须绕行更远的山路。
+recognition|Her work received wider recognition after the photographs were published alongside the stories of the people in them.|照片连同照片中人物的故事一同发表后，她的作品获得了更多认可。
+cognitive|In a lesson about cognitive skills, students compared two ways of solving the same problem.|在一节讲认知技能的课上，学生比较了两种解决同一问题的方法。
+recognizable|Although the photograph had faded, the stone arch remained recognizable to residents of the town.|照片虽然褪了色，镇上居民还是能辨认出那道石拱门。
+corporate|Corporate funding helped start the programme, but local volunteers were responsible for running it every week.|企业资金帮助项目起步，每周的具体运营则由当地志愿者负责。
+corpse|In the mystery, a corpse found near the railway forces the detective to question the station staff.|这部推理小说中，铁路附近发现的一具尸体促使侦探去询问车站工作人员。
+corporal|The education reform ended corporal punishment and asked schools to adopt other ways of responding to poor behaviour.|这次教育改革废除了体罚，并要求学校采用其他方式处理不当行为。
+cult|The film developed a cult following after audiences began dressing as its characters at late-night screenings.|观众开始在深夜放映时扮成片中角色，这部电影逐渐有了一群狂热影迷。
+democrat|The historian explains why a democrat at that time might have supported changes to the voting system.|历史学家解释了当时一位民主主义者为什么可能支持改革投票制度。
+equation|The pupils used an equation to work out how long it would take two taps to fill the tank.|学生用一个方程算出两只水龙头把水箱装满要花多长时间。
+equate|It can be misleading to equate a high test score with a complete understanding of the subject.|把考试高分等同于对这门学科的全面理解，可能会误导人。
+errant|An errant ball knocked over the marker, so the officials had to measure the distance again.|一个飞偏的球撞倒了标志物，裁判因此必须重新测量距离。
+erratic|Because the bus service was erratic, students could never be sure when they would reach the library.|公交班次不稳定，学生总是无法确定自己几点能到图书馆。
+erroneous|The editor corrected the erroneous figure after checking the original table supplied by the research team.|编辑核对研究团队提供的原始表格后，更正了那个错误的数字。
+fervent|A fervent appeal from students persuaded the council to reconsider its plan to close the pool.|学生们的热切呼吁说服议会重新考虑关闭游泳池的计划。
+fervid|The debate became fervid when both teams began to defend ideas they had developed over several months.|双方开始为各自研究了数月的观点辩护时，辩论变得异常激烈。
+fervor|The crowd greeted the team's return with a fervor that surprised even the players themselves.|人群热情高涨地迎接队伍归来，连队员自己都感到意外。
+reflective|The cyclists wore reflective bands so drivers could see them on paths that crossed dark roads.|骑行者戴上反光带，好让司机在小径横穿昏暗道路的地方看见他们。
+fortress|The fortress was built on a hill from which guards could see boats approaching the harbour.|堡垒建在山丘上，守卫能从那里看见驶向港口的船只。
+forte|Although writing was her forte, she also volunteered to take photographs for the school newspaper.|虽然写作是她的强项，她也主动为校报拍照。
+fort|From the walls of the old fort, visitors can still see why the site was chosen to guard the river crossing.|站在老要塞的围墙上，游客仍能看出当年为何选这里把守渡口。
+fortification|The stone wall was the only part of the fortification still visible after the town spread beyond its original limits.|城镇扩展到原有边界之外后，那道石墙成了唯一仍能看见的防御工事。
+fraction|Only a small fraction of the water used in the experiment was lost through evaporation.|实验用水中只有很小一部分因蒸发而损失。
+fracture|A small fracture in the glass let water seep into the frame during the storm.|暴雨期间，玻璃上的一条小裂缝让水渗进了窗框。
+fractional|A fractional change in the angle was enough to bring the distant light into view.|角度只改变了一点点，远处的灯光就进入了视野。
+gracious|She was gracious in defeat and thanked the winning team for making the final so enjoyable.|她虽败却很有风度，还感谢获胜队让决赛如此精彩。
+gravitational|The model shows how the Moon's gravitational pull helps produce tides on Earth.|这个模型展示了月球引力如何参与形成地球上的潮汐。
+aggravate|Opening the gate too quickly could aggravate the erosion already visible along the edge of the stream.|闸门开得太快，可能加剧溪流边缘已经出现的侵蚀。
+gravely|The guide spoke gravely when he explained why visitors could no longer enter the damaged building.|导游神情严肃地解释了为何游客不能再进入那座受损的建筑。
+inhibit|Too much shade can inhibit the growth of seedlings that need several hours of sunlight each day.|对每天需要数小时阳光的幼苗来说，过多的遮阴会抑制生长。
+coherent|After sorting the notes by date, the students could put together a coherent account of the journey.|按日期整理笔记后，学生得以把这次旅行的经历连贯地叙述出来。
+adhere|The instructions warned that the label would not adhere properly if the surface was still wet.|说明提醒，如果表面还湿着，标签就粘不牢。
+adherence|Careful adherence to the procedure allowed different groups to compare their results fairly.|严格遵循流程，使不同小组能够在相同条件下比较结果。
+humanitarian|Relief workers said the humanitarian response depended on repairing roads so supplies could reach isolated villages.|救援人员说，人道主义援助要顺利开展，必须先修通道路，让物资能送到与外界中断联系的村庄。
+judicial|The article explains how a judicial review can examine whether a public body followed the law when making a decision.|文章解释了司法审查如何判断公共机构在作出决定时是否遵循了法律。
+jury|The jury asked to see the map again because it showed where each witness had been standing.|陪审团要求再看一遍地图，因为图上标出了每位证人当时所站的位置。
+justify|The researchers needed more evidence to justify their claim that the new method saved water.|研究人员需要更多证据来证明新方法确实可以节水。
+juror|One juror asked whether the recording had been made before or after the lights went out.|一名陪审员询问，那段录音是在熄灯之前还是之后录下的。
