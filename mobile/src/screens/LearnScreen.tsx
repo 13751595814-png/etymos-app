@@ -26,6 +26,7 @@ import {
   ObsidianCard,
   OdometerNumber,
   PillBadge,
+  SpringPressable,
 } from '@/components/ObsidianPrimitives';
 import { SCurveUnitPath } from '@/components/SCurveUnitPath';
 import { triggerLight } from '@/utils/haptics';
@@ -114,7 +115,7 @@ export function LearnScreen({
 
   return (
     <View style={{ flex: 1 }}>
-      {/* Collapsed Sticky Glass Pill when scrolled past Hero (>120pt) */}
+      {/* Collapsed Liquid Glass Sticky Pill when scrolled past Hero (>120pt) */}
       {scrolledPastHero && (
         <Pressable
           onPress={() => {
@@ -125,9 +126,17 @@ export function LearnScreen({
             styles.stickyPill,
             {
               top: topInset + 6,
-              borderColor: palette.borderActive,
+              borderColor: palette.borderSubtle,
+              borderTopColor: palette.fresnelTop,
+              borderBottomColor: palette.mode === 'obsidian' ? palette.fresnelBounce : palette.borderSubtle,
               backgroundColor: Platform.OS === 'web' ? palette.bgGlass : 'transparent',
             },
+            Platform.OS === 'web'
+              ? ({
+                  backdropFilter: 'blur(22px) saturate(180%)',
+                  WebkitBackdropFilter: 'blur(22px) saturate(180%)',
+                } as object)
+              : undefined,
           ]}
         >
           {Platform.OS !== 'web' && (
@@ -168,154 +177,145 @@ export function LearnScreen({
         scrollEventThrottle={16}
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
-          paddingTop: topInset + 14,
+          paddingTop: topInset + 12,
           paddingHorizontal: LAYOUT.pagePaddingH,
-          paddingBottom: 120,
-          gap: 14,
+          paddingBottom: 140,
+          gap: 12,
         }}
       >
-        {/* Brand Top Bar */}
+        {/* Minimal Brand Top Bar */}
         <View style={styles.brandRow}>
-          <View>
-            <Text style={[styles.brandEyebrow, { color: palette.accentSecondary }]}>
-              ETYMOS · 3500 词
-            </Text>
-            <Text style={[styles.brandHeading, { color: palette.textPrimary }]}>词根星轨</Text>
-          </View>
-          <Pressable
-            onPress={() => {
-              triggerLight();
-              onOpenAffixes();
-            }}
-            style={[
-              styles.affixPill,
-              { backgroundColor: palette.bgSurface1, borderColor: palette.borderSubtle },
-            ]}
-          >
-            <Tag size={13} color={palette.accentPrimary} />
-            <Text style={{ color: palette.textPrimary, fontSize: 12.5, fontWeight: '600' }}>
-              词缀表 {affixes.length}
-            </Text>
-          </Pressable>
-        </View>
-
-        {/* Dynamic Hero Card: New/No-due users see direct Learn CTA; Returning users with due reviews see Review % Dashboard */}
-        {!hasLockedReview && nextStudyTarget ? (
-          <ObsidianCard palette={palette} active style={{ gap: 14, padding: 18 }}>
-            <View style={styles.heroTopRow}>
-              <View style={{ flex: 1, gap: 6 }}>
-                <Text style={{ color: palette.accentSecondary, fontSize: 12, fontWeight: '600' }}>
-                  今日学习 · {nextStudyTarget.unit.code}
-                </Text>
-                <Text style={{ color: palette.textPrimary, fontSize: 20, fontWeight: '700' }} numberOfLines={1}>
-                  {nextStudyTarget.unit.title}
-                </Text>
-                <Text style={[styles.heroSubMono, { color: palette.textSecondary }]}>
-                  今日新词 {dailySession.newLearnedToday} / {preferences.dailyNewTarget} · 约 5 min
-                </Text>
-              </View>
-              <DualProgressRing
-                size={54}
-                outerPercent={Math.min(
-                  100,
-                  Math.round((dailySession.newLearnedToday / Math.max(1, preferences.dailyNewTarget)) * 100)
-                )}
-                innerPercent={0}
-                palette={palette}
-              />
-            </View>
-
+          <Text style={[styles.brandHeading, { color: palette.textPrimary }]}>词根星轨</Text>
+          <View style={styles.headerActions}>
             <Pressable
               onPress={() => {
                 triggerLight();
-                onSelectUnitNode(nextStudyTarget.unit, nextStudyTarget.node);
+                onOpenRootIndex();
               }}
               style={[
-                styles.heroCta,
-                { backgroundColor: palette.accentPrimary, justifyContent: 'center', height: 44, borderRadius: 14 },
+                styles.headerIconPill,
+                { backgroundColor: palette.bgSurface1, borderColor: palette.borderSubtle },
               ]}
             >
-              <Play size={14} color={palette.onAccentPrimary} fill={palette.onAccentPrimary} />
-              <Text style={[styles.heroCtaTxt, { color: palette.onAccentPrimary, fontSize: 14 }]}>
-                {dailySession.newLearnedToday > 0 ? '继续学习当前单元' : '开始学习本组单词'}
+              <BookMarked size={13} color={palette.textSecondary} />
+              <Text style={{ color: palette.textSecondary, fontSize: 12, fontWeight: '500' }}>
+                目录
               </Text>
             </Pressable>
+            <Pressable
+              onPress={() => {
+                triggerLight();
+                onOpenAffixes();
+              }}
+              style={[
+                styles.headerIconPill,
+                { backgroundColor: palette.bgSurface1, borderColor: palette.borderSubtle },
+              ]}
+            >
+              <Tag size={13} color={palette.textSecondary} />
+              <Text style={{ color: palette.textSecondary, fontSize: 12, fontWeight: '500' }}>
+                词缀
+              </Text>
+            </Pressable>
+          </View>
+        </View>
+
+        {/* Compact Single-Focus Hero Card (Zero duplication with Unit 01 below) */}
+        {!hasLockedReview && nextStudyTarget ? (
+          <ObsidianCard palette={palette} style={{ paddingHorizontal: 16, paddingVertical: 14 }}>
+            <View style={styles.heroCompactRow}>
+              <View style={{ flex: 1, gap: 3 }}>
+                <Text style={{ color: palette.textMuted, fontSize: 11.5, fontWeight: '500' }}>
+                  今日新词目标
+                </Text>
+                <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 6 }}>
+                  <Text style={[styles.heroMetric, { color: palette.textPrimary }]}>
+                    {dailySession.newLearnedToday}
+                    <Text style={{ color: palette.textMuted, fontSize: 15, fontWeight: '500' }}>
+                      {' '}/ {preferences.dailyNewTarget}
+                    </Text>
+                  </Text>
+                  <Text style={[styles.heroSubMono, { color: palette.textMuted }]}>
+                    · 约 5 min
+                  </Text>
+                </View>
+              </View>
+
+              <SpringPressable
+                onPress={() => {
+                  triggerLight();
+                  onSelectUnitNode(nextStudyTarget.unit, nextStudyTarget.node);
+                }}
+                style={[styles.heroCta, { backgroundColor: palette.accentPrimary }]}
+              >
+                <Play size={12} color={palette.onAccentPrimary} fill={palette.onAccentPrimary} />
+                <Text style={[styles.heroCtaTxt, { color: palette.onAccentPrimary }]}>
+                  {dailySession.newLearnedToday > 0 ? '继续学习' : '开始学习'}
+                </Text>
+              </SpringPressable>
+            </View>
           </ObsidianCard>
         ) : (
-          <ObsidianCard palette={palette} active style={{ gap: 14, padding: 18 }}>
+          <ObsidianCard palette={palette} style={{ gap: 12, paddingHorizontal: 16, paddingVertical: 14 }}>
             <View style={styles.heroTopRow}>
-              <View style={{ flex: 1, gap: 4 }}>
+              <View style={{ flex: 1, gap: 2 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-                  <Text style={{ color: palette.textSecondary, fontSize: 12.5, fontWeight: '600' }}>
-                    今日复习完成度
+                  <Text style={{ color: palette.textMuted, fontSize: 11.5, fontWeight: '500' }}>
+                    今日复习
                   </Text>
                   {dailySession.bonusCount > 0 && (
                     <PillBadge
-                      label={`+${dailySession.bonusCount} 额外巩固`}
+                      label={`+${dailySession.bonusCount} 巩固`}
                       color={palette.accentSecondary}
-                      bgColor="rgba(45,212,191,0.14)"
+                      bgColor="rgba(45,212,191,0.12)"
                       mono
                     />
                   )}
                 </View>
-                <OdometerNumber
-                  value={displayPct}
-                  size={36}
-                  color={
-                    hasLockedReview && dailySession.percentage >= 100
-                      ? palette.accentSecondary
-                      : palette.textPrimary
-                  }
-                  reducedMotion={preferences.motionLevel === 'reduced'}
-                />
-                <Text style={[styles.heroSubMono, { color: palette.textSecondary }]}>
-                  已复习 {dailySession.passedCount} / {dailySession.lockedTotal} 词 · 约 {estMin} min
-                </Text>
+                <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 10 }}>
+                  <OdometerNumber
+                    value={displayPct}
+                    size={30}
+                    color={
+                      hasLockedReview && dailySession.percentage >= 100
+                        ? palette.accentSecondary
+                        : palette.textPrimary
+                    }
+                    reducedMotion={preferences.motionLevel === 'reduced'}
+                  />
+                  <Text style={[styles.heroSubMono, { color: palette.textMuted }]}>
+                    {dailySession.passedCount}/{dailySession.lockedTotal} · {estMin}m
+                  </Text>
+                </View>
               </View>
 
-              <View style={{ alignItems: 'center', gap: 10 }}>
-                <DualProgressRing
-                  size={58}
-                  outerPercent={displayPct}
-                  innerPercent={hasLockedReview ? dailySession.firstPassRate : 0}
-                  palette={palette}
-                />
-                <Pressable
-                  onPress={() => {
-                    triggerLight();
-                    onOpenReview();
-                  }}
-                  style={[styles.heroCta, { backgroundColor: palette.accentPrimary }]}
-                >
-                  <Play size={12} color={palette.onAccentPrimary} fill={palette.onAccentPrimary} />
-                  <Text style={[styles.heroCtaTxt, { color: palette.onAccentPrimary }]}>
-                    {dailySession.percentage >= 100
-                      ? '再练薄弱词'
-                      : dailySession.passedCount > 0
-                      ? '继续复习'
-                      : '开始复习'}
-                  </Text>
-                </Pressable>
-              </View>
+              <Pressable
+                onPress={() => {
+                  triggerLight();
+                  onOpenReview();
+                }}
+                style={[styles.heroCta, { backgroundColor: palette.accentPrimary }]}
+              >
+                <Play size={12} color={palette.onAccentPrimary} fill={palette.onAccentPrimary} />
+                <Text style={[styles.heroCtaTxt, { color: palette.onAccentPrimary }]}>
+                  {dailySession.percentage >= 100
+                    ? '巩固薄弱'
+                    : dailySession.passedCount > 0
+                    ? '继续复习'
+                    : '开始复习'}
+                </Text>
+              </Pressable>
             </View>
 
-            {/* 3-Segment Anti-Frustration Progress Bar (4pt) */}
-            <View style={{ gap: 6 }}>
+            {/* Slim 3pt Anti-Frustration Progress Bar */}
+            <View style={{ gap: 5 }}>
               <View style={[styles.segTrack, { backgroundColor: palette.trackLocked }]}>
-                <View style={{ width: cyanW, height: 4, backgroundColor: palette.accentSecondary }} />
-                <View style={{ width: amberW, height: 4, backgroundColor: palette.warning }} />
+                <View style={{ width: cyanW, height: 3, backgroundColor: palette.accentSecondary }} />
+                <View style={{ width: amberW, height: 3, backgroundColor: palette.warning }} />
               </View>
-              <View style={styles.segLegend}>
-                <Text style={[styles.legendItem, { color: palette.accentSecondary }]}>
-                  已巩固 {dailySession.passedCount}
-                </Text>
-                <Text style={[styles.legendItem, { color: palette.warning }]}>
-                  需要再练 {dailySession.relearningCount}
-                </Text>
-                <Text style={[styles.legendItem, { color: palette.textMuted }]}>
-                  待复习 {dailySession.remainingCount}
-                </Text>
-              </View>
+              <Text style={[styles.legendItem, { color: palette.textMuted }]}>
+                已巩固 {dailySession.passedCount} · 再练 {dailySession.relearningCount} · 待复习 {dailySession.remainingCount}
+              </Text>
             </View>
           </ObsidianCard>
         )}
@@ -330,69 +330,49 @@ export function LearnScreen({
             style={[
               styles.rescueCapsule,
               {
-                backgroundColor: 'rgba(245, 158, 11, 0.10)',
-                borderColor: 'rgba(245, 158, 11, 0.35)',
+                backgroundColor: 'rgba(245, 158, 11, 0.08)',
+                borderColor: 'rgba(245, 158, 11, 0.25)',
               },
             ]}
           >
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-              <Flame size={15} color={palette.warning} />
-              <Text style={{ color: palette.warning, fontSize: 13, fontWeight: '600' }}>
-                即将遗忘 · {decayCountTotal} 个词需要优先复习
+              <Flame size={14} color={palette.warning} />
+              <Text style={{ color: palette.warning, fontSize: 12.5, fontWeight: '500' }}>
+                {decayCountTotal} 个词即将遗忘，建议优先巩固
               </Text>
             </View>
-            <ChevronRight size={15} color={palette.warning} />
+            <ChevronRight size={14} color={palette.warning} />
           </Pressable>
         )}
 
-        {/* Quick Action Row: Confusable Lab + Root Index */}
-        <View style={styles.quickRow}>
-          <ObsidianCard
-            palette={palette}
-            onPress={() => {
-              triggerLight();
-              onOpenConfusable();
-            }}
-            style={styles.quickCard}
-          >
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-              <View style={[styles.quickIcon, { backgroundColor: 'rgba(99,102,241,0.16)' }]}>
-                <Sparkles size={15} color={palette.accentPrimary} />
-              </View>
-              <View style={{ flex: 1 }}>
-                <Text style={{ color: palette.textPrimary, fontSize: 13.5, fontWeight: '600' }}>
-                  形近词实验室
-                </Text>
-                <Text style={{ color: palette.textMuted, fontSize: 11, fontFamily: FONTS.mono }}>
-                  {confusables.length} 组易混词
-                </Text>
-              </View>
-            </View>
-          </ObsidianCard>
-
-          <ObsidianCard
-            palette={palette}
-            onPress={() => {
-              triggerLight();
-              onOpenRootIndex();
-            }}
-            style={styles.quickCard}
-          >
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-              <View style={[styles.quickIcon, { backgroundColor: 'rgba(45,212,191,0.14)' }]}>
-                <BookMarked size={15} color={palette.accentSecondary} />
-              </View>
-              <View style={{ flex: 1 }}>
-                <Text style={{ color: palette.textPrimary, fontSize: 13.5, fontWeight: '600' }}>
-                  词根总览目录
-                </Text>
-                <Text style={{ color: palette.textMuted, fontSize: 11, fontFamily: FONTS.mono }}>
-                  {units.length} 单元跳转
-                </Text>
-              </View>
-            </View>
-          </ObsidianCard>
-        </View>
+        {/* Slim Single-Row Confusable Lab Entry with 0.97 Tactile Detent */}
+        <SpringPressable
+          onPress={() => {
+            triggerLight();
+            onOpenConfusable();
+          }}
+          style={[
+            styles.slimLabRow,
+            {
+              backgroundColor: palette.bgSurface1,
+              borderColor: palette.borderSubtle,
+              borderTopColor: palette.borderTopGlow,
+            },
+          ]}
+        >
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 9 }}>
+            <Sparkles size={14} color={palette.accentSecondary} />
+            <Text style={{ color: palette.textPrimary, fontSize: 13.5, fontWeight: '500' }}>
+              形近词辨析实验室
+            </Text>
+          </View>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
+            <Text style={{ color: palette.textMuted, fontSize: 12, fontFamily: FONTS.mono }}>
+              {confusables.length} 组
+            </Text>
+            <ChevronRight size={14} color={palette.textMuted} />
+          </View>
+        </SpringPressable>
 
         {/* S-Curve Root Star Track Path */}
         <View style={{ marginTop: 4 }}>
@@ -461,22 +441,34 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
+    paddingVertical: 2,
   },
-  brandEyebrow: {
-    fontFamily: FONTS.mono,
-    fontSize: 10.5,
-    fontWeight: '600',
-    letterSpacing: 1,
-  },
-  brandHeading: { fontSize: 24, fontWeight: '700', letterSpacing: -0.5 },
-  affixPill: {
+  brandHeading: { fontSize: 23, fontWeight: '700', letterSpacing: -0.5 },
+  headerActions: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
-    paddingHorizontal: 12,
-    paddingVertical: 8,
+    gap: 8,
+  },
+  headerIconPill: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+    paddingHorizontal: 11,
+    paddingVertical: 7,
     borderRadius: 999,
     borderWidth: 1,
+  },
+  heroCompactRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 12,
+  },
+  heroMetric: {
+    fontFamily: FONTS.mono,
+    fontSize: 24,
+    fontWeight: '700',
+    fontVariant: ['tabular-nums'],
   },
   heroTopRow: {
     flexDirection: 'row',
@@ -489,18 +481,17 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 6,
-    paddingHorizontal: 14,
-    paddingVertical: 8,
+    paddingHorizontal: 15,
+    height: 38,
     borderRadius: 999,
   },
-  heroCtaTxt: { color: '#FAFAFA', fontSize: 12.5, fontWeight: '600' },
+  heroCtaTxt: { color: '#FAFAFA', fontSize: 13, fontWeight: '600' },
   segTrack: {
-    height: 4,
+    height: 3,
     borderRadius: 999,
     overflow: 'hidden',
     flexDirection: 'row',
   },
-  segLegend: { flexDirection: 'row', justifyContent: 'space-between' },
   legendItem: { fontSize: 11, fontFamily: FONTS.mono },
   rescueCapsule: {
     flexDirection: 'row',
@@ -511,14 +502,14 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     borderWidth: 1,
   },
-  quickRow: { flexDirection: 'row', gap: 12 },
-  quickCard: { flex: 1, padding: 12 },
-  quickIcon: {
-    width: 32,
-    height: 32,
-    borderRadius: 10,
+  slimLabRow: {
+    height: 44,
+    borderRadius: 14,
+    borderWidth: 1,
+    paddingHorizontal: 14,
+    flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'center',
+    justifyContent: 'space-between',
   },
   loadMoreBtn: {
     height: 44,

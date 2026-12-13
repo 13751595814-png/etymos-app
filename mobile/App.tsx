@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   ActivityIndicator,
   Platform,
@@ -8,12 +8,18 @@ import {
   useWindowDimensions,
   View,
 } from 'react-native';
+import Animated, {
+  useAnimatedStyle,
+  useSharedValue,
+  withSpring,
+  withTiming,
+} from 'react-native-reanimated';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import type { NodeType, RootUnit } from '@shared/types';
 import { AppProvider, useApp } from '@/store/AppContext';
-import { LAYOUT } from '@/theme/tokens';
+import { LAYOUT, SPRING } from '@/theme/tokens';
 import {
   CircularRevealOverlay,
   FilmGrainOverlay,
@@ -59,6 +65,21 @@ function EtymosShell() {
 
   const anyImmersiveOpen =
     Boolean(activeUnitSession) || reviewOpen || confusableOpen;
+  const anyModalOpen = anyImmersiveOpen || rootIndexOpen || affixOpen;
+
+  // Dinggao-inspired 0.96 spatial depth scale behind open modals
+  const bgDepthScale = useSharedValue(1);
+  const bgDepthOpacity = useSharedValue(1);
+
+  useEffect(() => {
+    bgDepthScale.value = withSpring(anyModalOpen ? 0.96 : 1, SPRING.liquid);
+    bgDepthOpacity.value = withTiming(anyModalOpen ? 0.62 : 1, { duration: 220 });
+  }, [anyModalOpen]);
+
+  const depthContainerStyle = useAnimatedStyle(() => ({
+    transform: [{ scale: bgDepthScale.value }],
+    opacity: bgDepthOpacity.value,
+  }));
 
   const handleQuickReviewWord = (wordId: string) => {
     const w = wordsMap[wordId];
@@ -94,10 +115,22 @@ function EtymosShell() {
     >
       <StatusBar style={palette.mode === 'obsidian' ? 'light' : 'dark'} />
 
-      {/* Subtle Dynamic Island indicator on desktop web preview */}
+      {/* Subtle Optical Dark Dynamic Island on desktop web preview */}
       {isDesktopWeb && (
         <View pointerEvents="none" style={styles.webDynamicIslandWrap}>
-          <View style={styles.webDynamicIsland} />
+          <View
+            style={[
+              styles.webDynamicIsland,
+              {
+                borderColor: 'rgba(255,255,255,0.10)',
+                borderTopColor: 'rgba(255,255,255,0.22)',
+                borderBottomColor: 'rgba(56, 189, 248, 0.22)',
+              },
+            ]}
+          >
+            <View style={styles.islandDot} />
+            <View style={styles.islandLens} />
+          </View>
         </View>
       )}
 
@@ -136,7 +169,7 @@ function EtymosShell() {
           </Text>
         </View>
       ) : (
-        <View style={{ flex: 1 }}>
+        <Animated.View style={[{ flex: 1 }, depthContainerStyle]}>
           {activeTab === 'learn' && (
             <LearnScreen
               containerWidth={frameWidth}
@@ -158,7 +191,7 @@ function EtymosShell() {
             />
           )}
           {activeTab === 'profile' && <ProfileScreen topInset={topInset} />}
-        </View>
+        </Animated.View>
       )}
 
       {/* Floating Glass Pill Tab Bar (slides out in immersive modes) */}
@@ -290,10 +323,32 @@ const styles = StyleSheet.create({
     zIndex: 60,
   },
   webDynamicIsland: {
-    width: 112,
+    width: 118,
     height: 30,
     borderRadius: 15,
-    backgroundColor: '#000000',
+    backgroundColor: '#050608',
+    borderWidth: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 11,
+  },
+  islandDot: {
+    width: 5,
+    height: 5,
+    borderRadius: 2.5,
+    backgroundColor: '#38BDF8',
+    shadowColor: '#38BDF8',
+    shadowOpacity: 0.9,
+    shadowRadius: 4,
+  },
+  islandLens: {
+    width: 10,
+    height: 10,
+    borderRadius: 5,
+    backgroundColor: '#111420',
+    borderWidth: 1,
+    borderColor: 'rgba(56, 189, 248, 0.25)',
   },
   loader: {
     flex: 1,

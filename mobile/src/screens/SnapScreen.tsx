@@ -33,15 +33,20 @@ import {
 import type { ErrorSnapRecord, SnapQuestionType, SnapStatus } from '@shared/types';
 import { useApp } from '@/store/AppContext';
 import { FONTS, LAYOUT } from '@/theme/tokens';
-import { ObsidianCard, PillBadge } from '@/components/ObsidianPrimitives';
+import {
+  LiquidSegmentedControl,
+  ObsidianCard,
+  PillBadge,
+  SpringPressable,
+} from '@/components/ObsidianPrimitives';
 import { triggerError, triggerLight, triggerMedium, triggerSuccess } from '@/utils/haptics';
 
 const QUESTION_TYPES: Array<{ key: 'all' | SnapQuestionType; label: string }> = [
-  { key: 'all', label: '全部题型' },
-  { key: 'vocab', label: '词汇辨析' },
-  { key: 'cloze', label: '完形填空' },
-  { key: 'reading', label: '阅读理解' },
-  { key: 'grammar', label: '语法填空' },
+  { key: 'all', label: '全部' },
+  { key: 'vocab', label: '词汇' },
+  { key: 'cloze', label: '完形' },
+  { key: 'reading', label: '阅读' },
+  { key: 'grammar', label: '语法' },
 ];
 
 export function SnapScreen({ topInset }: { topInset: number }) {
@@ -299,19 +304,14 @@ export function SnapScreen({ topInset }: { topInset: number }) {
       <ScrollView
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
-          paddingTop: topInset + 14,
+          paddingTop: topInset + 12,
           paddingHorizontal: LAYOUT.pagePaddingH,
-          paddingBottom: 120,
+          paddingBottom: 140,
           gap: 14,
         }}
       >
         <View style={styles.headerRow}>
-          <View>
-            <Text style={[styles.eyebrow, { color: palette.accentSecondary }]}>
-              SNAP · SMART ERROR STREAM
-            </Text>
-            <Text style={[styles.heading, { color: palette.textPrimary }]}>错题扫描流</Text>
-          </View>
+          <Text style={[styles.heading, { color: palette.textPrimary }]}>错题流</Text>
           {pendingSnaps.length > 0 && (
             <Pressable
               onPress={() => {
@@ -322,97 +322,132 @@ export function SnapScreen({ topInset }: { topInset: number }) {
               }}
               style={[
                 styles.redoPill,
-                { backgroundColor: 'rgba(45,212,191,0.14)', borderColor: palette.accentSecondary },
+                { backgroundColor: 'rgba(45,212,191,0.12)', borderColor: 'rgba(45,212,191,0.35)' },
               ]}
             >
-              <RotateCcw size={13} color={palette.accentSecondary} />
+              <RotateCcw size={12.5} color={palette.accentSecondary} />
               <Text style={{ color: palette.accentSecondary, fontSize: 12, fontWeight: '600' }}>
-                抽查重做 ({pendingSnaps.length})
+                重做 ({pendingSnaps.length})
               </Text>
             </Pressable>
           )}
         </View>
 
-        {/* Hero Launch Scanner Card */}
+        {/* Calm Hero Launch Scanner Card */}
         <ObsidianCard
           palette={palette}
-          active
           onPress={() => {
             triggerLight();
             setScannerOpen(true);
           }}
-          style={{ gap: 12 }}
+          style={{ paddingHorizontal: 16, paddingVertical: 14 }}
         >
           <View style={styles.rowBetween}>
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, flex: 1 }}>
               <View style={[styles.camBadge, { backgroundColor: palette.accentPrimary }]}>
-                <Camera size={20} color="#FAFAFA" strokeWidth={1.9} />
+                <Camera size={18} color="#FAFAFA" strokeWidth={1.9} />
               </View>
-              <View>
-                <Text style={{ color: palette.textPrimary, fontSize: 15.5, fontWeight: '700' }}>
-                  拍照 / 导入错题 · AI 三栏解析
+              <View style={{ flex: 1 }}>
+                <Text style={{ color: palette.textPrimary, fontSize: 15, fontWeight: '600' }}>
+                  拍照或导入错题
                 </Text>
-                <Text style={{ color: palette.textSecondary, fontSize: 12, marginTop: 2 }}>
-                  自动压图 ≤250KB · 原题 / 错因 / 一键入库生词
+                <Text style={{ color: palette.textMuted, fontSize: 12, marginTop: 2 }} numberOfLines={1}>
+                  AI 三栏拆解错因 · 一键提取生词入复习池
                 </Text>
               </View>
             </View>
-            <ScanLine size={18} color={palette.accentSecondary} />
+            <ScanLine size={17} color={palette.textMuted} />
           </View>
         </ObsidianCard>
 
-        {/* Horizontal Filter Capsules */}
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
-          {QUESTION_TYPES.map((qt) => {
-            const active = typeFilter === qt.key;
-            return (
-              <Pressable
-                key={qt.key}
-                onPress={() => {
-                  triggerLight();
-                  setTypeFilter(qt.key);
-                }}
-                style={[
-                  styles.filterPill,
-                  {
-                    backgroundColor: active ? 'rgba(99,102,241,0.18)' : palette.bgSurface1,
-                    borderColor: active ? palette.accentPrimary : palette.borderSubtle,
-                  },
-                ]}
-              >
-                <Text style={{ color: active ? palette.textPrimary : palette.textSecondary, fontSize: 12, fontWeight: '600' }}>
-                  {qt.label}
-                </Text>
-              </Pressable>
-            );
-          })}
-          {(['all', 'pending', 'mastered'] as const).map((st) => {
-            const active = statusFilter === st;
-            const label = st === 'all' ? '全部状态' : st === 'pending' ? '待重做' : '已攻克';
-            return (
-              <Pressable
-                key={st}
-                onPress={() => {
-                  triggerLight();
-                  setStatusFilter(st);
-                }}
-                style={[
-                  styles.filterPill,
-                  {
-                    backgroundColor: active ? 'rgba(45,212,191,0.16)' : palette.bgSurface1,
-                    borderColor: active ? palette.accentSecondary : palette.borderSubtle,
-                  },
-                ]}
-              >
-                <Text style={{ color: active ? palette.accentSecondary : palette.textSecondary, fontSize: 12, fontWeight: '600' }}>
-                  {label}
-                </Text>
-              </Pressable>
-            );
-          })}
-        </ScrollView>
+        {/* Liquid Glass 5-Segment Type Bar + Quiet Status Toggle */}
+        <View style={{ gap: 10 }}>
+          <LiquidSegmentedControl
+            options={QUESTION_TYPES}
+            value={typeFilter}
+            onChange={(next) => {
+              triggerLight();
+              setTypeFilter(next);
+            }}
+            palette={palette}
+          />
 
-        {/* Error Card Wall */}
+          <View style={styles.statusInlineRow}>
+            <Text style={{ color: palette.textMuted, fontSize: 11.5 }}>
+              共 {filteredSnaps.length} 条记录
+            </Text>
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+              {(['all', 'pending', 'mastered'] as const).map((st) => {
+                const active = statusFilter === st;
+                const label = st === 'all' ? '全部' : st === 'pending' ? '待重做' : '已攻克';
+                return (
+                  <Pressable
+                    key={st}
+                    onPress={() => {
+                      triggerLight();
+                      setStatusFilter(st);
+                    }}
+                    hitSlop={6}
+                  >
+                    <Text
+                      style={{
+                        color: active ? palette.accentSecondary : palette.textMuted,
+                        fontSize: 12,
+                        fontWeight: active ? '600' : '400',
+                      }}
+                    >
+                      {label}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+          </View>
+        </View>
+
+        {/* Error Card Wall or Balanced Empty State */}
+        {filteredSnaps.length === 0 ? (
+          <View
+            style={[
+              styles.emptyStateBox,
+              { backgroundColor: palette.bgSurface1, borderColor: palette.borderSubtle },
+            ]}
+          >
+            <View style={[styles.emptyIconCircle, { backgroundColor: palette.bgSurface2 }]}>
+              <ScanLine size={22} color={palette.textMuted} strokeWidth={1.6} />
+            </View>
+            <Text style={{ color: palette.textPrimary, fontSize: 15, fontWeight: '600' }}>
+              {snaps.length === 0 ? '还没有错题记录' : '当前筛选下暂无错题'}
+            </Text>
+            <Text
+              style={{
+                color: palette.textMuted,
+                fontSize: 12.5,
+                lineHeight: 19,
+                textAlign: 'center',
+                maxWidth: 240,
+              }}
+            >
+              {snaps.length === 0
+                ? '拍下试卷错题，自动分析错因考点，并将高频生词直接加入复习队列。'
+                : '切换上方题型或状态筛选查看其他错题。'}
+            </Text>
+            {snaps.length === 0 && (
+              <SpringPressable
+                onPress={() => {
+                  triggerLight();
+                  setScannerOpen(true);
+                }}
+                style={[styles.emptyCta, { backgroundColor: palette.bgSurface2, borderColor: palette.borderSubtle, borderTopColor: palette.fresnelTop }]}
+              >
+                <Camera size={14} color={palette.textPrimary} />
+                <Text style={{ color: palette.textPrimary, fontSize: 13, fontWeight: '600' }}>
+                  扫描第一道错题
+                </Text>
+              </SpringPressable>
+            )}
+          </View>
+        ) : (
         <View style={{ gap: 12 }}>
           {filteredSnaps.map((snap) => (
             <ObsidianCard key={snap.id} palette={palette} style={{ gap: 10 }}>
@@ -423,8 +458,8 @@ export function SnapScreen({ topInset }: { topInset: number }) {
                     color={snap.status === 'mastered' ? palette.success : palette.danger}
                     bgColor={
                       snap.status === 'mastered'
-                        ? 'rgba(16,185,129,0.14)'
-                        : 'rgba(244,63,94,0.14)'
+                        ? 'rgba(16,185,129,0.12)'
+                        : 'rgba(244,63,94,0.12)'
                     }
                     mono
                   />
@@ -442,8 +477,8 @@ export function SnapScreen({ topInset }: { topInset: number }) {
               </Text>
 
               {snap.wrongChoice && (
-                <View style={[styles.wrongPill, { backgroundColor: 'rgba(244,63,94,0.10)', borderColor: 'rgba(244,63,94,0.32)' }]}>
-                  <Text style={{ color: palette.danger, fontSize: 12, fontWeight: '600' }}>
+                <View style={[styles.wrongPill, { backgroundColor: 'rgba(244,63,94,0.08)', borderColor: 'rgba(244,63,94,0.24)' }]}>
+                  <Text style={{ color: palette.danger, fontSize: 12, fontWeight: '500' }}>
                     曾选错项：{snap.wrongChoice}
                   </Text>
                 </View>
@@ -466,9 +501,9 @@ export function SnapScreen({ topInset }: { topInset: number }) {
                       styles.vocabChip,
                       {
                         backgroundColor: v.addedToReview
-                          ? 'rgba(45,212,191,0.14)'
+                          ? 'rgba(45,212,191,0.12)'
                           : palette.bgSurface2,
-                        borderColor: v.addedToReview ? palette.accentSecondary : palette.borderSubtle,
+                        borderColor: v.addedToReview ? 'rgba(45,212,191,0.4)' : 'transparent',
                       },
                     ]}
                   >
@@ -487,6 +522,7 @@ export function SnapScreen({ topInset }: { topInset: number }) {
             </ObsidianCard>
           ))}
         </View>
+        )}
       </ScrollView>
 
       {/* FULL-BLACK SCANNER & 3-COLUMN SSE ANALYSIS MODAL */}
@@ -751,29 +787,68 @@ export function SnapScreen({ topInset }: { topInset: number }) {
 }
 
 const styles = StyleSheet.create({
-  headerRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  eyebrow: { fontFamily: FONTS.mono, fontSize: 10.5, fontWeight: '600', letterSpacing: 1 },
-  heading: { fontSize: 24, fontWeight: '700', letterSpacing: -0.5 },
+  headerRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 2 },
+  heading: { fontSize: 23, fontWeight: '700', letterSpacing: -0.5 },
   redoPill: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 5,
     paddingHorizontal: 11,
-    paddingVertical: 7,
+    paddingVertical: 6,
     borderRadius: 999,
     borderWidth: 1,
   },
   rowBetween: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 },
   camBadge: {
-    width: 42,
-    height: 42,
-    borderRadius: 14,
+    width: 38,
+    height: 38,
+    borderRadius: 12,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  filterPill: {
-    paddingHorizontal: 12,
-    paddingVertical: 7,
+  segmentTrack: {
+    flexDirection: 'row',
+    padding: 3,
+    borderRadius: 12,
+    borderWidth: 1,
+  },
+  segmentBtn: {
+    flex: 1,
+    height: 32,
+    borderRadius: 9,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  statusInlineRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 2,
+  },
+  emptyStateBox: {
+    borderRadius: 20,
+    borderWidth: 1,
+    paddingVertical: 42,
+    paddingHorizontal: 24,
+    alignItems: 'center',
+    gap: 10,
+    marginTop: 6,
+  },
+  emptyIconCircle: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: 4,
+  },
+  emptyCta: {
+    marginTop: 8,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 7,
+    paddingHorizontal: 16,
+    height: 38,
     borderRadius: 999,
     borderWidth: 1,
   },

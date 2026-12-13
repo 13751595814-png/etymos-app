@@ -42,7 +42,13 @@ import type {
 } from '@shared/types';
 import { useApp } from '@/store/AppContext';
 import { FONTS, LAYOUT, SPRING } from '@/theme/tokens';
-import { AudioWaveform, ObsidianCard, PillBadge } from '@/components/ObsidianPrimitives';
+import {
+  AudioWaveform,
+  ObsidianCard,
+  PillBadge,
+  SpecularTopRim,
+  SpringPressable,
+} from '@/components/ObsidianPrimitives';
 import { EtymologyVisualCard } from '@/components/EtymologyVisualCard';
 import { speakEnglish } from '@/utils/speech';
 import { triggerError, triggerLight, triggerMedium, triggerSuccess } from '@/utils/haptics';
@@ -395,55 +401,49 @@ export function UnitNodeSessionModal({
           </View>
         ) : nodeType === 'intro' ? (
           /* 1. ROOT ORIGIN CARD */
-          <ScrollView contentContainerStyle={styles.scrollBody}>
-            <ObsidianCard palette={palette} active style={{ gap: 16, padding: 20 }}>
-              <View style={styles.rowBetween}>
-                <PillBadge
-                  label={unit.kind === 'root' ? '拉丁 / 希腊词根' : '古英语基础主题'}
-                  color={unit.kind === 'root' ? palette.accentSecondary : palette.warning}
-                  bgColor={
-                    unit.kind === 'root'
-                      ? 'rgba(45, 212, 191, 0.14)'
-                      : 'rgba(245, 158, 11, 0.14)'
-                  }
-                />
-                <PillBadge
-                  label={unit.imageryTag}
-                  color={palette.textSecondary}
-                  bgColor={palette.bgSurface2}
-                />
-              </View>
+          <ScrollView contentContainerStyle={styles.scrollBody} showsVerticalScrollIndicator={false}>
+            <ObsidianCard palette={palette} style={{ gap: 18, padding: 20 }}>
+              <Text style={[styles.quietMeta, { color: palette.textMuted }]}>
+                {unit.kind === 'root' ? '拉丁 / 希腊词根' : '古英语基础主题'} · {unit.imageryTag}
+              </Text>
 
-              <View style={{ paddingVertical: 14, alignItems: 'center', gap: 8 }}>
+              <View style={{ paddingVertical: 8, alignItems: 'center', gap: 6 }}>
                 <Text style={[styles.heroRoot, { color: palette.accentSecondary }]}>{unit.code}</Text>
                 <Text style={[styles.heroMeaning, { color: palette.textPrimary }]}>{unit.coreMeaning}</Text>
                 <Text style={[styles.heroOriginLang, { color: palette.textMuted }]}>{unit.originLanguage}</Text>
               </View>
 
-              <ObsidianCard palette={palette} sub style={{ borderLeftWidth: 2, borderLeftColor: palette.accentSecondary }}>
-                <Text style={[styles.subLabel, { color: palette.accentSecondary }]}>起源意象故事</Text>
+              <View style={[styles.hairline, { backgroundColor: palette.borderSubtle }]} />
+
+              <View style={[styles.storyQuote, { borderLeftColor: palette.accentSecondary }]}>
+                <Text style={[styles.sectionKicker, { color: palette.textMuted }]}>起源意象</Text>
                 <Text style={[styles.storyText, { color: palette.textPrimary }]}>{unit.originStory}</Text>
-              </ObsidianCard>
+              </View>
 
               {/* Visual Diagram Preview in Unit Origin Card (e.g. hydrogen for -hydr-) */}
               {siblingWords.length > 0 && (
-                <EtymologyVisualCard
-                  word={
-                    siblingWords.find((w) => w.spelling.toLowerCase() === 'hydrogen') ??
-                    siblingWords[0]
-                  }
-                  unit={unit}
-                  palette={palette}
-                />
+                <>
+                  <View style={[styles.hairline, { backgroundColor: palette.borderSubtle }]} />
+                  <EtymologyVisualCard
+                    word={
+                      siblingWords.find((w) => w.spelling.toLowerCase() === 'hydrogen') ??
+                      siblingWords[0]
+                    }
+                    unit={unit}
+                    palette={palette}
+                  />
+                </>
               )}
 
-              <View style={{ gap: 8 }}>
-                <Text style={[styles.subLabel, { color: palette.textSecondary }]}>
-                  本单元词族预览（{unit.wordIds.length} 词）
+              <View style={[styles.hairline, { backgroundColor: palette.borderSubtle }]} />
+
+              <View style={{ gap: 10 }}>
+                <Text style={[styles.sectionKicker, { color: palette.textMuted }]}>
+                  本单元词族 · {unit.wordIds.length} 词
                 </Text>
                 <View style={styles.chipWrap}>
                   {siblingWords.map((w) => (
-                    <View key={w.id} style={[styles.previewPill, { backgroundColor: palette.bgSurface2, borderColor: palette.borderSubtle }]}>
+                    <View key={w.id} style={[styles.previewPill, { backgroundColor: palette.bgSurface2 }]}>
                       <Text style={[styles.previewWord, { color: palette.textPrimary }]}>{w.spelling}</Text>
                       <Text style={[styles.previewMean, { color: palette.textMuted }]}>{w.shortMeaning}</Text>
                     </View>
@@ -734,27 +734,27 @@ export function UnitNodeSessionModal({
                     {
                       backgroundColor: palette.bgSurface1,
                       borderColor: palette.borderSubtle,
-                      borderTopColor: palette.borderTopGlow,
+                      borderTopColor: palette.fresnelTop,
                     },
                     frontStyle,
                   ]}
                 >
-                  <View style={styles.rowBetween}>
-                    <PillBadge
-                      label={currentWord.difficulty}
-                      color={currentWord.difficulty === '基础高频' ? palette.accentSecondary : palette.accentPrimary}
-                      bgColor={
-                        currentWord.difficulty === '基础高频'
-                          ? 'rgba(45, 212, 191, 0.14)'
-                          : 'rgba(99, 102, 241, 0.14)'
-                      }
+                  <SpecularTopRim palette={palette} />
+                  <View style={styles.quietMetaRow}>
+                    <View
+                      style={{
+                        width: 6,
+                        height: 6,
+                        borderRadius: 3,
+                        backgroundColor:
+                          currentWord.difficulty === '基础高频'
+                            ? palette.accentSecondary
+                            : palette.accentPrimary,
+                      }}
                     />
-                    <PillBadge
-                      label={currentWord.pos}
-                      color={palette.textSecondary}
-                      bgColor={palette.bgSurface2}
-                      mono
-                    />
+                    <Text style={[styles.quietMeta, { color: palette.textMuted }]}>
+                      {currentWord.difficulty} · {currentWord.pos}
+                    </Text>
                   </View>
 
                   <View style={styles.frontHero}>
@@ -767,19 +767,17 @@ export function UnitNodeSessionModal({
                       {currentWord.spelling}
                     </Text>
 
-                    {/* Line 2: Color-coded interactive morpheme breakdown */}
+                    {/* Line 2: Clean interactive morpheme breakdown */}
                     <View style={styles.morphemeRow}>
                       {currentWord.morphemes.map((part, pIdx) => {
-                        const color =
-                          part.role === 'prefix'
-                            ? palette.morphemePrefix
-                            : part.role === 'root'
-                            ? palette.morphemeRoot
-                            : part.role === 'suffix'
-                            ? palette.morphemeSuffix
-                            : palette.warning;
+                        const isRoot = part.role === 'root';
                         const isBaseOnly =
                           currentWord.morphemes.length === 1 && part.role === 'base';
+                        const color = isRoot
+                          ? palette.accentSecondary
+                          : isBaseOnly
+                          ? palette.warning
+                          : palette.textSecondary;
                         return (
                           <React.Fragment key={`${part.text}-${pIdx}`}>
                             {pIdx > 0 && (
@@ -795,19 +793,11 @@ export function UnitNodeSessionModal({
                               style={[
                                 styles.morphemeChip,
                                 {
-                                  backgroundColor:
-                                    part.role === 'root'
-                                      ? 'rgba(45, 212, 191, 0.14)'
-                                      : isBaseOnly
-                                      ? 'rgba(245, 158, 11, 0.12)'
-                                      : palette.bgSurface2,
-                                  borderColor:
-                                    part.role === 'root'
-                                      ? 'rgba(45, 212, 191, 0.42)'
-                                      : isBaseOnly
-                                      ? 'rgba(245, 158, 11, 0.35)'
-                                      : palette.borderSubtle,
-                                  borderWidth: 1,
+                                  backgroundColor: isRoot
+                                    ? 'rgba(45, 212, 191, 0.11)'
+                                    : isBaseOnly
+                                    ? 'rgba(245, 158, 11, 0.10)'
+                                    : palette.bgSurface2,
                                 },
                               ]}
                             >
@@ -820,67 +810,67 @@ export function UnitNodeSessionModal({
                       })}
                     </View>
 
-                    {/* Floating glass morpheme tooltip */}
+                    {/* Subtle inline morpheme tooltip */}
                     {selectedMorpheme ? (
                       <View
                         style={[
                           styles.tooltipGlass,
-                          { backgroundColor: palette.bgGlass, borderColor: palette.borderActive },
+                          { backgroundColor: palette.bgSurface2, borderColor: palette.borderSubtle },
                         ]}
                       >
                         <Text style={[styles.tooltipText, { color: palette.textPrimary }]}>
-                          {selectedMorpheme.text} = {selectedMorpheme.meaning}
+                          {selectedMorpheme.text} · {selectedMorpheme.meaning}
                         </Text>
                       </View>
                     ) : (
                       <Text style={[styles.hintTiny, { color: palette.textMuted }]}>
-                        轻点任意彩色词缀查看构词含义
+                        轻点词素查看含义
                       </Text>
                     )}
 
                     {/* US IPA + Animated Waveform */}
                     <Pressable
                       onPress={() => playWordAudio(currentWord.spelling)}
-                      style={[styles.ipaPill, { backgroundColor: palette.bgSurface2, borderColor: palette.borderSubtle }]}
+                      style={[styles.ipaPill, { backgroundColor: palette.bgSurface2 }]}
                     >
-                      <Volume2 size={15} color={palette.accentSecondary} strokeWidth={1.8} />
+                      <Volume2 size={14} color={palette.accentSecondary} strokeWidth={1.8} />
                       <Text style={[styles.ipaText, { color: palette.textSecondary }]}>{currentWord.usIpa}</Text>
                       <AudioWaveform playing={speaking} color={palette.accentSecondary} />
                     </Pressable>
                   </View>
 
-                  {/* Cloze context preview */}
-                  <ObsidianCard
-                    palette={palette}
-                    sub
+                  {/* Cloze context preview — flat soft surface, zero nested border */}
+                  <Pressable
                     onPress={() => setRevealedClozeZh((v) => !v)}
-                    style={{ gap: 6 }}
+                    style={[styles.clozeSurface, { backgroundColor: palette.bgSurface2 }]}
                   >
-                    <Text style={[styles.subLabel, { color: palette.textMuted }]}>
-                      语境挖空自测（轻点消散翻译）
-                    </Text>
+                    <Text style={[styles.sectionKicker, { color: palette.textMuted }]}>语境自测</Text>
                     <Text style={[styles.exampleEn, { color: palette.textPrimary }]}>
                       {currentWord.examples.clozeEn}
                     </Text>
-                    <Text
-                      style={[
-                        styles.exampleZh,
-                        { color: palette.textSecondary, opacity: revealedClozeZh ? 1 : 0.15 },
-                      ]}
-                    >
-                      {currentWord.examples.clozeZh}
-                    </Text>
-                  </ObsidianCard>
+                    {revealedClozeZh ? (
+                      <Text style={[styles.exampleZh, { color: palette.textSecondary }]}>
+                        {currentWord.examples.clozeZh}
+                      </Text>
+                    ) : (
+                      <Text style={[styles.tapRevealHint, { color: palette.textMuted }]}>
+                        轻点显示中文翻译
+                      </Text>
+                    )}
+                  </Pressable>
 
-                  <Pressable onPress={toggleFlip} style={[styles.flipHintBtn, { backgroundColor: palette.bgSurface2 }]}>
-                    <RotateCcw size={14} color={palette.accentPrimary} />
-                    <Text style={[styles.flipHintText, { color: palette.textPrimary }]}>
-                      点击查看解析（图解 · 演化 · 词源 · 例句）
+                  <Pressable
+                    onPress={toggleFlip}
+                    style={[styles.flipHintBtn, { borderColor: palette.borderSubtle }]}
+                  >
+                    <RotateCcw size={13} color={palette.textSecondary} />
+                    <Text style={[styles.flipHintText, { color: palette.textSecondary }]}>
+                      翻转查看构词图解与例句
                     </Text>
                   </Pressable>
                 </Animated.View>
 
-                {/* BACK FACE: 4 Nested Bento Sub-cards */}
+                {/* BACK FACE: Calm Single-Border Editorial Layout */}
                 <Animated.View
                   pointerEvents={flipped ? 'auto' : 'none'}
                   style={[
@@ -888,69 +878,144 @@ export function UnitNodeSessionModal({
                     styles.cardFace,
                     {
                       backgroundColor: palette.bgSurface1,
-                      borderColor: palette.borderActive,
+                      borderColor: palette.borderSubtle,
+                      borderTopColor: palette.fresnelTop,
                     },
                     backStyle,
                   ]}
                 >
-                  <View style={[styles.rowBetween, { marginBottom: 8 }]}>
-                    <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
-                      <Text style={[styles.backWordTitle, { color: palette.textPrimary }]}>
+                  <SpecularTopRim palette={palette} accentTint />
+                  <View style={[styles.rowBetween, { paddingBottom: 12, borderBottomWidth: 1, borderBottomColor: palette.borderSubtle }]}>
+                    <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8, flex: 1 }}>
+                      <Text style={[styles.backWordTitle, { color: palette.textPrimary }]} numberOfLines={1}>
                         {currentWord.spelling}
                       </Text>
-                      <Text style={[styles.ipaSmall, { color: palette.textMuted }]}>{currentWord.usIpa}</Text>
+                      <Text style={[styles.ipaSmall, { color: palette.textMuted }]} numberOfLines={1}>
+                        {currentWord.usIpa}
+                      </Text>
                     </View>
                     <Pressable onPress={toggleFlip} style={[styles.miniPillBtn, { backgroundColor: palette.bgSurface2 }]}>
-                      <RotateCcw size={13} color={palette.textSecondary} />
-                      <Text style={{ color: palette.textSecondary, fontSize: 11 }}>正面</Text>
+                      <RotateCcw size={12} color={palette.textSecondary} />
+                      <Text style={{ color: palette.textSecondary, fontSize: 11.5 }}>正面</Text>
                     </Pressable>
                   </View>
 
-                  <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ gap: 10, paddingBottom: 12 }}>
-                    {/* Sub-card 0: Visual Etymology Diagram (Pure Vector SVG, Zero AI Image Gen) */}
+                  <ScrollView
+                    showsVerticalScrollIndicator={false}
+                    contentContainerStyle={{ paddingTop: 12, paddingBottom: 16, gap: 16 }}
+                  >
+                    {/* 0. Minimalist Vector Etymology Diagram */}
                     <EtymologyVisualCard word={currentWord} unit={unit} palette={palette} />
 
-                    {/* Sub-card 1: Evolution Chain & Definitions */}
-                    <ObsidianCard palette={palette} sub style={{ gap: 6 }}>
-                      <Text style={[styles.subLabel, { color: palette.accentSecondary }]}>
-                        1 · 意象演化与词义
-                      </Text>
-                      <Text style={[styles.evolutionText, { color: palette.accentPrimary }]}>
-                        {currentWord.evolutionChain}
-                      </Text>
-                      <View style={styles.rowBetween}>
-                        <Text style={[styles.shortDefBadge, { color: palette.textPrimary }]}>
-                          {currentWord.pos} {currentWord.shortMeaning}
+                    <View style={[styles.hairline, { backgroundColor: palette.borderSubtle }]} />
+
+                    {/* 1. Full-Width Definition & Evolution */}
+                    <View style={{ gap: 6 }}>
+                      <Text style={[styles.shortDefHero, { color: palette.textPrimary }]}>
+                        <Text style={{ color: palette.textMuted, fontFamily: FONTS.mono, fontWeight: '500', fontSize: 13 }}>
+                          {currentWord.pos}{'  '}
                         </Text>
-                        <Text style={[styles.morphemeSummaryTiny, { color: palette.textMuted }]}>
-                          {currentWord.morphemeSummary}
-                        </Text>
-                      </View>
+                        {currentWord.shortMeaning}
+                      </Text>
                       <Text style={[styles.bodyText, { color: palette.textSecondary }]}>
                         {currentWord.fullMeaning}
                       </Text>
-                    </ObsidianCard>
+                      {!!currentWord.evolutionChain && (
+                        <Text style={[styles.evolutionSubtle, { color: palette.accentSecondary }]}>
+                          {currentWord.evolutionChain}
+                        </Text>
+                      )}
+                    </View>
 
-                    {/* Sub-card 2: Etymology Timeline + Sibling Pills + Star Graph */}
-                    <ObsidianCard palette={palette} sub style={{ gap: 8 }}>
+                    <View style={[styles.hairline, { backgroundColor: palette.borderSubtle }]} />
+
+                    {/* 2. Memory Micro-Story + Quiet AI Rewrite */}
+                    <View style={{ gap: 8 }}>
                       <View style={styles.rowBetween}>
-                        <Text style={[styles.subLabel, { color: palette.accentSecondary }]}>
-                          2 · 词源解码与同根星图
+                        <Text style={[styles.sectionKicker, { color: palette.textMuted }]}>
+                          记忆故事 · {preferences.storyStyle}
+                        </Text>
+                        <Pressable
+                          onPress={() => handleRewriteStory(currentWord)}
+                          style={styles.quietTextBtn}
+                        >
+                          <RefreshCw size={11.5} color={palette.accentSecondary} />
+                          <Text style={{ color: palette.accentSecondary, fontSize: 11.5, fontWeight: '500' }}>
+                            {rewriting ? '重写中...' : 'AI 重写'}
+                          </Text>
+                        </Pressable>
+                      </View>
+                      <View style={[styles.storyQuote, { borderLeftColor: palette.accentSecondary }]}>
+                        <Text style={[styles.storyText, { color: palette.textPrimary }]}>
+                          {aiStoryOverride[currentWord.id] ?? currentWord.memoryStory}
+                        </Text>
+                      </View>
+                      {storyError && (
+                        <Text style={{ color: palette.danger, fontSize: 11.5 }}>{storyError}</Text>
+                      )}
+                    </View>
+
+                    <View style={[styles.hairline, { backgroundColor: palette.borderSubtle }]} />
+
+                    {/* 3. Layered Examples (Daily + Gaokao Reading) */}
+                    <View style={{ gap: 12 }}>
+                      <Text style={[styles.sectionKicker, { color: palette.textMuted }]}>语境例句</Text>
+
+                      <Pressable onPress={() => setRevealedDailyZh((v) => !v)} style={{ gap: 4 }}>
+                        <Text style={[styles.exampleTag, { color: palette.textMuted }]}>日常</Text>
+                        <Text style={[styles.exampleEn, { color: palette.textPrimary }]}>
+                          {currentWord.examples.dailyEn}
+                        </Text>
+                        {revealedDailyZh ? (
+                          <Text style={[styles.exampleZh, { color: palette.textSecondary }]}>
+                            {currentWord.examples.dailyZh}
+                          </Text>
+                        ) : (
+                          <Text style={[styles.tapRevealHint, { color: palette.textMuted }]}>
+                            轻点显示中文
+                          </Text>
+                        )}
+                      </Pressable>
+
+                      <Pressable onPress={() => setRevealedExamZh((v) => !v)} style={{ gap: 4 }}>
+                        <Text style={[styles.exampleTag, { color: palette.accentSecondary }]}>高考阅读</Text>
+                        <Text style={[styles.exampleEn, { color: palette.textPrimary }]}>
+                          {currentWord.examples.examEn}
+                        </Text>
+                        {revealedExamZh ? (
+                          <Text style={[styles.exampleZh, { color: palette.textSecondary }]}>
+                            {currentWord.examples.examZh}
+                          </Text>
+                        ) : (
+                          <Text style={[styles.tapRevealHint, { color: palette.textMuted }]}>
+                            轻点显示中文
+                          </Text>
+                        )}
+                      </Pressable>
+                    </View>
+
+                    <View style={[styles.hairline, { backgroundColor: palette.borderSubtle }]} />
+
+                    {/* 4. Etymology Path + Sibling Words + Optional Star Graph */}
+                    <View style={{ gap: 10 }}>
+                      <View style={styles.rowBetween}>
+                        <Text style={[styles.sectionKicker, { color: palette.textMuted }]}>
+                          词源与同族词
                         </Text>
                         <Pressable
                           onPress={() => {
                             triggerLight();
                             setShowStarGraph((v) => !v);
                           }}
-                          style={[styles.miniPillBtn, { backgroundColor: palette.bgSurface2 }]}
+                          style={styles.quietTextBtn}
                         >
-                          <GitBranch size={12} color={palette.accentPrimary} />
-                          <Text style={{ color: palette.accentPrimary, fontSize: 11, fontWeight: '600' }}>
+                          <GitBranch size={11.5} color={palette.textSecondary} />
+                          <Text style={{ color: palette.textSecondary, fontSize: 11.5, fontWeight: '500' }}>
                             {showStarGraph ? '收起星图' : '词族星图'}
                           </Text>
                         </Pressable>
                       </View>
-                      <Text style={[styles.etymPath, { color: palette.textPrimary }]}>
+                      <Text style={[styles.etymPath, { color: palette.textSecondary }]}>
                         {currentWord.etymologyPath}
                       </Text>
 
@@ -971,15 +1036,15 @@ export function UnitNodeSessionModal({
                                     x2={cx}
                                     y2={cy}
                                     stroke={isMastered ? palette.accentSecondary : palette.trackLocked}
-                                    strokeWidth={1.4}
+                                    strokeWidth={1.2}
                                   />
                                   <Circle
                                     cx={cx}
                                     cy={cy}
                                     r={18}
-                                    fill={isMastered ? 'rgba(45, 212, 191, 0.22)' : palette.bgSurface2}
-                                    stroke={isMastered ? palette.accentSecondary : palette.textMuted}
-                                    strokeWidth={1.4}
+                                    fill={isMastered ? 'rgba(45, 212, 191, 0.16)' : palette.bgSurface2}
+                                    stroke={isMastered ? palette.accentSecondary : palette.borderSubtle}
+                                    strokeWidth={1.2}
                                     onPress={() => {
                                       triggerLight();
                                       enqueueWordForReview(sw.id);
@@ -1001,9 +1066,9 @@ export function UnitNodeSessionModal({
                               cx={148}
                               cy={95}
                               r={26}
-                              fill="rgba(99, 102, 241, 0.26)"
+                              fill="rgba(99, 102, 241, 0.22)"
                               stroke={palette.accentPrimary}
-                              strokeWidth={2}
+                              strokeWidth={1.6}
                             />
                             <SvgText
                               x={148}
@@ -1016,8 +1081,8 @@ export function UnitNodeSessionModal({
                               {unit.code.slice(0, 8)}
                             </SvgText>
                           </Svg>
-                          <Text style={{ fontSize: 10, color: palette.textMuted }}>
-                            青色常亮 = 已掌握 · 轻点暗灰节点加入明日复习队列
+                          <Text style={{ fontSize: 10.5, color: palette.textMuted }}>
+                            青色 = 已掌握 · 轻点其余节点加入明日复习
                           </Text>
                         </View>
                       )}
@@ -1039,123 +1104,94 @@ export function UnitNodeSessionModal({
                                 styles.sibPill,
                                 {
                                   backgroundColor: activeSib
-                                    ? 'rgba(45, 212, 191, 0.16)'
+                                    ? 'rgba(45, 212, 191, 0.12)'
                                     : palette.bgSurface2,
-                                  borderColor: activeSib ? palette.accentSecondary : palette.borderSubtle,
                                 },
                               ]}
                             >
                               <View
                                 style={{
-                                  width: 6,
-                                  height: 6,
-                                  borderRadius: 3,
+                                  width: 5,
+                                  height: 5,
+                                  borderRadius: 2.5,
                                   backgroundColor: masteredSet.has(sw.id)
                                     ? palette.accentSecondary
                                     : palette.textMuted,
                                 }}
                               />
-                              <Text style={{ color: palette.textPrimary, fontSize: 12 }}>{sw.spelling}</Text>
+                              <Text
+                                style={{
+                                  color: activeSib ? palette.accentSecondary : palette.textPrimary,
+                                  fontSize: 12,
+                                  fontWeight: activeSib ? '600' : '400',
+                                }}
+                              >
+                                {sw.spelling}
+                              </Text>
                             </Pressable>
                           );
                         })}
                       </ScrollView>
-                    </ObsidianCard>
-
-                    {/* Sub-card 3: Memory Micro-Story + AI Rewrite */}
-                    <ObsidianCard
-                      palette={palette}
-                      sub
-                      style={{ borderLeftWidth: 2, borderLeftColor: palette.accentSecondary, gap: 6 }}
-                    >
-                      <View style={styles.rowBetween}>
-                        <Text style={[styles.subLabel, { color: palette.accentSecondary }]}>
-                          3 · 通俗微故事（{preferences.storyStyle}）
-                        </Text>
-                        <Pressable
-                          onPress={() => handleRewriteStory(currentWord)}
-                          style={[styles.miniPillBtn, { backgroundColor: palette.bgSurface2 }]}
-                        >
-                          <RefreshCw size={12} color={palette.accentSecondary} />
-                          <Text style={{ color: palette.accentSecondary, fontSize: 11 }}>
-                            {rewriting ? '重写中...' : 'AI 重写'}
-                          </Text>
-                        </Pressable>
-                      </View>
-                      <Text style={[styles.storyText, { color: palette.textPrimary }]}>
-                        {aiStoryOverride[currentWord.id] ?? currentWord.memoryStory}
-                      </Text>
-                      {storyError && (
-                        <Text style={{ color: palette.danger, fontSize: 11.5 }}>{storyError}</Text>
-                      )}
-                    </ObsidianCard>
-
-                    {/* Sub-card 4: Layered Examples (Daily + Gaokao Reading, tap to unblur zh) */}
-                    <ObsidianCard palette={palette} sub style={{ gap: 10 }}>
-                      <Text style={[styles.subLabel, { color: palette.accentSecondary }]}>
-                        4 · 分层语境例句（轻点例句消散翻译）
-                      </Text>
-                      <Pressable onPress={() => setRevealedDailyZh((v) => !v)} style={{ gap: 4 }}>
-                        <Text style={[styles.exampleTag, { color: palette.textMuted }]}>地道日常</Text>
-                        <Text style={[styles.exampleEn, { color: palette.textPrimary }]}>
-                          {currentWord.examples.dailyEn}
-                        </Text>
-                        <Text
-                          style={[
-                            styles.exampleZh,
-                            { color: palette.textSecondary, opacity: revealedDailyZh ? 1 : 0.14 },
-                          ]}
-                        >
-                          {currentWord.examples.dailyZh}
-                        </Text>
-                      </Pressable>
-
-                      <View style={{ height: 1, backgroundColor: palette.borderSubtle }} />
-
-                      <Pressable onPress={() => setRevealedExamZh((v) => !v)} style={{ gap: 4 }}>
-                        <Text style={[styles.exampleTag, { color: palette.accentPrimary }]}>高考真题难度</Text>
-                        <Text style={[styles.exampleEn, { color: palette.textPrimary }]}>
-                          {currentWord.examples.examEn}
-                        </Text>
-                        <Text
-                          style={[
-                            styles.exampleZh,
-                            { color: palette.textSecondary, opacity: revealedExamZh ? 1 : 0.14 },
-                          ]}
-                        >
-                          {currentWord.examples.examZh}
-                        </Text>
-                      </Pressable>
-                    </ObsidianCard>
+                    </View>
                   </ScrollView>
                 </Animated.View>
               </Animated.View>
               </GestureDetector>
             </View>
 
-            {/* Bottom 45% Thumb Zone Action Dock (Swipe Left / Up / Right equivalents) */}
+            {/* Bottom Thumb Zone Action Dock — tactile 0.96 detent glass pills */}
             <View style={styles.thumbDock}>
-              <Pressable
-                onPress={() => handleWordGrade('again')}
-                style={[styles.gradeBtn, { borderColor: 'rgba(244,63,94,0.4)', backgroundColor: 'rgba(244,63,94,0.12)' }]}
-              >
-                <ArrowLeft size={16} color={palette.danger} />
-                <Text style={[styles.gradeLabel, { color: palette.danger }]}>陌生</Text>
-              </Pressable>
-              <Pressable
-                onPress={() => handleWordGrade('hard')}
-                style={[styles.gradeBtn, { borderColor: 'rgba(245,158,11,0.4)', backgroundColor: 'rgba(245,158,11,0.12)' }]}
-              >
-                <ArrowUp size={16} color={palette.warning} />
-                <Text style={[styles.gradeLabel, { color: palette.warning }]}>模糊</Text>
-              </Pressable>
-              <Pressable
-                onPress={() => handleWordGrade('good')}
-                style={[styles.gradeBtn, { borderColor: 'rgba(45,212,191,0.45)', backgroundColor: 'rgba(45,212,191,0.14)' }]}
-              >
-                <ArrowRight size={16} color={palette.accentSecondary} />
-                <Text style={[styles.gradeLabel, { color: palette.accentSecondary }]}>斩掉</Text>
-              </Pressable>
+              <View style={{ flex: 1 }}>
+                <SpringPressable
+                  detentScale={0.96}
+                  onPress={() => handleWordGrade('again')}
+                  style={[
+                    styles.gradeBtn,
+                    {
+                      borderColor: palette.borderSubtle,
+                      borderTopColor: palette.borderTopGlow,
+                      backgroundColor: palette.bgSurface1,
+                    },
+                  ]}
+                >
+                  <ArrowLeft size={15} color={palette.danger} />
+                  <Text style={[styles.gradeLabel, { color: palette.danger }]}>陌生</Text>
+                </SpringPressable>
+              </View>
+              <View style={{ flex: 1 }}>
+                <SpringPressable
+                  detentScale={0.96}
+                  onPress={() => handleWordGrade('hard')}
+                  style={[
+                    styles.gradeBtn,
+                    {
+                      borderColor: palette.borderSubtle,
+                      borderTopColor: palette.borderTopGlow,
+                      backgroundColor: palette.bgSurface1,
+                    },
+                  ]}
+                >
+                  <ArrowUp size={15} color={palette.warning} />
+                  <Text style={[styles.gradeLabel, { color: palette.warning }]}>模糊</Text>
+                </SpringPressable>
+              </View>
+              <View style={{ flex: 1 }}>
+                <SpringPressable
+                  detentScale={0.96}
+                  onPress={() => handleWordGrade('good')}
+                  style={[
+                    styles.gradeBtn,
+                    {
+                      borderColor: palette.borderSubtle,
+                      borderTopColor: palette.borderTopGlow,
+                      backgroundColor: palette.bgSurface1,
+                    },
+                  ]}
+                >
+                  <ArrowRight size={15} color={palette.accentSecondary} />
+                  <Text style={[styles.gradeLabel, { color: palette.accentSecondary }]}>斩掉</Text>
+                </SpringPressable>
+              </View>
             </View>
           </View>
         ) : null}
@@ -1190,8 +1226,28 @@ const styles = StyleSheet.create({
   heroMeaning: { fontSize: 20, fontWeight: '600' },
   heroOriginLang: { fontSize: 12, fontFamily: FONTS.mono },
   subLabel: { fontSize: 11, fontWeight: '600', letterSpacing: 0.4 },
-  storyText: { fontSize: 15, lineHeight: 23 },
-  bodyText: { fontSize: 14.5, lineHeight: 22 },
+  quietMetaRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  quietMeta: { fontSize: 11.5, fontFamily: FONTS.mono, letterSpacing: 0.2 },
+  hairline: { height: 1, width: '100%' },
+  sectionKicker: { fontSize: 11, fontWeight: '600', letterSpacing: 0.5 },
+  storyQuote: { borderLeftWidth: 2, paddingLeft: 12, gap: 4 },
+  storyText: { fontSize: 14.5, lineHeight: 22.5 },
+  bodyText: { fontSize: 14, lineHeight: 21.5 },
+  clozeSurface: {
+    borderRadius: 14,
+    padding: 14,
+    gap: 6,
+  },
+  tapRevealHint: { fontSize: 12, marginTop: 2 },
+  shortDefHero: { fontSize: 18, fontWeight: '700', lineHeight: 25 },
+  evolutionSubtle: { fontSize: 13, fontWeight: '500', lineHeight: 19, marginTop: 2 },
+  quietTextBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    paddingVertical: 2,
+    paddingHorizontal: 4,
+  },
   chipWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   previewPill: {
     flexDirection: 'row',
@@ -1200,7 +1256,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 10,
-    borderWidth: 1,
   },
   previewWord: { fontSize: 13, fontWeight: '600' },
   previewMean: { fontSize: 11 },
@@ -1236,7 +1291,7 @@ const styles = StyleSheet.create({
   cardFace: {
     borderRadius: LAYOUT.radiusCard,
     borderWidth: 1,
-    padding: 18,
+    padding: 20,
     justifyContent: 'space-between',
     backfaceVisibility: 'hidden',
   },
@@ -1259,7 +1314,7 @@ const styles = StyleSheet.create({
     fontSize: 13,
     fontWeight: '600',
   },
-  morphemeChip: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 9 },
+  morphemeChip: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 8 },
   morphemeText: {
     fontFamily: FONTS.mono,
     fontSize: 14,
@@ -1268,25 +1323,24 @@ const styles = StyleSheet.create({
   },
   tooltipGlass: {
     paddingHorizontal: 12,
-    paddingVertical: 6,
+    paddingVertical: 5,
     borderRadius: 999,
     borderWidth: 1,
   },
-  tooltipText: { fontSize: 12, fontWeight: '600' },
+  tooltipText: { fontSize: 12, fontWeight: '500' },
   hintTiny: { fontSize: 11 },
   ipaPill: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 10,
-    paddingHorizontal: 14,
-    paddingVertical: 8,
+    gap: 8,
+    paddingHorizontal: 13,
+    paddingVertical: 7,
     borderRadius: 999,
-    borderWidth: 1,
   },
   ipaText: { fontFamily: FONTS.mono, fontSize: 13 },
   ipaSmall: { fontFamily: FONTS.mono, fontSize: 12 },
-  exampleEn: { fontSize: 16.5, lineHeight: 24, fontWeight: '500' },
-  exampleZh: { fontSize: 14, lineHeight: 21 },
+  exampleEn: { fontSize: 15.5, lineHeight: 23, fontWeight: '500' },
+  exampleZh: { fontSize: 13.5, lineHeight: 20 },
   exampleTag: { fontSize: 11, fontWeight: '600' },
   flipHintBtn: {
     flexDirection: 'row',
@@ -1295,6 +1349,7 @@ const styles = StyleSheet.create({
     gap: 6,
     paddingVertical: 11,
     borderRadius: 14,
+    borderWidth: 1,
   },
   flipHintText: { fontSize: 12, fontWeight: '500' },
   backWordTitle: { fontSize: 22, fontWeight: '700' },
@@ -1306,9 +1361,6 @@ const styles = StyleSheet.create({
     paddingVertical: 5,
     borderRadius: 999,
   },
-  evolutionText: { fontSize: 13.5, fontWeight: '600' },
-  shortDefBadge: { fontSize: 15, fontWeight: '700' },
-  morphemeSummaryTiny: { fontSize: 11, fontFamily: FONTS.mono },
   etymPath: { fontSize: 12.5, lineHeight: 19 },
   sibPill: {
     flexDirection: 'row',
@@ -1317,7 +1369,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingVertical: 6,
     borderRadius: 999,
-    borderWidth: 1,
   },
   thumbDock: {
     flexDirection: 'row',
@@ -1325,7 +1376,7 @@ const styles = StyleSheet.create({
     paddingTop: 4,
   },
   gradeBtn: {
-    flex: 1,
+    width: '100%',
     height: 50,
     borderRadius: 16,
     borderWidth: 1,

@@ -1,10 +1,11 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   Platform,
   Pressable,
   StyleSheet,
   Text,
   View,
+  type LayoutChangeEvent,
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
@@ -21,7 +22,75 @@ import Svg, { Circle, Defs, LinearGradient, Rect, Stop } from 'react-native-svg'
 import { FONTS, LAYOUT, SPRING, type ThemePalette } from '@/theme/tokens';
 
 /**
- * Obsidian Bento Surface Card with subtle 1px border & top hairline specular highlight
+ * Tactile 0.97 damped spring press wrapper (Dinggao-inspired physical detent)
+ */
+export function SpringPressable({
+  onPress,
+  style,
+  children,
+  detentScale = 0.97,
+  disabled,
+}: {
+  onPress?: () => void;
+  style?: StyleProp<ViewStyle>;
+  children: React.ReactNode;
+  detentScale?: number;
+  disabled?: boolean;
+}) {
+  const scale = useSharedValue(1);
+
+  const animStyle = useAnimatedStyle(() => ({
+    transform: [{ scale: scale.value }],
+  }));
+
+  return (
+    <Pressable
+      disabled={disabled}
+      onPress={onPress}
+      onPressIn={() => {
+        scale.value = withSpring(detentScale, SPRING.detent);
+      }}
+      onPressOut={() => {
+        scale.value = withSpring(1, SPRING.liquid);
+      }}
+    >
+      <Animated.View style={[style, animStyle]}>{children}</Animated.View>
+    </Pressable>
+  );
+}
+
+/**
+ * Subtle optical specular sheen along the top 1px edge of Obsidian glass surfaces
+ */
+export function SpecularTopRim({
+  palette,
+  accentTint = false,
+}: {
+  palette: ThemePalette;
+  accentTint?: boolean;
+}) {
+  if (palette.mode !== 'obsidian') return null;
+  return (
+    <View pointerEvents="none" style={styles.specularRimWrap}>
+      <Svg width="100%" height={2}>
+        <Defs>
+          <LinearGradient id={accentTint ? 'specRimSky' : 'specRimW'} x1="0" y1="0" x2="1" y2="0">
+            <Stop offset="0" stopColor="#FFFFFF" stopOpacity="0" />
+            <Stop offset="0.22" stopColor="#FFFFFF" stopOpacity="0.16" />
+            <Stop offset="0.5" stopColor={accentTint ? '#38BDF8' : '#FFFFFF'} stopOpacity={accentTint ? '0.32' : '0.24'} />
+            <Stop offset="0.78" stopColor="#FFFFFF" stopOpacity="0.16" />
+            <Stop offset="1" stopColor="#FFFFFF" stopOpacity="0" />
+          </LinearGradient>
+        </Defs>
+        <Rect x="0" y="0" width="100%" height={1.2} fill={accentTint ? 'url(#specRimSky)' : 'url(#specRimW)'} />
+      </Svg>
+    </View>
+  );
+}
+
+/**
+ * Obsidian Surface Card with calibrated +3.5% elevation, concentric radii,
+ * optical top specular rim, and 0.97 tactile detent spring when pressable.
  */
 export function ObsidianCard({
   palette,
@@ -50,20 +119,164 @@ export function ObsidianCard({
 
   if (onPress) {
     return (
-      <Pressable
-        onPress={onPress}
-        style={({ pressed }) => [
-          baseStyle,
-          style,
-          pressed && { opacity: 0.92, transform: [{ scale: 0.985 }] },
-        ]}
-      >
+      <SpringPressable onPress={onPress} style={[baseStyle, style]} detentScale={0.975}>
+        {!sub && <SpecularTopRim palette={palette} accentTint={Boolean(active)} />}
         {children}
-      </Pressable>
+      </SpringPressable>
     );
   }
 
-  return <View style={[baseStyle, style]}>{children}</View>;
+  return (
+    <View style={[baseStyle, style]}>
+      {!sub && <SpecularTopRim palette={palette} accentTint={Boolean(active)} />}
+      {children}
+    </View>
+  );
+}
+
+/**
+ * Liquid Glass Segmented Capsule (native Reanimated port of Dinggao Segmented Capsule):
+ * Damped 240ms liquid slide + micro-stretch during transit + dual-direction Fresnel rim
+ */
+export function LiquidSegmentedControl<T extends string>({
+  options,
+  value,
+  onChange,
+  palette,
+  height = 38,
+}: {
+  options: Array<{ key: T; label: string; dotColor?: string }>;
+  value: T;
+  onChange: (next: T) => void;
+  palette: ThemePalette;
+  height?: number;
+}) {
+  const [trackW, setTrackW] = useState(0);
+  const pad = 3;
+  const activeIdx = Math.max(
+    0,
+    options.findIndex((o) => o.key === value)
+  );
+  const innerW = Math.max(0, trackW - pad * 2);
+  const segW = options.length > 0 ? innerW / options.length : 0;
+
+  const translateX = useSharedValue(0);
+  const stretchX = useSharedValue(1);
+  const hasMeasured = useSharedValue(false);
+
+  useEffect(() => {
+    if (segW <= 0) return;
+    const target = activeIdx * segW;
+    if (!hasMeasured.value) {
+      hasMeasured.value = true;
+      translateX.value = target;
+      return;
+    }
+    translateX.value = withSpring(target, SPRING.liquid);
+    stretchX.value = withSequence(
+      withTiming(1.06, { duration: 95, easing: Easing.out(Easing.quad) }),
+      withSpring(1, SPRING.liquid)
+    );
+  }, [activeIdx, segW]);
+
+  const thumbStyle = useAnimatedStyle(() => ({
+    transform: [{ translateX: translateX.value }, { scaleX: stretchX.value }],
+  }));
+
+  const handleLayout = (e: LayoutChangeEvent) => {
+    const w = e.nativeEvent.layout.width;
+    if (Math.abs(w - trackW) > 0.5) setTrackW(w);
+  };
+
+  const outerRadius = 13;
+  const innerRadius = outerRadius - pad; // Concentric: 13 - 3 = 10
+
+  return (
+    <View
+      onLayout={handleLayout}
+      style={[
+        styles.liquidSegTrack,
+        {
+          height,
+          padding: pad,
+          borderRadius: outerRadius,
+          backgroundColor: palette.mode === 'obsidian' ? '#0D0E14' : palette.bgSurfaceSub,
+          borderColor: palette.borderSubtle,
+        },
+      ]}
+    >
+      {segW > 0 && (
+        <Animated.View
+          pointerEvents="none"
+          style={[
+            styles.liquidSegThumb,
+            {
+              width: segW,
+              height: height - pad * 2 - 2,
+              left: pad,
+              top: pad,
+              borderRadius: innerRadius,
+              backgroundColor:
+                palette.mode === 'obsidian'
+                  ? 'rgba(255, 255, 255, 0.085)'
+                  : '#FFFFFF',
+              borderColor: palette.borderSubtle,
+              borderTopColor: palette.fresnelTop,
+              borderBottomColor: palette.fresnelBounce,
+            },
+            thumbStyle,
+          ]}
+        >
+          {palette.mode === 'obsidian' && (
+            <View
+              pointerEvents="none"
+              style={[
+                StyleSheet.absoluteFill,
+                {
+                  borderRadius: innerRadius,
+                  backgroundColor: 'rgba(56, 189, 248, 0.05)',
+                },
+              ]}
+            />
+          )}
+        </Animated.View>
+      )}
+
+      {options.map((opt) => {
+        const active = opt.key === value;
+        return (
+          <Pressable
+            key={opt.key}
+            onPress={() => {
+              if (!active) onChange(opt.key);
+            }}
+            style={styles.liquidSegBtn}
+          >
+            {opt.dotColor ? (
+              <View
+                style={{
+                  width: 5,
+                  height: 5,
+                  borderRadius: 2.5,
+                  backgroundColor: opt.dotColor,
+                }}
+              />
+            ) : null}
+            <Text
+              numberOfLines={1}
+              style={{
+                color: active ? palette.textPrimary : palette.textMuted,
+                fontSize: 12,
+                fontWeight: active ? '600' : '500',
+              }}
+            >
+              {opt.label}
+            </Text>
+          </Pressable>
+        );
+      })}
+    </View>
+  );
 }
 
 /**
@@ -400,6 +613,39 @@ export function CircularRevealOverlay({
 }
 
 const styles = StyleSheet.create({
+  specularRimWrap: {
+    position: 'absolute',
+    top: 0,
+    left: 14,
+    right: 14,
+    height: 2,
+    zIndex: 4,
+  },
+  liquidSegTrack: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    borderWidth: 1,
+    position: 'relative',
+    overflow: 'hidden',
+  },
+  liquidSegThumb: {
+    position: 'absolute',
+    borderWidth: 1,
+    overflow: 'hidden',
+    shadowColor: '#000',
+    shadowOpacity: 0.25,
+    shadowRadius: 6,
+    shadowOffset: { width: 0, height: 2 },
+  },
+  liquidSegBtn: {
+    flex: 1,
+    height: '100%',
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 5,
+    zIndex: 2,
+  },
   revealWrap: {
     zIndex: 999,
     alignItems: 'center',

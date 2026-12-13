@@ -43,8 +43,8 @@ const NODE_META: Array<{
   { type: 'boss', label: '词族试炼', sub: 'Boss Quiz', Icon: Crown, xRatio: 0.5 },
 ];
 
-const NODE_STEP_Y = 96;
-const NODE_DIAMETER = 64;
+const NODE_STEP_Y = 86;
+const NODE_DIAMETER = 62;
 
 export function SCurveUnitPath({
   unit,
@@ -90,58 +90,40 @@ export function SCurveUnitPath({
 
   return (
     <View style={styles.unitSection}>
-      {/* Sticky-styled Unit Header Card */}
+      {/* Calm Flat Editorial Unit Header (Zero extra card border clutter) */}
       <View
         style={[
           styles.unitHeader,
           {
-            backgroundColor: palette.bgSurface1,
-            borderColor: progress?.isDecayWarning ? palette.warning : palette.borderSubtle,
-            borderTopColor: palette.borderTopGlow,
+            borderBottomColor: progress?.isDecayWarning
+              ? 'rgba(245, 158, 11, 0.35)'
+              : palette.borderSubtle,
           },
         ]}
       >
-        <View style={{ flex: 1, gap: 4 }}>
-          <View style={styles.unitTagRow}>
-            <Text
-              style={[
-                styles.unitBadge,
-                {
-                  color: unit.kind === 'root' ? palette.accentSecondary : palette.warning,
-                  backgroundColor:
-                    unit.kind === 'root'
-                      ? 'rgba(45, 212, 191, 0.12)'
-                      : 'rgba(245, 158, 11, 0.12)',
-                },
-              ]}
-            >
-              {unit.kind === 'root' ? '词根家族' : '古英语主题'}
-            </Text>
-            <Text style={[styles.unitOrigin, { color: palette.textMuted }]} numberOfLines={1}>
-              {unit.originLanguage}
-            </Text>
-          </View>
+        <View style={{ flex: 1, gap: 2 }}>
           <Text style={[styles.unitTitle, { color: palette.textPrimary }]} numberOfLines={1}>
             {unit.title}
           </Text>
+          <Text style={[styles.unitOrigin, { color: palette.textMuted }]} numberOfLines={1}>
+            {unit.kind === 'root' ? '词根家族' : '古英语主题'} · {unit.originLanguage}
+          </Text>
         </View>
 
-        <View style={styles.unitRightMeta}>
-          <Text style={[styles.unitPct, { color: palette.textPrimary }]}>{unitDoneRatio}%</Text>
-          <View style={[styles.unitMiniBarTrack, { backgroundColor: palette.trackLocked }]}>
-            <View
-              style={[
-                styles.unitMiniBarFill,
-                {
-                  width: `${unitDoneRatio}%`,
-                  backgroundColor: progress?.isDecayWarning
-                    ? palette.warning
-                    : palette.accentSecondary,
-                },
-              ]}
-            />
-          </View>
-        </View>
+        <Text
+          style={[
+            styles.unitPct,
+            {
+              color: progress?.isDecayWarning
+                ? palette.warning
+                : unitDoneRatio > 0
+                ? palette.accentSecondary
+                : palette.textMuted,
+            },
+          ]}
+        >
+          {unitDoneRatio}%
+        </Text>
       </View>
 
       {/* Luminous S-Curve Star Track */}
@@ -411,31 +393,18 @@ function StarTrackNode({
 
 const styles = StyleSheet.create({
   unitSection: {
-    marginBottom: 22,
+    marginBottom: 18,
   },
   unitHeader: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 14,
-    paddingVertical: 12,
-    borderRadius: 18,
-    borderWidth: 1,
-    marginBottom: 14,
+    paddingHorizontal: 2,
+    paddingTop: 4,
+    paddingBottom: 10,
+    borderBottomWidth: 1,
+    marginBottom: 12,
     gap: 10,
-  },
-  unitTagRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-  },
-  unitBadge: {
-    fontSize: 10,
-    fontWeight: '600',
-    paddingHorizontal: 7,
-    paddingVertical: 2,
-    borderRadius: 6,
-    overflow: 'hidden',
   },
   unitOrigin: {
     fontSize: 11,
@@ -447,26 +416,11 @@ const styles = StyleSheet.create({
     fontWeight: '600',
     letterSpacing: -0.2,
   },
-  unitRightMeta: {
-    alignItems: 'flex-end',
-    gap: 5,
-    width: 60,
-  },
   unitPct: {
-    fontSize: 12,
+    fontSize: 12.5,
     fontFamily: FONTS.mono,
     fontWeight: '600',
     fontVariant: ['tabular-nums'],
-  },
-  unitMiniBarTrack: {
-    width: 56,
-    height: 4,
-    borderRadius: 2,
-    overflow: 'hidden',
-  },
-  unitMiniBarFill: {
-    height: 4,
-    borderRadius: 2,
   },
   nodeAnchor: {
     position: 'absolute',

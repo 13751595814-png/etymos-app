@@ -10,6 +10,8 @@ export interface ThemePalette {
   bgGlass: string;
   borderSubtle: string;
   borderTopGlow: string;
+  fresnelTop: string;
+  fresnelBounce: string;
   borderActive: string;
   accentPrimary: string;
   accentSecondary: string;
@@ -65,10 +67,12 @@ export function getPalette(mode: ThemeMode, accent: AccentPreset): ThemePalette 
       bgSurface1: '#FFFFFF',
       bgSurface2: '#E4E4E7',
       bgSurfaceSub: '#F8F8FA',
-      bgGlass: 'rgba(255, 255, 255, 0.84)',
-      borderSubtle: 'rgba(0, 0, 0, 0.08)',
-      borderTopGlow: 'rgba(0, 0, 0, 0.13)',
-      borderActive: 'rgba(79, 70, 229, 0.42)',
+      bgGlass: 'rgba(255, 255, 255, 0.78)',
+      borderSubtle: 'rgba(0, 0, 0, 0.07)',
+      borderTopGlow: 'rgba(255, 255, 255, 0.92)',
+      fresnelTop: 'rgba(255, 255, 255, 0.95)',
+      fresnelBounce: 'rgba(56, 189, 248, 0.24)',
+      borderActive: 'rgba(79, 70, 229, 0.40)',
       accentPrimary: acc.lightPrimary,
       accentSecondary: acc.secondary === '#2DD4BF' ? '#0D9488' : acc.secondary,
       accentGlow: acc.glow,
@@ -90,14 +94,17 @@ export function getPalette(mode: ThemeMode, accent: AccentPreset): ThemePalette 
 
   return {
     mode: 'obsidian',
-    bgCanvas: '#09090B',
-    bgSurface1: '#131419',
-    bgSurface2: '#1C1E26',
-    bgSurfaceSub: '#181A22',
-    bgGlass: 'rgba(24, 26, 34, 0.78)',
-    borderSubtle: 'rgba(255, 255, 255, 0.07)',
-    borderTopGlow: 'rgba(255, 255, 255, 0.13)',
-    borderActive: 'rgba(99, 102, 241, 0.48)',
+    // +3.5% calibrated dark luminance elevation steps (no muddy drop shadows needed)
+    bgCanvas: '#08090C',
+    bgSurface1: '#111217',
+    bgSurface2: '#1A1C24',
+    bgSurfaceSub: '#15171F',
+    bgGlass: 'rgba(18, 20, 28, 0.72)',
+    borderSubtle: 'rgba(255, 255, 255, 0.065)',
+    borderTopGlow: 'rgba(255, 255, 255, 0.16)',
+    fresnelTop: 'rgba(255, 255, 255, 0.24)',
+    fresnelBounce: 'rgba(56, 189, 248, 0.22)',
+    borderActive: 'rgba(99, 102, 241, 0.44)',
     accentPrimary: acc.darkPrimary,
     accentSecondary: acc.secondary,
     accentGlow: acc.glow,
@@ -113,7 +120,7 @@ export function getPalette(mode: ThemeMode, accent: AccentPreset): ThemePalette 
     morphemeSuffix: '#B4B4BE',
     diffSame: '#8B8B98',
     diffHighlight: acc.darkPrimary,
-    trackLocked: '#27272A',
+    trackLocked: '#262832',
   };
 }
 
@@ -121,13 +128,15 @@ export const LAYOUT = {
   pagePaddingH: 16,
   bentoGap: 12,
   cardPadding: 16,
+  // Concentric geometry: Outer = Inner + Padding (e.g. 24 = 12 + 12 / 14 + 10)
   radiusModal: 34,
-  radiusCard: 22,
+  radiusCard: 24,
   radiusSubCard: 14,
+  radiusControl: 12,
   radiusPill: 999,
   topSafeFallback: 59,
   bottomSafeFallback: 34,
-  tabBarHeight: 58,
+  tabBarHeight: 60,
   tabBarBottomOffset: 24,
   iphoneWidth: 393,
   iphoneHeight: 852,
@@ -135,6 +144,10 @@ export const LAYOUT = {
 
 export const SPRING = {
   standard: { damping: 20, stiffness: 220, mass: 0.9 },
+  // 240ms damped liquid settle (crisp, zero sloppy bounce)
+  liquid: { damping: 23, stiffness: 290, mass: 0.82 },
+  // 0.97 tactile press detent
+  detent: { damping: 28, stiffness: 420, mass: 0.65 },
   soft: { damping: 24, stiffness: 180, mass: 1.0 },
   errorBounce: { damping: 12, stiffness: 320, mass: 0.8 },
 } as const;

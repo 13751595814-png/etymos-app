@@ -112,34 +112,18 @@ export function StatsScreen({
     <ScrollView
       showsVerticalScrollIndicator={false}
       contentContainerStyle={{
-        paddingTop: topInset + 14,
+        paddingTop: topInset + 12,
         paddingHorizontal: LAYOUT.pagePaddingH,
-        paddingBottom: 120,
+        paddingBottom: 140,
         gap: LAYOUT.bentoGap,
       }}
     >
-      {/* Top Header */}
+      {/* Minimal Top Header */}
       <View style={styles.headerRow}>
-        <View>
-          <Text style={[styles.eyebrow, { color: palette.accentSecondary }]}>
-            STATS · BENTO ANALYTICS
-          </Text>
-          <Text style={[styles.heading, { color: palette.textPrimary }]}>记忆数据看板</Text>
-        </View>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-          <PillBadge
-            label={`连续 ${stats.streakDays} 天`}
-            color={palette.accentSecondary}
-            bgColor="rgba(45,212,191,0.14)"
-            mono
-          />
-          <PillBadge
-            label={`累计 ${stats.totalMastered} 词`}
-            color={palette.accentPrimary}
-            bgColor="rgba(99,102,241,0.14)"
-            mono
-          />
-        </View>
+        <Text style={[styles.heading, { color: palette.textPrimary }]}>数据看板</Text>
+        <Text style={[styles.monoSub, { color: palette.textMuted }]}>
+          连续 {stats.streakDays} 天 · 累计 {stats.totalMastered} 词
+        </Text>
       </View>
 
       {/* BENTO 1 (2x1): Annual Study Heatmap */}
@@ -185,18 +169,15 @@ export function StatsScreen({
       <ObsidianCard palette={palette} style={{ gap: 10 }}>
         <View style={styles.rowBetween}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-            <TrendingUp size={15} color={palette.accentPrimary} />
+            <TrendingUp size={14} color={palette.textMuted} />
             <Text style={[styles.cardTitle, { color: palette.textPrimary }]}>
-              记忆保持率与词汇曲线
+              记忆保持率曲线
             </Text>
           </View>
           {selectedCurve && (
-            <PillBadge
-              label={`${selectedCurve.retentionRate}% 保持`}
-              color={palette.accentSecondary}
-              bgColor="rgba(45,212,191,0.14)"
-              mono
-            />
+            <Text style={[styles.monoSub, { color: palette.accentSecondary }]}>
+              {selectedCurve.retentionRate}% 保持
+            </Text>
           )}
         </View>
 
@@ -484,18 +465,18 @@ export function StatsScreen({
               styles.smoothBtn,
               {
                 backgroundColor: hasOverload
-                  ? 'rgba(245, 158, 11, 0.16)'
-                  : 'rgba(45, 212, 191, 0.14)',
-                borderColor: hasOverload ? palette.warning : palette.accentSecondary,
+                  ? 'rgba(245, 158, 11, 0.14)'
+                  : palette.bgSurface2,
+                borderColor: hasOverload ? 'rgba(245, 158, 11, 0.4)' : palette.borderSubtle,
               },
             ]}
           >
-            <Sparkles size={12} color={hasOverload ? palette.warning : palette.accentSecondary} />
+            <Sparkles size={11.5} color={hasOverload ? palette.warning : palette.textSecondary} />
             <Text
               style={{
-                color: hasOverload ? palette.warning : palette.accentSecondary,
+                color: hasOverload ? palette.warning : palette.textSecondary,
                 fontSize: 11.5,
-                fontWeight: '600',
+                fontWeight: '500',
               }}
             >
               平滑分摊
@@ -593,9 +574,8 @@ export function StatsScreen({
 }
 
 const styles = StyleSheet.create({
-  headerRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  eyebrow: { fontFamily: FONTS.mono, fontSize: 10.5, fontWeight: '600', letterSpacing: 1 },
-  heading: { fontSize: 24, fontWeight: '700', letterSpacing: -0.5 },
+  headerRow: { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between', paddingVertical: 2 },
+  heading: { fontSize: 23, fontWeight: '700', letterSpacing: -0.5 },
   rowBetween: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 },
   cardTitle: { fontSize: 14, fontWeight: '600' },
   monoSub: { fontFamily: FONTS.mono, fontSize: 11, fontWeight: '600' },

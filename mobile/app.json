@@ -2,19 +2,25 @@
   "expo": {
     "name": "Etymos",
     "slug": "etymos-ios",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "newArchEnabled": false,
     "scheme": "etymos",
+    "icon": "./assets/icon.png",
     "splash": {
-      "backgroundColor": "#09090B"
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#08090C"
     },
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.etymos.vocab.sideload",
-      "buildNumber": "1",
+      "buildNumber": "2",
+      "icon": "./assets/icon.png",
       "infoPlist": {
+        "CFBundleDisplayName": "hcf学英语",
+        "CFBundleName": "hcf学英语",
         "NSCameraUsageDescription": "用于拍摄英语错题并进行本地压缩与 AI 错因解析",
         "NSPhotoLibraryUsageDescription": "用于从相册导入错题截图或导出侧载数据快照",
         "UIStatusBarStyle": "UIStatusBarStyleLightContent",
@@ -29,19 +35,21 @@
     },
     "web": {
       "bundler": "metro",
-      "output": "single"
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "name": "hcf学英语"
     },
     "plugins": [
       [
         "expo-camera",
         {
-          "cameraPermission": "允许 Etymos 访问相机以拍摄英语错题"
+          "cameraPermission": "允许 hcf学英语 访问相机以拍摄英语错题"
         }
       ],
       [
         "expo-image-picker",
         {
-          "photosPermission": "允许 Etymos 访问相册以导入错题图片"
+          "photosPermission": "允许 hcf学英语 访问相册以导入错题图片"
         }
       ]
     ]
